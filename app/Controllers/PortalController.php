@@ -2,6 +2,7 @@
 
 namespace App\Controllers;
 
+use App\Libraries\ArtisSyncService;
 use App\Models\FavoritModel;
 use App\Models\FilmModel;
 use App\Models\GenreModel;
@@ -31,10 +32,12 @@ class PortalController extends BaseController
         }
 
         if ($searchQuery !== '') {
-            $filmModel->groupStart()
-                      ->like('film.judul', $searchQuery, 'both', null, true)
-                      ->orLike('film.sinopsis', $searchQuery, 'both', null, true)
-                      ->groupEnd();
+            $escapedLike  = $db->escapeLikeString($searchQuery);
+            $containsExpr = $db->escape('%' . $escapedLike . '%');
+            $prefixExpr   = $db->escape($escapedLike . '%');
+
+            $filmModel->where('film.judul ILIKE ' . $containsExpr . " ESCAPE '!'", null, false)
+                      ->orderBy('CASE WHEN film.judul ILIKE ' . $prefixExpr . " ESCAPE '!' THEN 0 ELSE 1 END", 'ASC', false);
         }
 
         switch ($selectedSort) {
@@ -86,89 +89,8 @@ class PortalController extends BaseController
         }
         unset($film);
 
-        // Data dummy sementara untuk daftar artis (menunggu integrasi API artis teman)
-        $artists = [
-            [
-                'id_aktor'     => 'AKT001',
-                'nama'         => 'Sam Worthington',
-                'peran'        => 'Aktor Utama',
-                'negara'       => 'Australia',
-                'film_populer' => 'Avatar, Clash of the Titans',
-                'jumlah_film'  => 28,
-                'bio'          => 'Dikenal luas lewat perannya sebagai Jake Sully dalam waralaba fiksi ilmiah Avatar.',
-                'warna'        => '#0ea5e9',
-            ],
-            [
-                'id_aktor'     => 'AKT002',
-                'nama'         => 'Zoe Saldana',
-                'peran'        => 'Aktris Utama',
-                'negara'       => 'Amerika Serikat',
-                'film_populer' => 'Avatar, Guardians of the Galaxy',
-                'jumlah_film'  => 35,
-                'bio'          => 'Bintang film aksi dan fiksi ilmiah yang membintangi sejumlah film box office terbesar.',
-                'warna'        => '#ec4899',
-            ],
-            [
-                'id_aktor'     => 'AKT003',
-                'nama'         => 'Leonardo DiCaprio',
-                'peran'        => 'Aktor Utama',
-                'negara'       => 'Amerika Serikat',
-                'film_populer' => 'Inception, Titanic, The Revenant',
-                'jumlah_film'  => 40,
-                'bio'          => 'Aktor peraih Oscar yang dikenal melalui karakter-karakter dramatis dan kompleks.',
-                'warna'        => '#f59e0b',
-            ],
-            [
-                'id_aktor'     => 'AKT004',
-                'nama'         => 'Cillian Murphy',
-                'peran'        => 'Aktor Utama',
-                'negara'       => 'Irlandia',
-                'film_populer' => 'Oppenheimer, Inception, Peaky Blinders',
-                'jumlah_film'  => 32,
-                'bio'          => 'Aktor karakter dengan akting intens yang sukses meraih Academy Award.',
-                'warna'        => '#8b5cf6',
-            ],
-            [
-                'id_aktor'     => 'AKT005',
-                'nama'         => 'Florence Pugh',
-                'peran'        => 'Aktris Utama',
-                'negara'       => 'Inggris',
-                'film_populer' => 'Oppenheimer, Dune: Part Two, Little Women',
-                'jumlah_film'  => 22,
-                'bio'          => 'Aktris muda berbakat dengan nominasi Oscar dan jangkauan peran yang luas.',
-                'warna'        => '#10b981',
-            ],
-            [
-                'id_aktor'     => 'AKT006',
-                'nama'         => 'Keanu Reeves',
-                'peran'        => 'Aktor Utama',
-                'negara'       => 'Kanada',
-                'film_populer' => 'John Wick, The Matrix, Speed',
-                'jumlah_film'  => 48,
-                'bio'          => 'Ikon film laga modern yang dikenal lewat dedikasi aksi dan karismanya.',
-                'warna'        => '#ef4444',
-            ],
-            [
-                'id_aktor'     => 'AKT007',
-                'nama'         => 'Rebecca Ferguson',
-                'peran'        => 'Aktris Pendukung',
-                'negara'       => 'Swedia',
-                'film_populer' => 'Dune, Mission: Impossible',
-                'jumlah_film'  => 26,
-                'bio'          => 'Aktris internasional yang sering tampil kuat di film thriller dan epik fiksi ilmiah.',
-                'warna'        => '#6366f1',
-            ],
-            [
-                'id_aktor'     => 'AKT008',
-                'nama'         => 'Iko Uwais',
-                'peran'        => 'Aktor & Koreografer',
-                'negara'       => 'Indonesia',
-                'film_populer' => 'The Raid, Mile 22, Expend4bles',
-                'jumlah_film'  => 19,
-                'bio'          => 'Bintang laga kebanggaan Indonesia yang membawa seni bela diri pencak silat ke Hollywood.',
-                'warna'        => '#f97316',
-            ],
-        ];
+        // Ambil daftar artis asli dari API Artis teman (fallback rapi jika offline)
+        [$artists, $artistsApiOnline] = $this->fetchTopArtists();
 
         $isLoggedIn  = (bool) session()->get('is_logged_in');
         $currentUser = $isLoggedIn ? [
@@ -188,12 +110,13 @@ class PortalController extends BaseController
             'films'         => $films,
             'pager'         => $pager,
             'totalFilms'    => $pager->getTotal(),
-            'genres'        => $genres,
-            'artists'       => $artists,
-            'searchQuery'   => $searchQuery,
-            'selectedGenre' => $selectedGenre,
-            'selectedSort'  => $selectedSort,
-            'isLoggedIn'    => $isLoggedIn,
+            'genres'           => $genres,
+            'searchQuery'      => $searchQuery,
+            'selectedGenre'    => $selectedGenre,
+            'selectedSort'     => $selectedSort,
+            'artists'          => $artists,
+            'artistsApiOnline' => $artistsApiOnline,
+            'isLoggedIn'       => $isLoggedIn,
             'currentUser'   => $currentUser,
             'favoriteIds'   => $favoriteIds,
         ]);
@@ -219,11 +142,23 @@ class PortalController extends BaseController
             $cleanTitle = $title;
         }
 
+        $cache    = \Config\Services::cache();
+        $cacheKey = 'poster_' . md5(mb_strtolower($cleanTitle));
+        $cached   = $cache->get($cacheKey);
+        if (is_array($cached) && ! empty($cached['poster'])) {
+            return $this->response->setJSON([
+                'poster' => $cached['poster'],
+                'source' => $cached['source'] ?? 'cache',
+                'cached' => true,
+            ]);
+        }
+
         $client = \Config\Services::curlrequest([
-            'timeout'     => 5,
-            'http_errors' => false,
-            'verify'      => false,
-            'headers'     => [
+            'timeout'         => 3,
+            'connect_timeout' => 2,
+            'http_errors'     => false,
+            'verify'          => false,
+            'headers'         => [
                 'User-Agent' => 'CineStarApp/1.0',
                 'Accept'     => 'application/json',
             ],
@@ -238,8 +173,14 @@ class PortalController extends BaseController
                 $data    = json_decode($response->getBody(), true);
                 $artwork = $data['results'][0]['artworkUrl100'] ?? null;
                 if (is_string($artwork) && $artwork !== '') {
+                    $posterUrl = str_replace('100x100bb', '600x600bb', $artwork);
+                    $cache->save($cacheKey, [
+                        'poster' => $posterUrl,
+                        'source' => 'itunes',
+                    ], 2592000);
+
                     return $this->response->setJSON([
-                        'poster' => str_replace('100x100bb', '600x600bb', $artwork),
+                        'poster' => $posterUrl,
                         'source' => 'itunes',
                     ]);
                 }
@@ -261,6 +202,11 @@ class PortalController extends BaseController
                     $data   = json_decode($response->getBody(), true);
                     $poster = $data['thumbnail']['source'] ?? $data['originalimage']['source'] ?? null;
                     if (is_string($poster) && $poster !== '') {
+                        $cache->save($cacheKey, [
+                            'poster' => $poster,
+                            'source' => 'wikipedia',
+                        ], 2592000);
+
                         return $this->response->setJSON([
                             'poster' => $poster,
                             'source' => 'wikipedia',
@@ -276,5 +222,150 @@ class PortalController extends BaseController
             'poster' => null,
             'source' => null,
         ]);
+    }
+
+    /**
+     * Endpoint proxy cast per film dari API Artis teman (dengan fallback cache permanen).
+     */
+    public function cast($idFilm = null): ResponseInterface
+    {
+        $idFilm = (int) $idFilm;
+        if ($idFilm <= 0) {
+            return $this->response->setStatusCode(400)->setJSON([
+                'status'     => 400,
+                'api_online' => false,
+                'cast'       => [],
+                'message'    => 'ID film tidak valid.',
+            ]);
+        }
+
+        $service = new ArtisSyncService();
+        $result  = $service->getFilmCast($idFilm);
+
+        return $this->response->setJSON([
+            'status'     => 200,
+            'api_online' => $result['api_online'],
+            'from_cache' => $result['from_cache'],
+            'id_film'    => $idFilm,
+            'total_cast' => $result['total_cast'],
+            'cast'       => $result['cast'],
+        ]);
+    }
+
+    /**
+     * Endpoint proxy filmografi artis dari API Artis teman, dicocokkan dengan tabel film lokal.
+     */
+    public function artisFilm($idAktor = null): ResponseInterface
+    {
+        $idAktor = (int) $idAktor;
+        if ($idAktor <= 0) {
+            return $this->response->setStatusCode(400)->setJSON([
+                'status'     => 400,
+                'api_online' => false,
+                'films'      => [],
+                'message'    => 'ID artis tidak valid.',
+            ]);
+        }
+
+        $service = new ArtisSyncService();
+        $result  = $service->getArtisFilmsRaw($idAktor);
+
+        if (! $result['api_online']) {
+            return $this->response->setJSON([
+                'status'     => 200,
+                'api_online' => false,
+                'id_aktor'   => $idAktor,
+                'total'      => 0,
+                'films'      => [],
+            ]);
+        }
+
+        $apiRows = $result['rows'];
+        if (empty($apiRows)) {
+            return $this->response->setJSON([
+                'status'     => 200,
+                'api_online' => true,
+                'from_cache' => $result['from_cache'],
+                'id_aktor'   => $idAktor,
+                'total'      => 0,
+                'films'      => [],
+            ]);
+        }
+
+        try {
+            $roleByFilmId = [];
+            $filmIds      = [];
+            foreach ($apiRows as $row) {
+                $fid = (int) ($row['id_film'] ?? 0);
+                if ($fid <= 0) {
+                    continue;
+                }
+                $filmIds[$fid] = $fid;
+                if (! isset($roleByFilmId[$fid])) {
+                    $roleByFilmId[$fid] = trim((string) ($row['peran'] ?? ''));
+                }
+            }
+
+            if (empty($filmIds)) {
+                return $this->response->setJSON([
+                    'status'     => 200,
+                    'api_online' => true,
+                    'from_cache' => $result['from_cache'],
+                    'id_aktor'   => $idAktor,
+                    'total'      => 0,
+                    'films'      => [],
+                ]);
+            }
+
+            $filmModel  = new FilmModel();
+            $localFilms = $filmModel
+                ->select('id_film, judul, tahun_rilis, rating, jumlah_rating, sinopsis')
+                ->whereIn('id_film', array_values($filmIds))
+                ->orderBy('tahun_rilis', 'DESC')
+                ->findAll();
+
+            $merged = [];
+            foreach ($localFilms as $film) {
+                $fid      = (int) $film['id_film'];
+                $merged[] = [
+                    'id_film'       => $fid,
+                    'judul'         => $film['judul'],
+                    'tahun_rilis'   => $film['tahun_rilis'],
+                    'rating'        => $film['rating'],
+                    'jumlah_rating' => $film['jumlah_rating'],
+                    'peran'         => $roleByFilmId[$fid] ?? '',
+                ];
+            }
+
+            return $this->response->setJSON([
+                'status'     => 200,
+                'api_online' => true,
+                'from_cache' => $result['from_cache'],
+                'id_aktor'   => $idAktor,
+                'total'      => count($merged),
+                'films'      => $merged,
+            ]);
+        } catch (\Throwable $e) {
+            return $this->response->setJSON([
+                'status'     => 200,
+                'api_online' => false,
+                'id_aktor'   => $idAktor,
+                'total'      => 0,
+                'films'      => [],
+            ]);
+        }
+    }
+
+    /**
+     * Ambil daftar artis teratas dari API teman dengan fallback cache permanen.
+     *
+     * @return array{0: array<int, array<string, mixed>>, 1: bool}
+     */
+    private function fetchTopArtists(): array
+    {
+        $service = new ArtisSyncService();
+        $result  = $service->getTopArtists();
+
+        return [$result['artists'], $result['api_online']];
     }
 }

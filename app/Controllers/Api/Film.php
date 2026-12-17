@@ -82,22 +82,11 @@ class Film extends ResourceController
             ->where('film_genre.id_film', $id)
             ->get()->getResultArray();
 
-        // 3. Panggil API teman (port 8081) untuk ambil aktor
-        $client = \Config\Services::curlrequest();
-        $aktor = [];
-        $api_teman_status = 'OK';
-
-        try {
-            $response = $client->get(
-                "http://192.168.1.23:8081/api/aktor?film_id=" . $id,
-                ['timeout' => 5]
-            );
-            $result = json_decode($response->getBody(), true);
-            $aktor = $result['data'] ?? [];
-        } catch (\Exception $e) {
-            $api_teman_status = 'ERROR: ' . $e->getMessage();
-            $aktor = [];
-        }
+        // 3. Panggil API teman untuk ambil cast/aktor (dengan fallback cache permanen)
+        $artisService     = new \App\Libraries\ArtisSyncService();
+        $castResult       = $artisService->getFilmCast((int) $id);
+        $aktor            = $castResult['cast'];
+        $api_teman_status = $castResult['status_message'];
 
         // 4. Gabungkan semua
         return $this->respond([

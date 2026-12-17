@@ -199,4 +199,52 @@ class App extends BaseConfig
      * @see http://www.w3.org/TR/CSP/
      */
     public bool $CSPEnabled = false;
+
+    public function __construct()
+    {
+        parent::__construct();
+
+        $baseURL = env('app.baseURL', env('APP_BASE_URL', env('RENDER_EXTERNAL_URL', '')));
+        if (is_string($baseURL) && trim($baseURL) !== '') {
+            $this->baseURL = rtrim(trim($baseURL), '/') . '/';
+        }
+
+        $indexPage = env('app.indexPage', env('APP_INDEX_PAGE'));
+        if ($indexPage !== null) {
+            $this->indexPage = (string) $indexPage;
+        }
+
+        $defaultLocale = env('app.defaultLocale', env('APP_DEFAULT_LOCALE'));
+        if (is_string($defaultLocale) && trim($defaultLocale) !== '') {
+            $this->defaultLocale = trim($defaultLocale);
+        }
+
+        $appTimezone = env('app.appTimezone', env('APP_TIMEZONE'));
+        if (is_string($appTimezone) && trim($appTimezone) !== '') {
+            $this->appTimezone = trim($appTimezone);
+        }
+
+        $forceHttps = env('app.forceGlobalSecureRequests', env('APP_FORCE_HTTPS'));
+        if ($forceHttps !== null && $forceHttps !== '') {
+            $this->forceGlobalSecureRequests = filter_var($forceHttps, FILTER_VALIDATE_BOOLEAN);
+        }
+
+        $cspEnabled = env('app.CSPEnabled', env('APP_CSP_ENABLED'));
+        if ($cspEnabled !== null && $cspEnabled !== '') {
+            $this->CSPEnabled = filter_var($cspEnabled, FILTER_VALIDATE_BOOLEAN);
+        }
+
+        $allowedHostnames = env('APP_ALLOWED_HOSTNAMES');
+        if (is_string($allowedHostnames) && trim($allowedHostnames) !== '') {
+            $this->allowedHostnames = array_values(array_filter(array_map('trim', explode(',', $allowedHostnames))));
+        }
+
+        $proxyIPs = env('APP_PROXY_IPS');
+        if (is_string($proxyIPs) && trim($proxyIPs) !== '') {
+            $decoded = json_decode($proxyIPs, true);
+            if (is_array($decoded)) {
+                $this->proxyIPs = $decoded;
+            }
+        }
+    }
 }

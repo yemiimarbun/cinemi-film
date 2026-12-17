@@ -9,6 +9,8 @@ use CodeIgniter\Router\RouteCollection;
 $routes->get('/', 'PortalController::index');
 $routes->get('portal', 'PortalController::index');
 $routes->get('portal/poster', 'PortalController::poster');
+$routes->get('portal/cast/(:segment)', 'PortalController::cast/$1');
+$routes->get('portal/artis/(:segment)/film', 'PortalController::artisFilm/$1');
 
 // Autentikasi & Favorit Pengguna
 $routes->post('auth/login', 'AuthController::login');

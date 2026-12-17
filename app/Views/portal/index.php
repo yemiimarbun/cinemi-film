@@ -70,12 +70,24 @@ function getFilmPosterUrl(array $film): ?string
 
     return 'https://image.tmdb.org/t/p/w500/' . ltrim($raw, '/');
 }
+
+/**
+ * Konversi URI paginasi CI4 menjadi URL relatif agar aman di balik reverse proxy / ngrok.
+ */
+function toRelativePageUrl(string $uri): string
+{
+    $path  = parse_url($uri, PHP_URL_PATH) ?: '/';
+    $query = parse_url($uri, PHP_URL_QUERY);
+
+    return $query ? ($path . '?' . $query) : $path;
+}
 ?>
 <!DOCTYPE html>
 <html lang="id" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
     <title>CineMi — Portal Film &amp; Artis</title>
 
     <!-- Google Fonts -->
@@ -90,44 +102,50 @@ function getFilmPosterUrl(array $film): ?string
 
     <style>
         :root {
-            --cinemi-bg: #041417;
-            --cinemi-glass-bg: rgba(255, 255, 255, 0.06);
-            --cinemi-glass-hover: rgba(255, 255, 255, 0.09);
-            --cinemi-glass-border: rgba(94, 234, 212, 0.22);
-            --cinemi-accent: #2DD4BF;
-            --cinemi-accent-deep: #008080;
-            --cinemi-accent-gradient: linear-gradient(135deg, #008080 0%, #2DD4BF 100%);
-            --cinemi-accent-soft: rgba(45, 212, 191, 0.16);
-            --cinemi-text-muted: #94a3b8;
+            color-scheme: dark;
+            --cinemi-bg: #12080A;
+            --cinemi-surface: #1C0F12;
+            --cinemi-surface-hover: #261418;
+            --cinemi-maroon: #3A1014;
+            --cinemi-glass-bg: rgba(28, 15, 18, 0.88);
+            --cinemi-glass-hover: rgba(38, 20, 24, 0.96);
+            --cinemi-glass-border: rgba(245, 196, 81, 0.2);
+            --cinemi-accent: #F5C451;
+            --cinemi-accent-end: #FFD97D;
+            --cinemi-accent-dark: #1B0D0F;
+            --cinemi-accent-gradient: linear-gradient(135deg, #F5C451 0%, #FFD97D 100%);
+            --cinemi-accent-soft: rgba(245, 196, 81, 0.14);
+            --cinemi-text-main: #FFF7E6;
+            --cinemi-text-muted: #cbbba8;
         }
 
         body {
             font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
             background-color: var(--cinemi-bg);
             background-image:
-                radial-gradient(circle at 12% 15%, rgba(45, 212, 191, 0.14), transparent 42%),
-                radial-gradient(circle at 88% 20%, rgba(0, 128, 128, 0.16), transparent 40%),
-                radial-gradient(circle at 50% 90%, rgba(45, 212, 191, 0.08), transparent 45%);
+                radial-gradient(circle at 12% 15%, rgba(58, 16, 20, 0.55), transparent 45%),
+                radial-gradient(circle at 88% 18%, rgba(245, 196, 81, 0.08), transparent 40%),
+                radial-gradient(circle at 50% 92%, rgba(58, 16, 20, 0.4), transparent 48%);
             background-attachment: fixed;
-            color: #f1f5f9;
+            color: var(--cinemi-text-main);
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
 
-        /* Bilah Navigasi (Liquid Glass) */
+        /* Bilah Navigasi (Cinema Marquee) */
         .navbar-cinemi {
-            background: var(--cinemi-glass-bg);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border-bottom: 1px solid var(--cinemi-glass-border);
+            background: rgba(18, 8, 10, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(245, 196, 81, 0.22);
         }
 
         .brand-logo {
             font-weight: 800;
             letter-spacing: -0.03em;
             font-size: 1.45rem;
-            color: #fff;
+            color: var(--cinemi-text-main);
         }
 
         .brand-logo span {
@@ -139,126 +157,264 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .text-accent-gradient {
-            background: var(--cinemi-accent-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 0 14px rgba(45, 212, 191, 0.35));
+            color: #F5C451;
+            text-shadow: 0 0 14px rgba(245, 196, 81, 0.35);
         }
 
         .btn-accent {
-            background: var(--cinemi-accent-gradient);
+            background-color: #F5C451;
+            background-image: var(--cinemi-accent-gradient);
             border: none;
-            color: #fff;
-            font-weight: 600;
-            box-shadow: 0 6px 20px rgba(45, 212, 191, 0.25);
+            color: var(--cinemi-accent-dark);
+            font-weight: 700;
+            box-shadow: 0 6px 18px rgba(245, 196, 81, 0.24);
             transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.2s ease;
         }
 
         .btn-accent:hover,
         .btn-accent:focus {
-            background: var(--cinemi-accent-gradient);
-            filter: brightness(1.08);
-            box-shadow: 0 8px 26px rgba(45, 212, 191, 0.42);
-            color: #fff;
+            background-color: #FFD97D;
+            background-image: var(--cinemi-accent-gradient);
+            filter: brightness(1.06);
+            box-shadow: 0 8px 24px rgba(245, 196, 81, 0.42);
+            color: var(--cinemi-accent-dark);
         }
 
         .btn-outline-accent {
-            border-color: rgba(94, 234, 212, 0.45);
-            color: #5eead4;
+            border-color: rgba(245, 196, 81, 0.5);
+            color: var(--cinemi-accent-end);
             font-weight: 600;
         }
 
         .btn-outline-accent:hover {
             background: var(--cinemi-accent-gradient);
             border-color: transparent;
-            box-shadow: 0 4px 16px rgba(45, 212, 191, 0.3);
-            color: #fff;
+            box-shadow: 0 4px 16px rgba(245, 196, 81, 0.3);
+            color: var(--cinemi-accent-dark);
         }
 
-        /* Hero Ringkas & Pencarian */
+        /* Hero Cinema Marquee + Bingkai Lampu Bohlam Emas 4 Sisi */
+        @keyframes marqueePulse {
+            0%, 100% {
+                opacity: 0.72;
+                box-shadow: 0 0 5px rgba(245, 196, 81, 0.55);
+            }
+            50% {
+                opacity: 1;
+                box-shadow: 0 0 11px rgba(255, 217, 125, 0.95), 0 0 4px rgba(245, 196, 81, 0.95);
+            }
+        }
+
         .hero-cinemi {
-            background: linear-gradient(180deg, rgba(0, 128, 128, 0.12) 0%, transparent 100%);
+            background: linear-gradient(180deg, rgba(74, 16, 22, 0.55) 0%, transparent 100%);
             border-bottom: 1px solid var(--cinemi-glass-border);
-            padding: 2rem 0 1.75rem;
+            padding: 1.75rem 0 1.75rem;
+        }
+
+        .marquee-hero-box {
+            position: relative;
+            background: linear-gradient(145deg, #4A1016 0%, #310B0F 52%, #22090C 100%);
+            border: 1px solid rgba(245, 196, 81, 0.34);
+            border-radius: 1.35rem;
+            padding: 2.15rem 2.25rem;
+            box-shadow:
+                0 22px 48px rgba(0, 0, 0, 0.6),
+                0 0 34px rgba(245, 196, 81, 0.16),
+                inset 0 0 28px rgba(0, 0, 0, 0.35);
+        }
+
+        .marquee-track-h,
+        .marquee-track-v {
+            position: absolute;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            pointer-events: none;
+        }
+
+        .marquee-track-h {
+            left: 14px;
+            right: 14px;
+            height: 10px;
+        }
+
+        .marquee-track-top {
+            top: 10px;
+        }
+
+        .marquee-track-bottom {
+            bottom: 10px;
+        }
+
+        .marquee-track-v {
+            top: 32px;
+            bottom: 32px;
+            width: 10px;
+            flex-direction: column;
+        }
+
+        .marquee-track-left {
+            left: 10px;
+        }
+
+        .marquee-track-right {
+            right: 10px;
+        }
+
+        .marquee-bulb {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #FFF7E6 0%, #FFD97D 55%, #F5C451 100%);
+            animation: marqueePulse 3.4s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 767px) {
+            .marquee-hero-box {
+                padding: 1.45rem 1.35rem;
+                border-radius: 1.15rem;
+            }
+
+            .marquee-track-h {
+                left: 11px;
+                right: 11px;
+            }
+
+            .marquee-track-top {
+                top: 8px;
+            }
+
+            .marquee-track-bottom {
+                bottom: 8px;
+            }
+
+            .marquee-track-v {
+                top: 24px;
+                bottom: 24px;
+            }
+
+            .marquee-track-left {
+                left: 7px;
+            }
+
+            .marquee-track-right {
+                right: 7px;
+            }
+
+            .marquee-bulb {
+                width: 5px;
+                height: 5px;
+            }
+
+            .search-panel {
+                padding: 0.85rem;
+            }
+
+            .genre-pill-bar {
+                flex-wrap: nowrap !important;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 2px;
+            }
+
+            .genre-pill-bar::-webkit-scrollbar {
+                display: none;
+            }
+
+            .genre-pill-bar .genre-pill {
+                flex: 0 0 auto;
+                white-space: nowrap;
+            }
+        }
+
+        .search-addon-cinemi {
+            background-color: #240E11;
+            border: 1px solid rgba(245, 196, 81, 0.22);
+            border-right: 0;
+            color: var(--cinemi-accent);
         }
 
         .search-panel {
-            background: var(--cinemi-glass-bg);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border: 1px solid var(--cinemi-glass-border);
+            position: relative;
+            z-index: 2;
+            background: rgba(18, 8, 10, 0.72);
+            border: 1px solid rgba(245, 196, 81, 0.22);
             border-radius: 1rem;
             padding: 1rem 1.15rem;
-            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
         }
 
         .form-control-cinemi {
-            background-color: rgba(4, 20, 23, 0.72);
-            border: 1px solid rgba(94, 234, 212, 0.2);
-            color: #f8fafc;
+            background-color: rgba(18, 8, 10, 0.85);
+            border: 1px solid rgba(245, 196, 81, 0.22);
+            color: var(--cinemi-text-main);
             transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
         .form-control-cinemi:focus {
-            background-color: rgba(4, 20, 23, 0.88);
+            background-color: rgba(18, 8, 10, 0.96);
             border-color: var(--cinemi-accent);
-            box-shadow: 0 0 0 0.22rem rgba(45, 212, 191, 0.24);
+            box-shadow: 0 0 0 0.22rem rgba(245, 196, 81, 0.22);
             color: #fff;
         }
 
         .form-select-cinemi {
-            background-color: rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border: 1px solid rgba(94, 234, 212, 0.22);
-            color: #f8fafc;
+            background-color: var(--cinemi-surface);
+            border: 1px solid rgba(245, 196, 81, 0.24);
+            color: var(--cinemi-text-main);
             border-radius: 0.65rem;
             transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
         .form-select-cinemi:focus {
-            background-color: rgba(4, 20, 23, 0.88);
+            background-color: var(--cinemi-surface-hover);
             border-color: var(--cinemi-accent);
-            box-shadow: 0 0 0 0.22rem rgba(45, 212, 191, 0.24);
+            box-shadow: 0 0 0 0.22rem rgba(245, 196, 81, 0.22);
             color: #fff;
         }
 
         .form-select-cinemi option {
-            background-color: #062126;
-            color: #f8fafc;
+            background-color: #1C0F12;
+            color: #FFF7E6;
         }
 
-        .genre-pill {
-            border: 1px solid rgba(94, 234, 212, 0.18);
-            background: rgba(255, 255, 255, 0.04);
-            color: #cbd5e1;
+        .genre-pill,
+        .admin-genre-pill {
+            border: 1px solid rgba(245, 196, 81, 0.22);
+            background: rgba(255, 247, 230, 0.04);
+            color: #e6d8c3;
             font-size: 0.8rem;
             font-weight: 500;
             padding: 0.36rem 0.85rem;
             border-radius: 999px;
             transition: all 0.2s ease;
             cursor: pointer;
+            user-select: none;
         }
 
-        .genre-pill:hover {
+        .genre-pill:hover,
+        .admin-genre-pill:hover {
             border-color: var(--cinemi-accent);
-            color: #5eead4;
+            color: var(--cinemi-accent-end);
             background: var(--cinemi-accent-soft);
         }
 
-        .genre-pill.active {
-            background: var(--cinemi-accent-gradient);
-            color: #fff;
+        .genre-pill.active,
+        .portal-admin-genre-cb:checked + .admin-genre-pill {
+            background-color: #F5C451;
+            background-image: var(--cinemi-accent-gradient);
+            color: var(--cinemi-accent-dark);
             border-color: transparent;
             font-weight: 700;
-            box-shadow: 0 4px 16px rgba(45, 212, 191, 0.32);
+            box-shadow: 0 4px 16px rgba(245, 196, 81, 0.32);
         }
 
-        /* Kartu Film (Liquid Glass) */
+        /* Kartu Film (Bersih & Nyaman Dibaca) */
         .film-card {
-            background: var(--cinemi-glass-bg);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
+            background: var(--cinemi-surface);
             border: 1px solid var(--cinemi-glass-border);
             border-radius: 1rem;
             overflow: hidden;
@@ -270,9 +426,9 @@ function getFilmPosterUrl(array $film): ?string
 
         .film-card:hover {
             transform: translateY(-4px);
-            background: var(--cinemi-glass-hover);
-            border-color: rgba(45, 212, 191, 0.55);
-            box-shadow: 0 18px 34px rgba(0, 0, 0, 0.45);
+            background: var(--cinemi-surface-hover);
+            border-color: rgba(245, 196, 81, 0.55);
+            box-shadow: 0 18px 34px rgba(0, 0, 0, 0.5);
         }
 
         .film-poster {
@@ -297,7 +453,7 @@ function getFilmPosterUrl(array $film): ?string
         .film-poster-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(180deg, rgba(4, 20, 23, 0.12) 0%, rgba(4, 20, 23, 0.9) 100%);
+            background: linear-gradient(180deg, rgba(18, 8, 10, 0.14) 0%, rgba(18, 8, 10, 0.92) 100%);
             pointer-events: none;
         }
 
@@ -315,7 +471,7 @@ function getFilmPosterUrl(array $film): ?string
             left: 50%;
             transform: translate(-50%, -50%);
             font-size: 3.5rem;
-            color: rgba(255, 255, 255, 0.18);
+            color: rgba(255, 247, 230, 0.18);
             pointer-events: none;
         }
 
@@ -323,9 +479,9 @@ function getFilmPosterUrl(array $film): ?string
             position: absolute;
             top: 0.75rem;
             right: 0.75rem;
-            background: rgba(4, 20, 23, 0.85);
-            border: 1px solid rgba(94, 234, 212, 0.28);
-            color: #f8fafc;
+            background: rgba(18, 8, 10, 0.88);
+            border: 1px solid rgba(245, 196, 81, 0.35);
+            color: var(--cinemi-text-main);
             font-weight: 700;
             font-size: 0.8rem;
             padding: 0.25rem 0.55rem;
@@ -337,9 +493,9 @@ function getFilmPosterUrl(array $film): ?string
             position: absolute;
             top: 0.75rem;
             left: 0.75rem;
-            background: rgba(0, 128, 128, 0.92);
-            border: 1px solid rgba(94, 234, 212, 0.35);
-            color: #fff;
+            background: linear-gradient(135deg, #5a181e 0%, #3A1014 100%);
+            border: 1px solid rgba(245, 196, 81, 0.38);
+            color: #FFD97D;
             font-weight: 700;
             font-size: 0.74rem;
             padding: 0.22rem 0.52rem;
@@ -348,54 +504,91 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .genre-tag {
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(94, 234, 212, 0.16);
-            color: #cbd5e1;
+            background: rgba(255, 247, 230, 0.05);
+            border: 1px solid rgba(245, 196, 81, 0.18);
+            color: #e6d8c3;
             font-size: 0.72rem;
             padding: 0.18rem 0.55rem;
             border-radius: 0.4rem;
         }
 
         .btn-favorit-card {
-            border: 1px solid rgba(94, 234, 212, 0.2);
-            background: rgba(255, 255, 255, 0.04);
-            color: #cbd5e1;
+            border: 1px solid rgba(245, 196, 81, 0.24);
+            background: rgba(255, 247, 230, 0.04);
+            color: #e6d8c3;
             transition: all 0.2s ease;
         }
 
         .btn-favorit-card:hover {
             border-color: var(--cinemi-accent);
-            color: #5eead4;
+            color: var(--cinemi-accent-end);
             background: var(--cinemi-accent-soft);
         }
 
         .btn-favorit-card.is-favorited {
-            border-color: rgba(45, 212, 191, 0.65);
+            border-color: rgba(245, 196, 81, 0.7);
             background: var(--cinemi-accent-soft);
-            color: #2DD4BF;
+            color: var(--cinemi-accent);
         }
 
         /* Bagian Artis */
         .artist-section {
-            background: linear-gradient(180deg, rgba(0, 128, 128, 0.08) 0%, var(--cinemi-bg) 100%);
+            background: linear-gradient(180deg, rgba(58, 16, 20, 0.22) 0%, var(--cinemi-bg) 100%);
             border-top: 1px solid var(--cinemi-glass-border);
         }
 
         .artist-card {
-            background: var(--cinemi-glass-bg);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
+            background: var(--cinemi-surface);
             border: 1px solid var(--cinemi-glass-border);
             border-radius: 1rem;
             padding: 1.25rem;
             height: 100%;
             transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+            cursor: pointer;
         }
 
         .artist-card:hover {
             transform: translateY(-4px);
-            border-color: rgba(45, 212, 191, 0.45);
-            background: var(--cinemi-glass-hover);
+            border-color: rgba(245, 196, 81, 0.5);
+            background: var(--cinemi-surface-hover);
+        }
+
+        .cast-clickable {
+            cursor: pointer;
+            transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+        }
+
+        .cast-clickable:hover {
+            border-color: var(--cinemi-accent);
+            background: rgba(245, 196, 81, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .cast-scroll-box {
+            max-height: 280px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding-right: 4px;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(245, 196, 81, 0.55) rgba(255, 247, 230, 0.04);
+        }
+
+        .cast-scroll-box::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .cast-scroll-box::-webkit-scrollbar-track {
+            background: rgba(255, 247, 230, 0.04);
+            border-radius: 999px;
+        }
+
+        .cast-scroll-box::-webkit-scrollbar-thumb {
+            background: rgba(245, 196, 81, 0.5);
+            border-radius: 999px;
+        }
+
+        .cast-scroll-box::-webkit-scrollbar-thumb:hover {
+            background: var(--cinemi-accent);
         }
 
         .artist-avatar {
@@ -412,39 +605,39 @@ function getFilmPosterUrl(array $film): ?string
             box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
         }
 
-        /* Modal (Liquid Glass) */
+        /* Modal (Cinema Marquee) */
         .modal-cinemi .modal-content {
-            background: rgba(8, 28, 32, 0.78);
+            background: rgba(28, 15, 18, 0.94);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            border: 1px solid var(--cinemi-glass-border);
+            border: 1px solid rgba(245, 196, 81, 0.25);
             border-radius: 1.15rem;
-            box-shadow: 0 26px 56px rgba(0, 0, 0, 0.6);
+            box-shadow: 0 26px 56px rgba(0, 0, 0, 0.68);
         }
 
         .modal-auth-glass .modal-content {
-            background: rgba(8, 28, 32, 0.82);
+            background: rgba(28, 15, 18, 0.95);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            border: 1px solid rgba(94, 234, 212, 0.25);
-            box-shadow: 0 26px 56px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+            border: 1px solid rgba(245, 196, 81, 0.3);
+            box-shadow: 0 26px 56px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 247, 230, 0.04) inset;
             border-radius: 1.25rem;
             overflow: hidden;
         }
 
         .auth-showcase-panel {
             background:
-                radial-gradient(circle at 20% 20%, rgba(45, 212, 191, 0.28), transparent 55%),
-                radial-gradient(circle at 85% 85%, rgba(0, 128, 128, 0.32), transparent 50%),
-                linear-gradient(160deg, rgba(4, 20, 23, 0.92) 0%, rgba(6, 36, 41, 0.88) 100%);
+                radial-gradient(circle at 20% 20%, rgba(245, 196, 81, 0.24), transparent 55%),
+                radial-gradient(circle at 85% 85%, rgba(58, 16, 20, 0.65), transparent 50%),
+                linear-gradient(160deg, #2b0c10 0%, #1C0F12 100%);
             border-right: 1px solid var(--cinemi-glass-border);
             position: relative;
         }
 
         .auth-showcase-badge {
-            background: rgba(45, 212, 191, 0.14);
-            border: 1px solid rgba(94, 234, 212, 0.35);
-            color: #5eead4;
+            background: rgba(245, 196, 81, 0.14);
+            border: 1px solid rgba(245, 196, 81, 0.38);
+            color: var(--cinemi-accent-end);
             font-size: 0.78rem;
             padding: 0.35rem 0.75rem;
             border-radius: 999px;
@@ -458,7 +651,7 @@ function getFilmPosterUrl(array $film): ?string
             height: 44px;
             border-radius: 0.85rem;
             background: var(--cinemi-accent-soft);
-            border: 1px solid rgba(94, 234, 212, 0.38);
+            border: 1px solid rgba(245, 196, 81, 0.38);
             color: var(--cinemi-accent);
             display: flex;
             align-items: center;
@@ -468,16 +661,16 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .input-group-cinemi .input-group-text {
-            background-color: rgba(4, 20, 23, 0.85);
-            border-color: rgba(94, 234, 212, 0.2);
-            color: #94a3b8;
+            background-color: rgba(18, 8, 10, 0.85);
+            border-color: rgba(245, 196, 81, 0.2);
+            color: #cbbba8;
         }
 
         .input-group-cinemi .btn-toggle-pw {
-            background-color: rgba(4, 20, 23, 0.85);
-            border: 1px solid rgba(94, 234, 212, 0.2);
+            background-color: rgba(18, 8, 10, 0.85);
+            border: 1px solid rgba(245, 196, 81, 0.2);
             border-left: 0;
-            color: #94a3b8;
+            color: #cbbba8;
         }
 
         .input-group-cinemi .btn-toggle-pw:hover {
@@ -487,25 +680,25 @@ function getFilmPosterUrl(array $film): ?string
         .input-group-cinemi:focus-within .input-group-text,
         .input-group-cinemi:focus-within .btn-toggle-pw {
             border-color: var(--cinemi-accent);
-            color: #5eead4;
+            color: var(--cinemi-accent-end);
         }
 
         .forgot-pw-link {
-            color: #5eead4;
+            color: var(--cinemi-accent-end);
             font-size: 0.82rem;
             font-weight: 600;
             text-decoration: none;
         }
 
         .forgot-pw-link:hover {
-            color: #99f6e4;
+            color: #fff;
             text-decoration: underline;
         }
 
         .badge-teal-date {
-            background: rgba(0, 128, 128, 0.92);
-            border: 1px solid rgba(94, 234, 212, 0.35);
-            color: #fff;
+            background: linear-gradient(135deg, #5a181e 0%, #3A1014 100%);
+            border: 1px solid rgba(245, 196, 81, 0.4);
+            color: #FFD97D;
             font-weight: 700;
         }
 
@@ -517,7 +710,7 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .review-form-box {
-            background: rgba(4, 20, 23, 0.55);
+            background: rgba(18, 8, 10, 0.65);
             border: 1px solid var(--cinemi-glass-border);
             border-radius: 0.85rem;
             padding: 1rem;
@@ -533,7 +726,7 @@ function getFilmPosterUrl(array $film): ?string
             border: none;
             padding: 0.15rem 0.25rem;
             font-size: 1.35rem;
-            color: #475569;
+            color: #5b464a;
             cursor: pointer;
             transition: transform 0.15s ease, color 0.15s ease;
             line-height: 1;
@@ -546,8 +739,8 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .review-item {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(94, 234, 212, 0.14);
+            background: rgba(255, 247, 230, 0.04);
+            border: 1px solid rgba(245, 196, 81, 0.16);
             border-radius: 0.75rem;
             padding: 0.85rem 1rem;
         }
@@ -579,41 +772,42 @@ function getFilmPosterUrl(array $film): ?string
         }
 
         .nav-pills-cinemi .nav-link {
-            color: #94a3b8;
+            color: #cbbba8;
             border-radius: 0.55rem;
         }
 
         .nav-pills-cinemi .nav-link.active {
             background: var(--cinemi-accent-gradient);
-            color: #fff;
-            box-shadow: 0 4px 14px rgba(45, 212, 191, 0.3);
+            color: var(--cinemi-accent-dark);
+            font-weight: 700;
+            box-shadow: 0 4px 14px rgba(245, 196, 81, 0.3);
         }
 
         /* Paginasi */
         .pagination-cinemi .page-link {
-            background: var(--cinemi-glass-bg);
+            background: var(--cinemi-surface);
             border-color: var(--cinemi-glass-border);
-            color: #cbd5e1;
+            color: #e6d8c3;
         }
 
         .pagination-cinemi .page-link:hover {
-            background: var(--cinemi-glass-hover);
+            background: var(--cinemi-surface-hover);
             border-color: var(--cinemi-accent);
-            color: #5eead4;
+            color: var(--cinemi-accent-end);
         }
 
         .pagination-cinemi .page-item.active .page-link {
             background: var(--cinemi-accent-gradient);
             border-color: transparent;
-            color: #fff;
+            color: var(--cinemi-accent-dark);
             font-weight: 700;
-            box-shadow: 0 4px 14px rgba(45, 212, 191, 0.3);
+            box-shadow: 0 4px 14px rgba(245, 196, 81, 0.32);
         }
 
         .pagination-cinemi .page-item.disabled .page-link {
-            background-color: rgba(255, 255, 255, 0.02);
-            border-color: rgba(94, 234, 212, 0.1);
-            color: #475569;
+            background-color: rgba(28, 15, 18, 0.4);
+            border-color: rgba(245, 196, 81, 0.1);
+            color: #6b5357;
         }
 
         .section-title {
@@ -623,8 +817,18 @@ function getFilmPosterUrl(array $film): ?string
 
         footer {
             margin-top: auto;
-            border-top: 1px solid var(--cinemi-glass-border);
-            background-color: rgba(2, 12, 14, 0.9);
+            border-top: 1px solid rgba(245, 196, 81, 0.2);
+            background: linear-gradient(180deg, #160a0c 0%, #0d0506 100%);
+        }
+
+        .footer-link {
+            color: #cbbba8;
+            text-decoration: none;
+            transition: color 0.18s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--cinemi-accent-end);
         }
     </style>
 </head>
@@ -633,7 +837,7 @@ function getFilmPosterUrl(array $film): ?string
     <!-- Bilah Navigasi -->
     <nav class="navbar navbar-expand-lg navbar-cinemi sticky-top">
         <div class="container">
-            <a class="navbar-brand brand-logo d-flex align-items-center gap-2" href="<?= site_url('/') ?>">
+            <a class="navbar-brand brand-logo d-flex align-items-center gap-2" href="/">
                 <i class="bi bi-film text-accent"></i>
                 <span>Cine<span>Mi</span></span>
             </a>
@@ -658,15 +862,10 @@ function getFilmPosterUrl(array $film): ?string
                             <span class="badge rounded-pill text-bg-danger ms-1" id="navFavoritCount"><?= count($favoriteIds ?? []) ?></span>
                         </button>
                     </li>
-                    <li class="nav-item">
-                        <a class="btn btn-sm btn-outline-accent rounded-pill px-3" href="<?= site_url('api/film') ?>" target="_blank">
-                            <i class="bi bi-braces me-1"></i>API JSON
-                        </a>
-                    </li>
                     <?php $isAdmin = ! empty($isLoggedIn) && (($currentUser['role'] ?? '') === 'admin'); ?>
                     <?php if ($isAdmin): ?>
                         <li class="nav-item">
-                            <a class="btn btn-sm btn-outline-info rounded-pill px-3" href="<?= site_url('admin/film') ?>">
+                            <a class="btn btn-sm btn-outline-info rounded-pill px-3" href="/admin/film">
                                 <i class="bi bi-sliders me-1"></i>Kelola Film
                             </a>
                         </li>
@@ -676,7 +875,7 @@ function getFilmPosterUrl(array $film): ?string
                             <span class="badge rounded-pill bg-dark border border-secondary border-opacity-50 text-light px-3 py-2">
                                 <i class="bi bi-person-circle me-1 text-accent"></i><?= esc($currentUser['username']) ?>
                             </span>
-                            <a class="btn btn-sm btn-outline-danger rounded-pill px-3" href="<?= site_url('auth/logout') ?>">
+                            <a class="btn btn-sm btn-outline-danger rounded-pill px-3" href="/auth/logout">
                                 <i class="bi bi-box-arrow-right me-1"></i>Keluar
                             </a>
                         </li>
@@ -692,76 +891,92 @@ function getFilmPosterUrl(array $film): ?string
         </div>
     </nav>
 
-    <!-- Bagian Utama Ringkas & Pencarian + Pill Genre -->
+    <!-- Bagian Utama Cinema Marquee & Pencarian + Pill Genre -->
     <header class="hero-cinemi">
         <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
-                <div>
-                    <h1 class="h3 fw-bold mb-1">
-                        Katalog Film &amp; <span class="text-accent-gradient">Bintang Layar Lebar</span>
-                    </h1>
-                    <p class="text-secondary small mb-0">
-                        Temukan film favorit, jelajahi genre, dan simpan koleksi tontonan Anda di CineMi.
-                    </p>
+            <div class="marquee-hero-box">
+                <!-- 4 Sisi Track Bohlam Marquee Simetris -->
+                <div class="marquee-track-h marquee-track-top" aria-hidden="true">
+                    <?php for ($b = 0; $b < 24; $b++): ?><span class="marquee-bulb <?= $b > 0 && $b < 23 && $b % 2 === 1 ? 'd-none d-md-block' : '' ?>"></span><?php endfor; ?>
                 </div>
-                <span class="small text-secondary">
-                    <strong class="text-light"><?= number_format((int) ($totalFilms ?? count($films))) ?></strong> film tersedia
-                </span>
-            </div>
+                <div class="marquee-track-h marquee-track-bottom" aria-hidden="true">
+                    <?php for ($b = 0; $b < 24; $b++): ?><span class="marquee-bulb <?= $b > 0 && $b < 23 && $b % 2 === 1 ? 'd-none d-md-block' : '' ?>"></span><?php endfor; ?>
+                </div>
+                <div class="marquee-track-v marquee-track-left" aria-hidden="true">
+                    <?php for ($b = 0; $b < 7; $b++): ?><span class="marquee-bulb <?= $b % 2 === 1 ? 'd-none d-md-block' : '' ?>"></span><?php endfor; ?>
+                </div>
+                <div class="marquee-track-v marquee-track-right" aria-hidden="true">
+                    <?php for ($b = 0; $b < 7; $b++): ?><span class="marquee-bulb <?= $b % 2 === 1 ? 'd-none d-md-block' : '' ?>"></span><?php endfor; ?>
+                </div>
 
-            <!-- Formulir Pencarian & Barisan Pill Genre -->
-            <div class="search-panel">
-                <form action="<?= site_url('/') ?>" method="get" id="filterForm" class="row g-2 align-items-center">
-                    <input type="hidden" name="genre" id="genreInput" value="<?= esc($selectedGenre) ?>">
-                    <input type="hidden" name="urut" id="urutHiddenInput" value="<?= esc($selectedSort ?? 'terbaru') ?>">
-                    <div class="col-md-9 col-lg-10">
-                        <div class="input-group">
-                            <span class="input-group-text bg-dark border-secondary border-opacity-25 text-accent">
-                                <i class="bi bi-search"></i>
-                            </span>
-                            <input
-                                type="text"
-                                name="q"
-                                id="searchInput"
-                                class="form-control form-control-cinemi"
-                                placeholder="Cari judul film atau kata kunci sinopsis..."
-                                value="<?= esc($searchQuery) ?>"
-                            >
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3 position-relative" style="z-index: 2;">
+                    <div>
+                        <h1 class="h3 fw-bold mb-1">
+                            Katalog Film &amp; <span class="text-accent-gradient">Bintang Layar Lebar</span>
+                        </h1>
+                        <p class="small mb-0" style="color: var(--cinemi-text-muted);">
+                            Temukan film favorit, jelajahi genre, dan simpan koleksi tontonan Anda di CineMi.
+                        </p>
+                    </div>
+                    <span class="small" style="color: var(--cinemi-text-muted);">
+                        <strong class="text-light"><?= number_format((int) ($totalFilms ?? count($films))) ?></strong> film tersedia
+                    </span>
+                </div>
+
+                <!-- Formulir Pencarian & Barisan Pill Genre -->
+                <div class="search-panel">
+                    <form action="/" method="get" id="filterForm" class="row g-2 align-items-center">
+                        <input type="hidden" name="genre" id="genreInput" value="<?= esc($selectedGenre) ?>">
+                        <input type="hidden" name="urut" id="urutHiddenInput" value="<?= esc($selectedSort ?? 'terbaru') ?>">
+                        <div class="col-md-9 col-lg-10">
+                            <div class="input-group">
+                                <span class="input-group-text search-addon-cinemi">
+                                    <i class="bi bi-search"></i>
+                                </span>
+                                <input
+                                    type="text"
+                                    name="q"
+                                    id="searchInput"
+                                    class="form-control form-control-cinemi"
+                                    placeholder="Cari judul film..."
+                                    value="<?= esc($searchQuery) ?>"
+                                >
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-md-3 col-lg-2 d-flex gap-2">
-                        <button type="submit" class="btn btn-accent w-100">
-                            <i class="bi bi-search me-1"></i>Cari
-                        </button>
-                        <?php if ($searchQuery !== '' || $selectedGenre !== ''): ?>
-                            <a href="<?= site_url('/') ?>" class="btn btn-outline-secondary" title="Atur Ulang Filter">
-                                <i class="bi bi-arrow-counterclockwise"></i>
-                            </a>
-                        <?php endif; ?>
-                    </div>
-                </form>
+                        <div class="col-md-3 col-lg-2 d-flex gap-2">
+                            <button type="submit" class="btn btn-accent w-100">
+                                <i class="bi bi-search me-1"></i>Cari
+                            </button>
+                            <?php if ($searchQuery !== '' || $selectedGenre !== ''): ?>
+                                <a href="/" class="btn btn-outline-secondary" title="Atur Ulang Filter">
+                                    <i class="bi bi-arrow-counterclockwise"></i>
+                                </a>
+                            <?php endif; ?>
+                        </div>
+                    </form>
 
-                <!-- Barisan Pill Genre -->
-                <?php if (! empty($genres)): ?>
-                    <div class="d-flex flex-wrap gap-2 mt-3 pt-2 border-top border-secondary border-opacity-25">
-                        <button
-                            type="button"
-                            class="genre-pill <?= $selectedGenre === '' ? 'active' : '' ?>"
-                            data-genre-id=""
-                        >
-                            Semua
-                        </button>
-                        <?php foreach ($genres as $g): ?>
+                    <!-- Barisan Pill Genre -->
+                    <?php if (! empty($genres)): ?>
+                        <div class="d-flex flex-wrap gap-2 mt-3 pt-2 border-top border-secondary border-opacity-25 genre-pill-bar">
                             <button
                                 type="button"
-                                class="genre-pill <?= ($selectedGenre === (string) $g['id_genre']) ? 'active' : '' ?>"
-                                data-genre-id="<?= esc($g['id_genre']) ?>"
+                                class="genre-pill <?= $selectedGenre === '' ? 'active' : '' ?>"
+                                data-genre-id=""
                             >
-                                <?= esc($g['nama_genre']) ?>
+                                Semua
                             </button>
-                        <?php endforeach; ?>
-                    </div>
-                <?php endif; ?>
+                            <?php foreach ($genres as $g): ?>
+                                <button
+                                    type="button"
+                                    class="genre-pill <?= ($selectedGenre === (string) $g['id_genre']) ? 'active' : '' ?>"
+                                    data-genre-id="<?= esc($g['id_genre']) ?>"
+                                >
+                                    <?= esc($g['nama_genre']) ?>
+                                </button>
+                            <?php endforeach; ?>
+                        </div>
+                    <?php endif; ?>
+                </div>
             </div>
         </div>
     </header>
@@ -808,7 +1023,7 @@ function getFilmPosterUrl(array $film): ?string
                     <p class="text-secondary small mb-3">
                         Coba ubah kata kunci pencarian atau pilih genre lain.
                     </p>
-                    <a href="<?= site_url('/') ?>" class="btn btn-sm btn-accent">Tampilkan Semua Film</a>
+                    <a href="/" class="btn btn-sm btn-accent">Tampilkan Semua Film</a>
                 </div>
             <?php else: ?>
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="filmGrid">
@@ -860,6 +1075,10 @@ function getFilmPosterUrl(array $film): ?string
                                             <?php foreach ($visibleGenres as $gName): ?>
                                                 <span class="genre-tag"><?= esc($gName) ?></span>
                                             <?php endforeach; ?>
+                                            <?php $extraGenreCount = count($genreNames) - count($visibleGenres); ?>
+                                            <?php if ($extraGenreCount > 0): ?>
+                                                <span class="genre-tag text-accent fw-semibold" title="<?= esc(implode(', ', array_slice($genreNames, 2))) ?>">+<?= $extraGenreCount ?></span>
+                                            <?php endif; ?>
                                         <?php else: ?>
                                             <span class="genre-tag">Umum</span>
                                         <?php endif; ?>
@@ -943,12 +1162,12 @@ function getFilmPosterUrl(array $film): ?string
                     <nav aria-label="Navigasi halaman film" class="mt-5 d-flex justify-content-center">
                         <ul class="pagination pagination-cinemi flex-wrap justify-content-center gap-1 mb-0">
                             <li class="page-item <?= $currentPage <= 1 ? 'disabled' : '' ?>">
-                                <a class="page-link rounded-3" href="<?= $currentPage <= 1 ? '#' : esc($pager->getPageURI(1)) ?>" aria-label="Halaman Pertama">
+                                <a class="page-link rounded-3" href="<?= $currentPage <= 1 ? '#' : esc(toRelativePageUrl($pager->getPageURI(1))) ?>" aria-label="Halaman Pertama">
                                     <i class="bi bi-chevron-double-left"></i>
                                 </a>
                             </li>
                             <li class="page-item <?= $currentPage <= 1 ? 'disabled' : '' ?>">
-                                <a class="page-link rounded-3" href="<?= $currentPage <= 1 ? '#' : esc($pager->getPageURI($currentPage - 1)) ?>" aria-label="Sebelumnya">
+                                <a class="page-link rounded-3" href="<?= $currentPage <= 1 ? '#' : esc(toRelativePageUrl($pager->getPageURI($currentPage - 1))) ?>" aria-label="Sebelumnya">
                                     <i class="bi bi-chevron-left"></i>
                                 </a>
                             </li>
@@ -959,7 +1178,7 @@ function getFilmPosterUrl(array $film): ?string
 
                             <?php for ($p = $startPage; $p <= $endPage; $p++): ?>
                                 <li class="page-item <?= $p === $currentPage ? 'active' : '' ?>">
-                                    <a class="page-link rounded-3" href="<?= esc($pager->getPageURI($p)) ?>">
+                                    <a class="page-link rounded-3" href="<?= esc(toRelativePageUrl($pager->getPageURI($p))) ?>">
                                         <?= $p ?>
                                     </a>
                                 </li>
@@ -970,12 +1189,12 @@ function getFilmPosterUrl(array $film): ?string
                             <?php endif; ?>
 
                             <li class="page-item <?= $currentPage >= $totalPages ? 'disabled' : '' ?>">
-                                <a class="page-link rounded-3" href="<?= $currentPage >= $totalPages ? '#' : esc($pager->getPageURI($currentPage + 1)) ?>" aria-label="Berikutnya">
+                                <a class="page-link rounded-3" href="<?= $currentPage >= $totalPages ? '#' : esc(toRelativePageUrl($pager->getPageURI($currentPage + 1))) ?>" aria-label="Berikutnya">
                                     <i class="bi bi-chevron-right"></i>
                                 </a>
                             </li>
                             <li class="page-item <?= $currentPage >= $totalPages ? 'disabled' : '' ?>">
-                                <a class="page-link rounded-3" href="<?= $currentPage >= $totalPages ? '#' : esc($pager->getPageURI($totalPages)) ?>" aria-label="Halaman Terakhir">
+                                <a class="page-link rounded-3" href="<?= $currentPage >= $totalPages ? '#' : esc(toRelativePageUrl($pager->getPageURI($totalPages))) ?>" aria-label="Halaman Terakhir">
                                     <i class="bi bi-chevron-double-right"></i>
                                 </a>
                             </li>
@@ -986,76 +1205,133 @@ function getFilmPosterUrl(array $film): ?string
         </div>
     </main>
 
-    <!-- Bagian: Grid Kartu Artis (Data Dummy Sementara) -->
+    <!-- Bagian: Grid Kartu Artis (Data Live dari API Artis) -->
     <section class="artist-section py-5" id="daftar-artis">
         <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
                 <div>
                     <div class="d-flex align-items-center gap-2 mb-1">
                         <h2 class="h4 section-title mb-0">
-                            <i class="bi bi-person-badge text-accent me-2"></i>Daftar Artis
+                            <i class="bi bi-person-badge text-accent me-2"></i>Daftar Artis Populer
                         </h2>
-                        <span class="badge rounded-pill bg-dark border border-secondary border-opacity-50 text-secondary">
-                            Data Dummy Sementara
-                        </span>
+                        <?php if (! empty($artistsApiOnline)): ?>
+                            <span class="badge rounded-pill bg-dark border border-info border-opacity-50 text-info">
+                                <i class="bi bi-broadcast me-1"></i>Live API Artis
+                            </span>
+                        <?php else: ?>
+                            <span class="badge rounded-pill bg-dark border border-secondary border-opacity-50 text-secondary">
+                                API Artis Offline
+                            </span>
+                        <?php endif; ?>
                     </div>
                     <p class="text-secondary small mb-0">
-                        Menampilkan data artis sementara sebelum terhubung ke API Artis eksternal.
+                        Klik kartu artis untuk melihat daftar filmnya yang tersedia di CineMi.
                     </p>
                 </div>
+
+                <?php if (! empty($artists)): ?>
+                    <div class="d-flex align-items-center gap-2">
+                        <label for="artistSortSelect" class="small text-secondary text-nowrap mb-0">
+                            <i class="bi bi-sort-down text-accent me-1"></i>Urutkan:
+                        </label>
+                        <select id="artistSortSelect" class="form-select form-select-sm form-select-cinemi" style="min-width: 170px;" aria-label="Urutkan artis">
+                            <option value="film_terbanyak" selected>Film Terbanyak</option>
+                            <option value="nama_az">Nama (A-Z)</option>
+                        </select>
+                    </div>
+                <?php endif; ?>
             </div>
 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
-                <?php foreach ($artists as $artist): ?>
-                    <?php
-                        $parts = preg_split('/\s+/', trim($artist['nama']));
-                        $initials = '';
-                        foreach (array_slice($parts, 0, 2) as $part) {
-                            $initials .= mb_strtoupper(mb_substr($part, 0, 1));
-                        }
-                    ?>
-                    <div class="col">
-                        <div class="artist-card d-flex flex-column">
-                            <div class="d-flex align-items-center gap-3 mb-3">
-                                <div class="artist-avatar" style="background-color: <?= esc($artist['warna']) ?>;">
-                                    <?= esc($initials) ?>
+            <?php if (empty($artists)): ?>
+                <div class="text-center py-5 rounded-4 border border-secondary border-opacity-25 bg-dark bg-opacity-25">
+                    <i class="bi bi-wifi-off fs-2 text-secondary d-block mb-2"></i>
+                    <h3 class="h6 text-light mb-1">Data artis belum tersedia</h3>
+                    <p class="text-secondary small mb-0">
+                        Layanan API Artis sedang tidak terjangkau atau belum mengembalikan data.
+                    </p>
+                </div>
+            <?php else: ?>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4" id="artistGrid">
+                    <?php foreach ($artists as $idx => $artist): ?>
+                        <?php
+                            $artistName = (string) ($artist['nama_aktor'] ?? 'Tanpa Nama');
+                            $actorId    = (int) ($artist['id_tmdb'] ?? 0);
+                            $filmTotal  = (int) ($artist['jumlah_film'] ?? 0);
+                            $parts      = preg_split('/\s+/', trim($artistName));
+                            $initials   = '';
+                            foreach (array_slice($parts, 0, 2) as $part) {
+                                $initials .= mb_strtoupper(mb_substr($part, 0, 1));
+                            }
+                        ?>
+                        <div
+                            class="col artist-item <?= $idx >= 12 ? 'd-none' : '' ?>"
+                            data-actor-id="<?= esc($actorId) ?>"
+                            data-actor-name="<?= esc($artistName) ?>"
+                            data-film-count="<?= esc($filmTotal) ?>"
+                        >
+                            <div class="artist-card d-flex flex-column" role="button" tabindex="0">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <div class="artist-avatar" style="background-color: <?= esc($artist['warna'] ?? '#0ea5e9') ?>;">
+                                        <?= esc($initials ?: '?') ?>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <h3 class="h6 fw-bold text-white mb-1 text-truncate" title="<?= esc($artistName) ?>">
+                                            <?= esc($artistName) ?>
+                                        </h3>
+                                        <?php if ($actorId > 0): ?>
+                                            <span class="badge bg-dark border border-secondary border-opacity-50 text-secondary fw-normal">
+                                                TMDB #<?= esc($actorId) ?>
+                                            </span>
+                                        <?php endif; ?>
+                                    </div>
                                 </div>
-                                <div>
-                                    <h3 class="h6 fw-bold text-white mb-1"><?= esc($artist['nama']) ?></h3>
-                                    <span class="badge bg-dark border border-secondary border-opacity-50 text-light fw-normal">
-                                        <?= esc($artist['peran']) ?>
-                                    </span>
-                                </div>
-                            </div>
 
-                            <p class="small text-secondary mb-3 flex-grow-1">
-                                <?= esc($artist['bio']) ?>
-                            </p>
-
-                            <div class="pt-2 border-top border-secondary border-opacity-25 small">
-                                <div class="d-flex justify-content-between text-secondary mb-1">
-                                    <span><i class="bi bi-geo-alt me-1 text-accent"></i><?= esc($artist['negara']) ?></span>
-                                    <span><i class="bi bi-film me-1 text-accent"></i><?= esc($artist['jumlah_film']) ?> film</span>
-                                </div>
-                                <div class="text-truncate text-light-emphasis" title="<?= esc($artist['film_populer']) ?>">
-                                    <span class="text-secondary">Populer:</span> <?= esc($artist['film_populer']) ?>
+                                <div class="mt-auto pt-2 border-top border-secondary border-opacity-25 small d-flex justify-content-between align-items-center text-secondary">
+                                    <span><i class="bi bi-film me-1 text-accent"></i><?= number_format($filmTotal) ?> film</span>
+                                    <span class="text-accent fw-semibold">Filmografi <i class="bi bi-chevron-right"></i></span>
                                 </div>
                             </div>
                         </div>
+                    <?php endforeach; ?>
+                </div>
+
+                <?php if (count($artists) > 12): ?>
+                    <div class="text-center mt-4">
+                        <button type="button" class="btn btn-outline-accent rounded-pill px-4" id="btnToggleMoreArtists">
+                            <i class="bi bi-chevron-down me-1"></i>Lihat lebih banyak (<?= count($artists) - 12 ?> lainnya)
+                        </button>
                     </div>
-                <?php endforeach; ?>
-            </div>
+                <?php endif; ?>
+            <?php endif; ?>
         </div>
     </section>
 
-    <!-- Kaki Halaman -->
-    <footer class="py-4">
-        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small text-secondary">
-            <div>
-                <strong class="text-light">Cine<span class="text-accent">Mi</span></strong> &mdash; Portal Film CodeIgniter 4
+    <!-- Kaki Halaman 2 Kolom -->
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25 justify-content-between align-items-start">
+                <div class="col-md-7">
+                    <div class="brand-logo d-flex align-items-center gap-2 mb-2">
+                        <i class="bi bi-film text-accent"></i>
+                        <span>Cine<span>Mi</span></span>
+                    </div>
+                    <p class="small mb-0" style="color: var(--cinemi-text-muted); line-height: 1.65; max-width: 460px;">
+                        Portal sinema modern untuk menjelajahi ribuan katalog film, daftar pemeran populer, ulasan pengguna, dan koleksi favorit Anda.
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-lg-3">
+                    <h6 class="text-uppercase small fw-bold text-accent mb-3">Navigasi</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small mb-0">
+                        <li><a href="#katalog-film" class="footer-link"><i class="bi bi-chevron-right me-1 text-accent"></i>Katalog Film</a></li>
+                        <li><a href="#daftar-artis" class="footer-link"><i class="bi bi-chevron-right me-1 text-accent"></i>Daftar Artis</a></li>
+                        <li><a href="#btnNavFavorit" class="footer-link" onclick="document.getElementById('btnNavFavorit')?.click(); return false;"><i class="bi bi-chevron-right me-1 text-accent"></i>Favorit Saya</a></li>
+                    </ul>
+                </div>
             </div>
-            <div>
-                API Film aktif di <code>/api/film</code> &bull; Portal Web di <code>/</code>
+
+            <div class="pt-3 text-center small" style="color: var(--cinemi-text-muted);">
+                &copy; 2026 <strong class="text-light">Cine<span class="text-accent">Mi</span></strong>. Seluruh hak cipta dilindungi.
             </div>
         </div>
     </footer>
@@ -1101,6 +1377,30 @@ function getFilmPosterUrl(array $film): ?string
                             </div>
                             <p class="text-light mb-2" style="line-height: 1.7;" id="modalSinopsis">-</p>
                             <div class="small text-secondary d-none" id="translateStatus"></div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian Pemeran / Cast -->
+                    <div class="reviews-section">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                            <h6 class="fw-bold text-white mb-0">
+                                <i class="bi bi-people text-accent me-2"></i>Pemeran / Cast
+                            </h6>
+                            <span class="small text-secondary" id="modalCastCount"></span>
+                        </div>
+                        <div class="mb-2 d-none" id="castSearchWrap">
+                            <div class="input-group input-group-sm input-group-cinemi">
+                                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                <input type="text" class="form-control form-control-cinemi" id="castSearchInput" placeholder="Cari pemeran atau karakter...">
+                            </div>
+                        </div>
+                        <div id="modalCastScrollBox">
+                            <div id="modalCastContainer" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-2">
+                                <div class="col-12 text-center py-2 small text-secondary">Memuat daftar pemeran...</div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-2 d-none" id="modalCastToggleWrap">
+                            <button type="button" class="btn btn-sm btn-outline-accent rounded-pill px-3" id="btnToggleAllCast"></button>
                         </div>
                     </div>
 
@@ -1347,6 +1647,34 @@ function getFilmPosterUrl(array $film): ?string
         </div>
     </div>
 
+    <!-- Modal Filmografi Artis -->
+    <div class="modal fade modal-cinemi" id="artistFilmModal" tabindex="-1" aria-labelledby="artistFilmModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <button type="button" class="btn btn-sm btn-outline-accent rounded-pill mb-2 d-none" id="btnBackToOriginFilm">
+                            <i class="bi bi-arrow-left me-1"></i>Kembali ke <span id="originFilmLabel">Film</span>
+                        </button>
+                        <h5 class="modal-title fw-bold text-white mb-0" id="artistFilmModalLabel">
+                            <i class="bi bi-person-badge text-accent me-2"></i>Filmografi Artis
+                        </h5>
+                        <div class="small text-secondary mt-1" id="artistFilmSubtitle">Memuat filmografi...</div>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body" id="artistFilmModalBody">
+                    <div class="text-center py-4 text-secondary">
+                        <span class="spinner-border spinner-border-sm me-2"></span>Memuat filmografi artis...
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Modal Favorit Saya -->
     <div class="modal fade modal-cinemi" id="favoritModal" tabindex="-1" aria-labelledby="favoritModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
@@ -1404,8 +1732,8 @@ function getFilmPosterUrl(array $film): ?string
                                     <div class="d-flex flex-wrap gap-2">
                                         <?php foreach ($genres as $g): ?>
                                             <div>
-                                                <input type="checkbox" class="btn-check portal-admin-genre-cb" id="padm_g_<?= esc($g['id_genre']) ?>" value="<?= esc($g['id_genre']) ?>">
-                                                <label class="genre-pill" for="padm_g_<?= esc($g['id_genre']) ?>"><?= esc($g['nama_genre']) ?></label>
+                                                <input type="checkbox" name="genres[]" class="btn-check portal-admin-genre-cb" id="padm_g_<?= esc($g['id_genre']) ?>" value="<?= esc($g['id_genre']) ?>" autocomplete="off">
+                                                <label class="admin-genre-pill" for="padm_g_<?= esc($g['id_genre']) ?>"><?= esc($g['nama_genre']) ?></label>
                                             </div>
                                         <?php endforeach; ?>
                                     </div>
@@ -1434,15 +1762,39 @@ function getFilmPosterUrl(array $film): ?string
         (function () {
             const isLoggedIn = <?= ! empty($isLoggedIn) ? 'true' : 'false' ?>;
             const favoriteIdSet = new Set(<?= json_encode(array_values($favoriteIds ?? [])) ?>.map(Number));
-            const authLoginUrl = '<?= site_url('auth/login') ?>';
-            const authRegisterUrl = '<?= site_url('auth/register') ?>';
-            const authResetUrl = '<?= site_url('auth/reset-password') ?>';
-            const favoritListUrl = '<?= site_url('favorit') ?>';
-            const favoritToggleUrl = '<?= site_url('favorit/toggle') ?>';
-            const posterProxyEndpoint = '<?= site_url('portal/poster') ?>';
-            const ulasanBaseUrl = '<?= site_url('ulasan') ?>';
-            const ulasanSimpanUrl = '<?= site_url('ulasan/simpan') ?>';
-            const ulasanHapusBaseUrl = '<?= site_url('ulasan/hapus') ?>';
+            const authLoginUrl = '/auth/login';
+            const authRegisterUrl = '/auth/register';
+            const authResetUrl = '/auth/reset-password';
+            const favoritListUrl = '/favorit';
+            const favoritToggleUrl = '/favorit/toggle';
+            const posterProxyEndpoint = '/portal/poster';
+            const castProxyBaseUrl = '/portal/cast';
+            const artistFilmBaseUrl = '/portal/artis';
+            const ulasanBaseUrl = '/ulasan';
+            const ulasanSimpanUrl = '/ulasan/simpan';
+            const ulasanHapusBaseUrl = '/ulasan/hapus';
+
+            // Helper agar hanya 1 modal terbuka dalam satu waktu (tidak menumpuk)
+            function openExclusiveModal(targetModalEl, onShown) {
+                if (!targetModalEl) return;
+                const activeModals = Array.from(document.querySelectorAll('.modal.show')).filter(el => el !== targetModalEl);
+
+                const showTarget = function () {
+                    if (typeof onShown === 'function') {
+                        targetModalEl.addEventListener('shown.bs.modal', onShown, { once: true });
+                    }
+                    bootstrap.Modal.getOrCreateInstance(targetModalEl).show();
+                };
+
+                if (activeModals.length === 0) {
+                    showTarget();
+                    return;
+                }
+
+                const topModalEl = activeModals[0];
+                topModalEl.addEventListener('hidden.bs.modal', showTarget, { once: true });
+                bootstrap.Modal.getOrCreateInstance(topModalEl).hide();
+            }
 
             // Cache terjemahan sinopsis per id_film
             const translationCache = new Map();
@@ -1575,14 +1927,14 @@ function getFilmPosterUrl(array $film): ?string
 
             async function fetchPosterFromProxy(title) {
                 if (!title) return null;
-                const cacheKey = 'cinestar_poster_v2_' + title.toLowerCase();
+                const cacheKey = 'cinemi_poster_v2_' + title.toLowerCase();
                 try {
-                    const cached = sessionStorage.getItem(cacheKey);
+                    const cached = localStorage.getItem(cacheKey);
                     if (cached) {
                         return cached;
                     }
                 } catch (_) {
-                    // Abaikan jika sessionStorage tidak tersedia
+                    // Abaikan jika localStorage tidak tersedia
                 }
 
                 try {
@@ -1593,7 +1945,7 @@ function getFilmPosterUrl(array $film): ?string
                     const posterUrl = data?.poster || '';
                     if (posterUrl) {
                         try {
-                            sessionStorage.setItem(cacheKey, posterUrl);
+                            localStorage.setItem(cacheKey, posterUrl);
                         } catch (_) {}
                         return posterUrl;
                     }
@@ -1678,6 +2030,7 @@ function getFilmPosterUrl(array $film): ?string
                         });
                     }
 
+                    loadFilmCast(currentFilmId);
                     loadFilmReviews(currentFilmId);
 
                     const modalAdminEdit = document.getElementById('modalBtnAdminEdit');
@@ -1751,15 +2104,12 @@ function getFilmPosterUrl(array $film): ?string
                 });
             }
 
-            // Filter pill genre, urutkan & pencarian
+            // Filter pill genre, urutkan & pencarian (dikirim ke server agar mencari seluruh database & reset ke page=1)
             const filterForm = document.getElementById('filterForm');
-            const searchInput = document.getElementById('searchInput');
             const genreInput = document.getElementById('genreInput');
             const urutHiddenInput = document.getElementById('urutHiddenInput');
             const sortSelect = document.getElementById('sortSelect');
-            const genrePills = document.querySelectorAll('.genre-pill');
-            const filmItems = document.querySelectorAll('.film-item');
-            const emptyState = document.getElementById('emptyFilterState');
+            const genrePills = document.querySelectorAll('.search-panel .genre-pill');
 
             if (sortSelect && filterForm) {
                 sortSelect.addEventListener('change', function () {
@@ -1768,34 +2118,6 @@ function getFilmPosterUrl(array $film): ?string
                     }
                     filterForm.submit();
                 });
-            }
-
-            function applyQuickPageFilter() {
-                if (filmItems.length === 0) return;
-
-                const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
-                let visibleCount = 0;
-
-                filmItems.forEach(function (item) {
-                    const title = item.getAttribute('data-title') || '';
-                    const synopsis = item.getAttribute('data-synopsis') || '';
-                    const matchesQuery = query === '' || title.includes(query) || synopsis.includes(query);
-
-                    if (matchesQuery) {
-                        item.classList.remove('d-none');
-                        visibleCount++;
-                    } else {
-                        item.classList.add('d-none');
-                    }
-                });
-
-                if (emptyState) {
-                    emptyState.classList.toggle('d-none', visibleCount > 0);
-                }
-            }
-
-            if (searchInput) {
-                searchInput.addEventListener('input', applyQuickPageFilter);
             }
 
             genrePills.forEach(function (pill) {
@@ -2163,6 +2485,308 @@ function getFilmPosterUrl(array $film): ?string
                 });
             }
 
+            // Muat daftar Pemeran / Cast dari proxy API Artis & Filmografi Artis
+            const modalCastScrollBox = document.getElementById('modalCastScrollBox');
+            const modalCastContainer = document.getElementById('modalCastContainer');
+            const modalCastCount = document.getElementById('modalCastCount');
+            const castSearchWrap = document.getElementById('castSearchWrap');
+            const castSearchInput = document.getElementById('castSearchInput');
+            const modalCastToggleWrap = document.getElementById('modalCastToggleWrap');
+            const btnToggleAllCast = document.getElementById('btnToggleAllCast');
+            const artistFilmModalEl = document.getElementById('artistFilmModal');
+            const artistFilmModalLabel = document.getElementById('artistFilmModalLabel');
+            const artistFilmSubtitle = document.getElementById('artistFilmSubtitle');
+            const artistFilmModalBody = document.getElementById('artistFilmModalBody');
+            const btnBackToOriginFilm = document.getElementById('btnBackToOriginFilm');
+            const originFilmLabel = document.getElementById('originFilmLabel');
+
+            let activeFilmCastList = [];
+            let showingAllCast = false;
+            let activeFilmTitle = '';
+
+            function renderCastGrid() {
+                if (!modalCastContainer) return;
+                const total = activeFilmCastList.length;
+                const query = showingAllCast && castSearchInput ? castSearchInput.value.trim().toLowerCase() : '';
+
+                const filteredList = query
+                    ? activeFilmCastList.filter(function (member) {
+                        const nama = (member.nama_aktor || '').toLowerCase();
+                        const peran = (member.peran || '').toLowerCase();
+                        return nama.includes(query) || peran.includes(query);
+                    })
+                    : activeFilmCastList;
+
+                const visibleList = showingAllCast ? filteredList : filteredList.slice(0, 12);
+
+                if (modalCastScrollBox) {
+                    modalCastScrollBox.classList.toggle('cast-scroll-box', showingAllCast);
+                    if (!showingAllCast) {
+                        modalCastScrollBox.scrollTop = 0;
+                    }
+                }
+
+                if (castSearchWrap) {
+                    castSearchWrap.classList.toggle('d-none', !showingAllCast);
+                }
+
+                if (modalCastCount) {
+                    if (!showingAllCast && total > 12) {
+                        modalCastCount.textContent = 'Menampilkan 12 dari ' + total + ' pemeran';
+                    } else if (query) {
+                        modalCastCount.textContent = 'Ditemukan ' + filteredList.length + ' dari ' + total + ' pemeran';
+                    } else {
+                        modalCastCount.textContent = total + ' pemeran';
+                    }
+                }
+
+                modalCastContainer.innerHTML = '';
+                if (visibleList.length === 0) {
+                    modalCastContainer.innerHTML = '<div class="col-12"><div class="review-item small text-secondary text-center">Tidak ada pemeran atau karakter yang cocok.</div></div>';
+                } else {
+                    visibleList.forEach(function (member) {
+                        const col = document.createElement('div');
+                        col.className = 'col';
+
+                        const card = document.createElement('div');
+                        card.className = 'review-item cast-clickable h-100 py-2 px-3';
+                        card.setAttribute('role', 'button');
+                        card.setAttribute('tabindex', '0');
+
+                        const actorName = document.createElement('div');
+                        actorName.className = 'fw-semibold text-white small text-truncate';
+                        actorName.title = member.nama_aktor || '-';
+                        actorName.textContent = member.nama_aktor || '-';
+
+                        const roleName = document.createElement('div');
+                        roleName.className = 'small text-secondary text-truncate';
+                        roleName.title = member.peran || 'Pemeran';
+                        roleName.textContent = member.peran ? ('sebagai ' + member.peran) : 'Pemeran';
+
+                        card.appendChild(actorName);
+                        card.appendChild(roleName);
+
+                        if (member.id_tmdb) {
+                            card.addEventListener('click', function () {
+                                openArtistFilmography(member.id_tmdb, member.nama_aktor || 'Artis', {
+                                    id: currentFilmId,
+                                    judul: activeFilmTitle
+                                });
+                            });
+                        }
+
+                        col.appendChild(card);
+                        modalCastContainer.appendChild(col);
+                    });
+                }
+
+                if (modalCastToggleWrap && btnToggleAllCast) {
+                    if (total > 12) {
+                        modalCastToggleWrap.classList.remove('d-none');
+                        btnToggleAllCast.textContent = showingAllCast
+                            ? 'Tampilkan lebih sedikit'
+                            : 'Lihat semua pemeran (' + total + ')';
+                    } else {
+                        modalCastToggleWrap.classList.add('d-none');
+                    }
+                }
+            }
+
+            if (btnToggleAllCast) {
+                btnToggleAllCast.addEventListener('click', function () {
+                    showingAllCast = !showingAllCast;
+                    if (!showingAllCast && castSearchInput) {
+                        castSearchInput.value = '';
+                    }
+                    renderCastGrid();
+                });
+            }
+
+            if (castSearchInput) {
+                castSearchInput.addEventListener('input', function () {
+                    if (showingAllCast) {
+                        renderCastGrid();
+                    }
+                });
+            }
+
+            async function loadFilmCast(filmId) {
+                if (!filmId || !modalCastContainer) return;
+                activeFilmCastList = [];
+                showingAllCast = false;
+                if (castSearchInput) castSearchInput.value = '';
+                if (castSearchWrap) castSearchWrap.classList.add('d-none');
+                if (modalCastScrollBox) modalCastScrollBox.classList.remove('cast-scroll-box');
+                activeFilmTitle = document.getElementById('filmDetailModalLabel')?.textContent || 'Film';
+                if (modalCastCount) modalCastCount.textContent = '';
+                if (modalCastToggleWrap) modalCastToggleWrap.classList.add('d-none');
+                modalCastContainer.innerHTML = '<div class="col-12 text-center py-2 small text-secondary"><span class="spinner-border spinner-border-sm me-2"></span>Memuat daftar pemeran...</div>';
+
+                try {
+                    const res = await fetch(castProxyBaseUrl + '/' + encodeURIComponent(filmId), {
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    const data = await res.json();
+
+                    if (!data.api_online) {
+                        modalCastContainer.innerHTML = '<div class="col-12"><div class="review-item small text-secondary text-center"><i class="bi bi-wifi-off me-1"></i>Layanan API Artis sedang offline atau tidak terjangkau.</div></div>';
+                        return;
+                    }
+
+                    const castList = Array.isArray(data.cast) ? data.cast : [];
+                    if (castList.length === 0) {
+                        modalCastContainer.innerHTML = '<div class="col-12"><div class="review-item small text-secondary text-center">Belum ada data pemeran untuk film ini.</div></div>';
+                        return;
+                    }
+
+                    activeFilmCastList = castList;
+                    renderCastGrid();
+                } catch (_) {
+                    modalCastContainer.innerHTML = '<div class="col-12"><div class="review-item small text-secondary text-center"><i class="bi bi-wifi-off me-1"></i>Gagal memuat daftar pemeran.</div></div>';
+                }
+            }
+
+            async function openArtistFilmography(actorId, actorName, originFilm) {
+                if (!actorId || !artistFilmModalEl) return;
+
+                if (artistFilmModalLabel) {
+                    artistFilmModalLabel.innerHTML = '<i class="bi bi-person-badge text-accent me-2"></i>' + escapeHtml(actorName);
+                }
+                if (artistFilmSubtitle) {
+                    artistFilmSubtitle.textContent = 'TMDB #' + actorId + ' • Mengambil daftar film di CineMi...';
+                }
+                if (artistFilmModalBody) {
+                    artistFilmModalBody.innerHTML = '<div class="text-center py-4 text-secondary"><span class="spinner-border spinner-border-sm me-2"></span>Memuat filmografi artis...</div>';
+                }
+
+                if (btnBackToOriginFilm && originFilmLabel) {
+                    if (originFilm && originFilm.id && originFilm.judul) {
+                        originFilmLabel.textContent = originFilm.judul;
+                        btnBackToOriginFilm.classList.remove('d-none');
+                    } else {
+                        btnBackToOriginFilm.classList.add('d-none');
+                    }
+                }
+
+                openExclusiveModal(artistFilmModalEl);
+
+                try {
+                    const res = await fetch(artistFilmBaseUrl + '/' + encodeURIComponent(actorId) + '/film', {
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    const data = await res.json();
+
+                    if (!data.api_online) {
+                        if (artistFilmSubtitle) artistFilmSubtitle.textContent = 'API Artis sedang offline';
+                        if (artistFilmModalBody) {
+                            artistFilmModalBody.innerHTML = '<div class="text-center py-4 text-secondary"><i class="bi bi-wifi-off fs-2 d-block mb-2"></i>Layanan API Artis sedang offline atau tidak terjangkau.</div>';
+                        }
+                        return;
+                    }
+
+                    const films = Array.isArray(data.films) ? data.films : [];
+                    if (artistFilmSubtitle) {
+                        artistFilmSubtitle.textContent = films.length + ' film ditemukan di katalog CineMi';
+                    }
+
+                    if (films.length === 0) {
+                        if (artistFilmModalBody) {
+                            artistFilmModalBody.innerHTML = '<div class="text-center py-4 text-secondary">Belum ada film artis ini yang cocok di database CineMi.</div>';
+                        }
+                        return;
+                    }
+
+                    const list = document.createElement('div');
+                    list.className = 'd-flex flex-column gap-2';
+
+                    films.forEach(function (f) {
+                        const isOrigin = originFilm && Number(originFilm.id) === Number(f.id_film);
+                        const item = document.createElement('div');
+                        item.className = 'review-item d-flex justify-content-between align-items-center gap-3';
+
+                        const left = document.createElement('div');
+                        left.innerHTML =
+                            '<div class="fw-bold text-white">' +
+                            escapeHtml(f.judul || '-') +
+                            (isOrigin ? ' <span class="badge badge-teal-date ms-1">Sedang dilihat</span>' : '') +
+                            '</div>' +
+                            '<div class="small text-secondary mt-1">' +
+                            '<span class="text-accent fw-semibold">' + escapeHtml(f.tahun_rilis || '-') + '</span> &bull; ' +
+                            '<span><i class="bi bi-star-fill text-accent me-1"></i>' + escapeHtml(f.rating || '-') + '</span>' +
+                            (f.peran ? ' &bull; sebagai <span class="text-light">' + escapeHtml(f.peran) + '</span>' : '') +
+                            '</div>';
+
+                        item.appendChild(left);
+                        list.appendChild(item);
+                    });
+
+                    if (artistFilmModalBody) {
+                        artistFilmModalBody.innerHTML = '';
+                        artistFilmModalBody.appendChild(list);
+                    }
+                } catch (_) {
+                    if (artistFilmModalBody) {
+                        artistFilmModalBody.innerHTML = '<div class="text-center py-4 text-danger">Gagal memuat filmografi artis.</div>';
+                    }
+                }
+            }
+
+            if (btnBackToOriginFilm) {
+                btnBackToOriginFilm.addEventListener('click', function () {
+                    openExclusiveModal(detailModal);
+                });
+            }
+
+            // Kontrol Section Daftar Artis: Urutkan, Lihat lebih banyak (12 awal), & Klik card
+            const artistGrid = document.getElementById('artistGrid');
+            const artistSortSelect = document.getElementById('artistSortSelect');
+            const btnToggleMoreArtists = document.getElementById('btnToggleMoreArtists');
+            let showingAllArtists = false;
+
+            function refreshArtistGridDisplay() {
+                if (!artistGrid) return;
+                const items = Array.from(artistGrid.querySelectorAll('.artist-item'));
+                items.forEach(function (item, idx) {
+                    item.classList.toggle('d-none', !showingAllArtists && idx >= 12);
+                });
+                if (btnToggleMoreArtists) {
+                    const extra = items.length - 12;
+                    btnToggleMoreArtists.innerHTML = showingAllArtists
+                        ? '<i class="bi bi-chevron-up me-1"></i>Tampilkan lebih sedikit'
+                        : '<i class="bi bi-chevron-down me-1"></i>Lihat lebih banyak (' + extra + ' lainnya)';
+                }
+            }
+
+            if (artistSortSelect && artistGrid) {
+                artistSortSelect.addEventListener('change', function () {
+                    const items = Array.from(artistGrid.querySelectorAll('.artist-item'));
+                    const mode = artistSortSelect.value;
+
+                    items.sort(function (a, b) {
+                        if (mode === 'nama_az') {
+                            return (a.dataset.actorName || '').localeCompare(b.dataset.actorName || '');
+                        }
+                        return Number(b.dataset.filmCount || 0) - Number(a.dataset.filmCount || 0);
+                    });
+
+                    items.forEach(item => artistGrid.appendChild(item));
+                    refreshArtistGridDisplay();
+                });
+            }
+
+            if (btnToggleMoreArtists) {
+                btnToggleMoreArtists.addEventListener('click', function () {
+                    showingAllArtists = !showingAllArtists;
+                    refreshArtistGridDisplay();
+                });
+            }
+
+            document.querySelectorAll('.artist-item').forEach(function (item) {
+                item.addEventListener('click', function () {
+                    openArtistFilmography(item.dataset.actorId, item.dataset.actorName || 'Artis', null);
+                });
+            });
+
             // Ulasan & Rating Pengguna di Modal Detail Film
             const reviewForm = document.getElementById('reviewForm');
             const reviewStarButtons = document.querySelectorAll('#reviewStarGroup .star-rating-btn');
@@ -2385,8 +3009,8 @@ function getFilmPosterUrl(array $film): ?string
             const adminPortalModal = adminPortalModalEl ? bootstrap.Modal.getOrCreateInstance(adminPortalModalEl) : null;
             const adminPortalForm = document.getElementById('adminPortalForm');
             const adminPortalError = document.getElementById('adminPortalError');
-            const adminUpdateBaseUrl = '<?= site_url('admin/film/update') ?>';
-            const adminHapusBaseUrl = '<?= site_url('admin/film/hapus') ?>';
+            const adminUpdateBaseUrl = '/admin/film/update';
+            const adminHapusBaseUrl = '/admin/film/hapus';
 
             function openPortalAdminEdit(sourceEl) {
                 if (!sourceEl || !adminPortalModal) return;

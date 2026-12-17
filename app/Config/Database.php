@@ -27,21 +27,23 @@ class Database extends Config
     public array $default = [
         'DSN'          => '',
         'hostname'     => 'localhost',
-        'username'     => '',
+        'username'     => 'postgres',
         'password'     => '',
-        'database'     => '',
-        'DBDriver'     => 'MySQLi',
+        'database'     => 'postgres',
+        'schema'       => 'public',
+        'DBDriver'     => 'Postgre',
         'DBPrefix'     => '',
         'pConnect'     => false,
         'DBDebug'      => true,
-        'charset'      => 'utf8mb4',
-        'DBCollat'     => 'utf8mb4_general_ci',
+        'charset'      => 'utf8',
+        'DBCollat'     => '',
         'swapPre'      => '',
         'encrypt'      => false,
         'compress'     => false,
         'strictOn'     => false,
         'failover'     => [],
-        'port'         => 3306,
+        'port'         => 5432,
+        'sslmode'      => '',
         'numberNative' => false,
         'foundRows'    => false,
         'dateFormat'   => [
@@ -194,11 +196,86 @@ class Database extends Config
     {
         parent::__construct();
 
+        $this->applyEnvDatabaseConfig();
+
         // Ensure that we always set the database group to 'tests' if
         // we are currently running an automated test suite, so that
         // we don't overwrite live data on accident.
         if (ENVIRONMENT === 'testing') {
             $this->defaultGroup = 'tests';
+        }
+    }
+
+    /**
+     * Load database configuration from standard environment variables (DATABASE_URL, DB_*, etc.)
+     * including SSL support (sslmode=require) for Supabase / managed PostgreSQL.
+     */
+    private function applyEnvDatabaseConfig(): void
+    {
+        $databaseUrl = env('DATABASE_URL');
+        if (is_string($databaseUrl) && trim($databaseUrl) !== '') {
+            $parts = parse_url(trim($databaseUrl));
+            if (is_array($parts)) {
+                $scheme = strtolower((string) ($parts['scheme'] ?? ''));
+                if (in_array($scheme, ['postgres', 'postgresql', 'pgsql'], true)) {
+                    $this->default['DBDriver'] = 'Postgre';
+                    $this->default['port']     = isset($parts['port']) ? (int) $parts['port'] : 5432;
+                }
+                if (! empty($parts['host'])) {
+                    $this->default['hostname'] = $parts['host'];
+                }
+                if (isset($parts['user'])) {
+                    $this->default['username'] = rawurldecode($parts['user']);
+                }
+                if (isset($parts['pass'])) {
+                    $this->default['password'] = rawurldecode($parts['pass']);
+                }
+                if (! empty($parts['path'])) {
+                    $this->default['database'] = ltrim($parts['path'], '/');
+                }
+                if (! empty($parts['query'])) {
+                    parse_str($parts['query'], $queryParams);
+                    if (! empty($queryParams['sslmode'])) {
+                        $this->default['sslmode'] = (string) $queryParams['sslmode'];
+                    }
+                }
+            }
+        }
+
+        $envOverrides = [
+            'hostname' => env('DB_HOST'),
+            'username' => env('DB_USERNAME'),
+            'password' => env('DB_PASSWORD'),
+            'database' => env('DB_DATABASE'),
+            'DBDriver' => env('DB_DRIVER'),
+            'schema'   => env('DB_SCHEMA'),
+            'charset'  => env('DB_CHARSET'),
+            'sslmode'  => env('database.default.sslmode', env('DB_SSLMODE')),
+        ];
+
+        foreach ($envOverrides as $key => $value) {
+            if ($value !== null && $value !== '') {
+                $this->default[$key] = (string) $value;
+            }
+        }
+
+        $port = env('DB_PORT');
+        if ($port !== null && $port !== '') {
+            $this->default['port'] = (int) $port;
+        }
+
+        $dbDebug = env('DB_DEBUG');
+        if ($dbDebug !== null && $dbDebug !== '') {
+            $this->default['DBDebug'] = filter_var($dbDebug, FILTER_VALIDATE_BOOLEAN);
+        } elseif (ENVIRONMENT === 'production') {
+            $this->default['DBDebug'] = false;
+        }
+
+        if ($this->default['DBDriver'] === 'Postgre' && empty($this->default['sslmode'])) {
+            $host = strtolower((string) $this->default['hostname']);
+            if (str_contains($host, 'supabase.co') || str_contains($host, 'supabase.com')) {
+                $this->default['sslmode'] = 'require';
+            }
         }
     }
 }

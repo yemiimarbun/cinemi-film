@@ -90,10 +90,21 @@
         .genre-check-pill {
             cursor: pointer;
             border: 1px solid rgba(94, 234, 212, 0.22);
-            background: rgba(255, 255, 255, 0.04);
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: #cbd5e1;
             border-radius: 999px;
-            padding: 0.28rem 0.75rem;
+            padding: 0.32rem 0.85rem;
             font-size: 0.8rem;
+            transition: all 0.18s ease;
+            user-select: none;
+        }
+
+        .genre-check-pill:hover {
+            border-color: var(--cinemi-accent);
+            color: #5eead4;
+            background: rgba(45, 212, 191, 0.14);
         }
 
         .genre-check-input:checked + .genre-check-pill {
@@ -101,6 +112,7 @@
             border-color: transparent;
             color: #fff;
             font-weight: 600;
+            box-shadow: 0 4px 14px rgba(45, 212, 191, 0.32);
         }
 
         .pagination-cinemi .page-link {
@@ -310,7 +322,7 @@
                                 <div class="d-flex flex-wrap gap-2">
                                     <?php foreach ($genres as $g): ?>
                                         <div>
-                                            <input type="checkbox" class="btn-check genre-check-input admin-genre-cb" id="adm_g_<?= esc($g['id_genre']) ?>" value="<?= esc($g['id_genre']) ?>">
+                                            <input type="checkbox" name="genres[]" class="btn-check genre-check-input admin-genre-cb" id="adm_g_<?= esc($g['id_genre']) ?>" value="<?= esc($g['id_genre']) ?>" autocomplete="off">
                                             <label class="genre-check-pill" for="adm_g_<?= esc($g['id_genre']) ?>"><?= esc($g['nama_genre']) ?></label>
                                         </div>
                                     <?php endforeach; ?>
