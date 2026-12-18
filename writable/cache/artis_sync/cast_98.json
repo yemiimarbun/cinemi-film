@@ -1,0 +1,349 @@
+{
+    "updated_at": "2026-12-18T04:58:36+00:00",
+    "id_film": 98,
+    "total_cast": 38,
+    "cast": [
+        {
+            "id_film": 98,
+            "id_tmdb": 934,
+            "nama_aktor": "Russell Crowe",
+            "gender": 2,
+            "peran": "Maximus",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 73421,
+            "nama_aktor": "Joaquin Phoenix",
+            "gender": 2,
+            "peran": "Commodus",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 935,
+            "nama_aktor": "Connie Nielsen",
+            "gender": 1,
+            "peran": "Lucilla",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 936,
+            "nama_aktor": "Oliver Reed",
+            "gender": 2,
+            "peran": "Proximo",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 194,
+            "nama_aktor": "Richard Harris",
+            "gender": 2,
+            "peran": "Marcus Aurelius",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 937,
+            "nama_aktor": "Derek Jacobi",
+            "gender": 2,
+            "peran": "Gracchus",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 938,
+            "nama_aktor": "Djimon Hounsou",
+            "gender": 2,
+            "peran": "Juba",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 939,
+            "nama_aktor": "David Schofield",
+            "gender": 0,
+            "peran": "Falco",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 940,
+            "nama_aktor": "John Shrapnel",
+            "gender": 2,
+            "peran": "Gaius",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 941,
+            "nama_aktor": "Tomas Arana",
+            "gender": 2,
+            "peran": "Quintus",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 942,
+            "nama_aktor": "Ralf Moeller",
+            "gender": 2,
+            "peran": "Hagen",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 2478,
+            "nama_aktor": "Tommy Flanagan",
+            "gender": 2,
+            "peran": "Cicero",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 4012,
+            "nama_aktor": "Spencer Treat Clark",
+            "gender": 2,
+            "peran": "Lucius",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 15196,
+            "nama_aktor": "David Hemmings",
+            "gender": 2,
+            "peran": "Cassius",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 20761,
+            "nama_aktor": "Sven-Ole Thorsen",
+            "gender": 2,
+            "peran": "Tigris",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 58787,
+            "nama_aktor": "Giannina Facio",
+            "gender": 1,
+            "peran": "Maximus' Wife",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1052482,
+            "nama_aktor": "Alun Raglan",
+            "gender": 2,
+            "peran": "Praetorian Guard #1",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 9236,
+            "nama_aktor": "Giorgio Cantarini",
+            "gender": 0,
+            "peran": "Maximus' Son",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1715,
+            "nama_aktor": "David Bailie",
+            "gender": 2,
+            "peran": "Engineer",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 41379,
+            "nama_aktor": "Omid Djalili",
+            "gender": 2,
+            "peran": "Slave Trader",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 80368,
+            "nama_aktor": "Nicholas McGaughey",
+            "gender": 2,
+            "peran": "Praetorian Officer",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 2220,
+            "nama_aktor": "Tony Curran",
+            "gender": 2,
+            "peran": "Assassin #1",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 27408,
+            "nama_aktor": "Mark Lewis",
+            "gender": 2,
+            "peran": "Assassin #2",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 200689,
+            "nama_aktor": "John Quinn",
+            "gender": 2,
+            "peran": "Valerius",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 124314,
+            "nama_aktor": "Al Hunter Ashton",
+            "gender": 2,
+            "peran": "Rome Trainer #1",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 78018,
+            "nama_aktor": "Allan Corduner",
+            "gender": 2,
+            "peran": "Trainer 1",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 96993,
+            "nama_aktor": "Michael Mellinger",
+            "gender": 2,
+            "peran": "Trainer 2",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 27654,
+            "nama_aktor": "Said Amel",
+            "gender": 0,
+            "peran": "Proximo's Man",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1376050,
+            "nama_aktor": "Adam Levy",
+            "gender": 2,
+            "peran": "Officer 1",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1475236,
+            "nama_aktor": "Gilly Gilchrist",
+            "gender": 0,
+            "peran": "Officer 2",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1206006,
+            "nama_aktor": "Malcolm Ellul",
+            "gender": 0,
+            "peran": "Centurion (uncredited)",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1114427,
+            "nama_aktor": "Ray Mangion",
+            "gender": 0,
+            "peran": "Centurion (uncredited)",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1207203,
+            "nama_aktor": "James Fiddy",
+            "gender": 0,
+            "peran": "Roman Soldier (uncredited)",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1207207,
+            "nama_aktor": "João Costa Menezes",
+            "gender": 0,
+            "peran": "Roman Soldier (uncredited)",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 168524,
+            "nama_aktor": "Mike Mitchell",
+            "gender": 0,
+            "peran": "Fighter (uncredited)",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1566178,
+            "nama_aktor": "Norman Campbell Rees",
+            "gender": 0,
+            "peran": "Sedan Chair Carrier (uncredited)",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1566183,
+            "nama_aktor": "Steve Saunders",
+            "gender": 0,
+            "peran": "German Barbarian (uncredited)",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 98,
+            "id_tmdb": 1434599,
+            "nama_aktor": "Brian Smyj",
+            "gender": 0,
+            "peran": "Coliseum Gladiator (uncredited)",
+            "urutan": 38,
+            "foto_url": null
+        }
+    ]
+}

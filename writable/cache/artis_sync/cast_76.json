@@ -1,0 +1,250 @@
+{
+    "updated_at": "2026-12-18T04:58:33+00:00",
+    "id_film": 76,
+    "total_cast": 27,
+    "cast": [
+        {
+            "id_film": 76,
+            "id_tmdb": 569,
+            "nama_aktor": "Ethan Hawke",
+            "gender": 2,
+            "peran": "Jesse",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1146,
+            "nama_aktor": "Julie Delpy",
+            "gender": 1,
+            "peran": "Céline",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 571,
+            "nama_aktor": "Andrea Eckert",
+            "gender": 1,
+            "peran": "Wife on Train",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 572,
+            "nama_aktor": "Hanno Pöschl",
+            "gender": 0,
+            "peran": "Husband on Train",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 573,
+            "nama_aktor": "Karl Bruckschwaiger",
+            "gender": 2,
+            "peran": "Guy on Bridge",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 574,
+            "nama_aktor": "Tex Rubinowitz",
+            "gender": 0,
+            "peran": "Guy on Bridge",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 146859,
+            "nama_aktor": "Erni Mangold",
+            "gender": 1,
+            "peran": "Palm Reader",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3735,
+            "nama_aktor": "Dominik Castell",
+            "gender": 0,
+            "peran": "Street Poet",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3738,
+            "nama_aktor": "Haymon Maria Buttinger",
+            "gender": 0,
+            "peran": "Bartender",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3737,
+            "nama_aktor": "Harold Waiglein",
+            "gender": 0,
+            "peran": "Guitar Player in Club",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3736,
+            "nama_aktor": "Bilge Jeschim",
+            "gender": 0,
+            "peran": "Belly Dancer",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3739,
+            "nama_aktor": "Kurti",
+            "gender": 0,
+            "peran": "Percussionist",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3722,
+            "nama_aktor": "Hans Weingartner",
+            "gender": 2,
+            "peran": "Cafe Patron",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265413,
+            "nama_aktor": "Liese Lyon",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265414,
+            "nama_aktor": "Peter Ily Huemer",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265415,
+            "nama_aktor": "Otto Reiter",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265416,
+            "nama_aktor": "Hubert Fabian Kulterer",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265417,
+            "nama_aktor": "Branko Andric",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265418,
+            "nama_aktor": "Constanze Schweiger",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 3727,
+            "nama_aktor": "John Sloss",
+            "gender": 2,
+            "peran": "Cafe Patron",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265419,
+            "nama_aktor": "Alexandra Seibel",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265420,
+            "nama_aktor": "Georg Schöllhammer",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265421,
+            "nama_aktor": "Christian Ankowitsch",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265422,
+            "nama_aktor": "Wilbirg Reiter",
+            "gender": 0,
+            "peran": "Cafe Patron",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265423,
+            "nama_aktor": "Barbara Klebel",
+            "gender": 0,
+            "peran": "Musician on Boat",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265424,
+            "nama_aktor": "Wolfgang Staribacher",
+            "gender": 0,
+            "peran": "Musician on Boat",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 76,
+            "id_tmdb": 1265425,
+            "nama_aktor": "Wolfgang Glüxam",
+            "gender": 0,
+            "peran": "Harpsichord Player",
+            "urutan": 26,
+            "foto_url": null
+        }
+    ]
+}

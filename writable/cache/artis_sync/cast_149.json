@@ -1,0 +1,115 @@
+{
+    "updated_at": "2026-12-18T04:58:43+00:00",
+    "id_film": 149,
+    "total_cast": 12,
+    "cast": [
+        {
+            "id_film": 149,
+            "id_tmdb": 1678,
+            "nama_aktor": "Mitsuo Iwata",
+            "gender": 0,
+            "peran": "Shôtarô Kaneda (voice)",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1679,
+            "nama_aktor": "Nozomu Sasaki",
+            "gender": 0,
+            "peran": "Tetsuo Shima (voice)",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1680,
+            "nama_aktor": "Mami Koyama",
+            "gender": 1,
+            "peran": "Kei (voice)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1681,
+            "nama_aktor": "Tesshou Genda",
+            "gender": 2,
+            "peran": "Ryûsaku (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1682,
+            "nama_aktor": "Hiroshi Ohtake",
+            "gender": 0,
+            "peran": "Nezu (voice)",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1683,
+            "nama_aktor": "Kōichi Kitamura",
+            "gender": 0,
+            "peran": "Priestess Miyako, Council A (voice)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1684,
+            "nama_aktor": "Yuriko Fuchizaki",
+            "gender": 1,
+            "peran": "Kaori (voice)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1685,
+            "nama_aktor": "Masaaki Ōkura",
+            "gender": 0,
+            "peran": "Yamagata (voice)",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1686,
+            "nama_aktor": "Takeshi Kusao",
+            "gender": 0,
+            "peran": "Kai (voice)",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1687,
+            "nama_aktor": "Kazuhiro Kamifuji",
+            "gender": 0,
+            "peran": "Masaru (No. 27) (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1688,
+            "nama_aktor": "Tatsuhiko Nakamura",
+            "gender": 0,
+            "peran": "Takashi (No. 26) (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 149,
+            "id_tmdb": 1689,
+            "nama_aktor": "Fukue Itô",
+            "gender": 0,
+            "peran": "Kiyoko (No. 25) (voice)",
+            "urutan": 11,
+            "foto_url": null
+        }
+    ]
+}

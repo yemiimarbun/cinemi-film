@@ -1,0 +1,187 @@
+{
+    "updated_at": "2026-12-18T04:58:28+00:00",
+    "id_film": 25,
+    "total_cast": 20,
+    "cast": [
+        {
+            "id_film": 25,
+            "id_tmdb": 134,
+            "nama_aktor": "Jamie Foxx",
+            "gender": 2,
+            "peran": "Staff Sgt. Sykes",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 131,
+            "nama_aktor": "Jake Gyllenhaal",
+            "gender": 2,
+            "peran": "Anthony Swofford",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 132,
+            "nama_aktor": "Scott MacDonald",
+            "gender": 2,
+            "peran": "D.I. Fitch",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 155,
+            "nama_aktor": "Lucas Black",
+            "gender": 2,
+            "peran": "Kruger",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 133,
+            "nama_aktor": "Peter Sarsgaard",
+            "gender": 2,
+            "peran": "Alan Troy",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 10964,
+            "nama_aktor": "Laz Alonso",
+            "gender": 2,
+            "peran": "Ramon Escobar",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/07\/Laz_Alonso_at_53rd_Saturn_Awards_2026.jpg\/500px-Laz_Alonso_at_53rd_Saturn_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 2955,
+            "nama_aktor": "Chris Cooper",
+            "gender": 2,
+            "peran": "Lt. Col. Kazinski",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 49271,
+            "nama_aktor": "Brian Geraghty",
+            "gender": 2,
+            "peran": "Fergus O'Donnell",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 150194,
+            "nama_aktor": "Damion Poitier",
+            "gender": 2,
+            "peran": "Poitier",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 17697,
+            "nama_aktor": "John Krasinski",
+            "gender": 2,
+            "peran": "Corporal Harrigan",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 107939,
+            "nama_aktor": "Jocko Sims",
+            "gender": 2,
+            "peran": "Julius",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 95698,
+            "nama_aktor": "Kevin Foster",
+            "gender": 2,
+            "peran": "Branded Marine",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 1291645,
+            "nama_aktor": "Riad Galayini",
+            "gender": 0,
+            "peran": "Nurse",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 1172840,
+            "nama_aktor": "Craig Coyne",
+            "gender": 0,
+            "peran": "Young Mr. Swofford",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 557545,
+            "nama_aktor": "Katherine Randolph",
+            "gender": 0,
+            "peran": "Young Mrs. Swofford",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 1291646,
+            "nama_aktor": "Honorine Bell",
+            "gender": 0,
+            "peran": "Swoff's Sister",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 81462,
+            "nama_aktor": "Dendrie Taylor",
+            "gender": 1,
+            "peran": "Mrs. Swofford",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 62003,
+            "nama_aktor": "James Morrison",
+            "gender": 2,
+            "peran": "Mr. Swofford",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 945062,
+            "nama_aktor": "Ming Lo",
+            "gender": 2,
+            "peran": "Bored Gunny",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 25,
+            "id_tmdb": 352,
+            "nama_aktor": "Dennis Haysbert",
+            "gender": 2,
+            "peran": "Major Lincoln",
+            "urutan": 20,
+            "foto_url": null
+        }
+    ]
+}

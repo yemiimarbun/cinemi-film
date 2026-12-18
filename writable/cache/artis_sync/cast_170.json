@@ -1,0 +1,205 @@
+{
+    "updated_at": "2026-12-18T04:58:47+00:00",
+    "id_film": 170,
+    "total_cast": 22,
+    "cast": [
+        {
+            "id_film": 170,
+            "id_tmdb": 2037,
+            "nama_aktor": "Cillian Murphy",
+            "gender": 2,
+            "peran": "Jim",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2038,
+            "nama_aktor": "Naomie Harris",
+            "gender": 1,
+            "peran": "Selena",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2050,
+            "nama_aktor": "Noah Huntley",
+            "gender": 2,
+            "peran": "Mark",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2052,
+            "nama_aktor": "Christopher Dunne",
+            "gender": 2,
+            "peran": "Jim's father",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2054,
+            "nama_aktor": "Emma Hitching",
+            "gender": 1,
+            "peran": "Jim's mother",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2056,
+            "nama_aktor": "Alexander Delamere",
+            "gender": 2,
+            "peran": "Mr. Bridges",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2057,
+            "nama_aktor": "Kim McGarrity",
+            "gender": 1,
+            "peran": "Mr. Bridges’ Daughter",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2039,
+            "nama_aktor": "Brendan Gleeson",
+            "gender": 2,
+            "peran": "Frank",
+            "urutan": 7,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/cc\/BansheesBFI131022_%2811_of_22%29_%2852448245670%29_%28Brendan_Gleeson%29.jpg\/500px-BansheesBFI131022_%2811_of_22%29_%2852448245670%29_%28Brendan_Gleeson%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2058,
+            "nama_aktor": "Megan Burns",
+            "gender": 1,
+            "peran": "Hannah",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 1535021,
+            "nama_aktor": "Justin Hackney",
+            "gender": 0,
+            "peran": "Infected Kid",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 68307,
+            "nama_aktor": "Luke Mably",
+            "gender": 2,
+            "peran": "Private Clifton",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2258,
+            "nama_aktor": "Stuart McQuarrie",
+            "gender": 2,
+            "peran": "Seargent Farrell",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 63003,
+            "nama_aktor": "Ricci Harnett",
+            "gender": 2,
+            "peran": "Corporal Mitchell",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 29237,
+            "nama_aktor": "Leo Bill",
+            "gender": 2,
+            "peran": "Private Jones",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 195446,
+            "nama_aktor": "Junior Laniyan",
+            "gender": 0,
+            "peran": "Private Bell",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 82107,
+            "nama_aktor": "Ray Panthaki",
+            "gender": 2,
+            "peran": "Private Bedford",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2040,
+            "nama_aktor": "Christopher Eccleston",
+            "gender": 2,
+            "peran": "Major Henry West",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2060,
+            "nama_aktor": "Alex Palmer",
+            "gender": 0,
+            "peran": "Activist",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2061,
+            "nama_aktor": "Bindu De Stoppani",
+            "gender": 0,
+            "peran": "Activist",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2063,
+            "nama_aktor": "Jukka Hiltunen",
+            "gender": 0,
+            "peran": "Activist",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2065,
+            "nama_aktor": "David Schneider",
+            "gender": 2,
+            "peran": "Scientist",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 170,
+            "id_tmdb": 2066,
+            "nama_aktor": "Toby Sedgwick",
+            "gender": 0,
+            "peran": "Infected Priest",
+            "urutan": 21,
+            "foto_url": null
+        }
+    ]
+}

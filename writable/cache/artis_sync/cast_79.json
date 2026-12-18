@@ -1,0 +1,250 @@
+{
+    "updated_at": "2026-12-18T04:58:34+00:00",
+    "id_film": 79,
+    "total_cast": 27,
+    "cast": [
+        {
+            "id_film": 79,
+            "id_tmdb": 1336,
+            "nama_aktor": "Jet Li",
+            "gender": 2,
+            "peran": "Nameless",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1337,
+            "nama_aktor": "Tony Leung Chiu-Wai",
+            "gender": 2,
+            "peran": "Broken Sword",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1338,
+            "nama_aktor": "Maggie Cheung",
+            "gender": 1,
+            "peran": "Flying Snow",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1341,
+            "nama_aktor": "Donnie Yen",
+            "gender": 2,
+            "peran": "Sky",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1339,
+            "nama_aktor": "Zhang Ziyi",
+            "gender": 1,
+            "peran": "Moon",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1340,
+            "nama_aktor": "Chen Dao-Ming",
+            "gender": 2,
+            "peran": "King of Qin",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1342,
+            "nama_aktor": "Liu Zhong Yuan",
+            "gender": 0,
+            "peran": "Old Scholar",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1343,
+            "nama_aktor": "Zheng Tia Yong",
+            "gender": 0,
+            "peran": "Old Servant",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1344,
+            "nama_aktor": "Yan Qin",
+            "gender": 0,
+            "peran": "Prime Minister",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1345,
+            "nama_aktor": "Chang Xiao Yang",
+            "gender": 0,
+            "peran": "General",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 20904,
+            "nama_aktor": "James Hong",
+            "gender": 2,
+            "peran": "Qin Emperor (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1403596,
+            "nama_aktor": "Xia Bin",
+            "gender": 0,
+            "peran": "Qin Guard #4",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594111,
+            "nama_aktor": "Hua Cao",
+            "gender": 0,
+            "peran": "Qin Guard #2",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1258371,
+            "nama_aktor": "Heizi",
+            "gender": 0,
+            "peran": "Qin Guard #1",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594112,
+            "nama_aktor": "Ma Wen Hua",
+            "gender": 0,
+            "peran": "Head Eunuch",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594113,
+            "nama_aktor": "Xu Kuang Hua",
+            "gender": 0,
+            "peran": "Pianist",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594114,
+            "nama_aktor": "Li Lei",
+            "gender": 0,
+            "peran": "Qin Guard #3",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594115,
+            "nama_aktor": "Emil Lin",
+            "gender": 0,
+            "peran": "Nameless (voice)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 74033,
+            "nama_aktor": "Liu Jie",
+            "gender": 0,
+            "peran": "Qin Guard #6",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 35244,
+            "nama_aktor": "Bruce Locke",
+            "gender": 0,
+            "peran": "Sky (voice)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594117,
+            "nama_aktor": "Jin Ming",
+            "gender": 0,
+            "peran": "Eunuch",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 78578,
+            "nama_aktor": "Angela Oh",
+            "gender": 1,
+            "peran": "Moon (voice)",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594118,
+            "nama_aktor": "Peng Qiang",
+            "gender": 0,
+            "peran": "Qin Guard #5",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 154657,
+            "nama_aktor": "James Sie",
+            "gender": 2,
+            "peran": "Broken Sword (voice)",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 19861,
+            "nama_aktor": "Elizabeth Sung",
+            "gender": 1,
+            "peran": "Flying Snow (voice)",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594119,
+            "nama_aktor": "Shou Xin Wang",
+            "gender": 0,
+            "peran": "Musician",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 79,
+            "id_tmdb": 1594123,
+            "nama_aktor": "Yakun Zhang",
+            "gender": 0,
+            "peran": "The Qin guards' commander",
+            "urutan": 26,
+            "foto_url": null
+        }
+    ]
+}

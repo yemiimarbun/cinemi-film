@@ -1,0 +1,160 @@
+{
+    "updated_at": "2026-12-18T04:58:48+00:00",
+    "id_film": 176,
+    "total_cast": 17,
+    "cast": [
+        {
+            "id_film": 176,
+            "id_tmdb": 2130,
+            "nama_aktor": "Cary Elwes",
+            "gender": 2,
+            "peran": "Dr. Lawrence Gordon",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2047,
+            "nama_aktor": "Danny Glover",
+            "gender": 2,
+            "peran": "Detective David Tapp",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c9\/Danny_Glover_2_%28cropped%29.JPG\/500px-Danny_Glover_2_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2140,
+            "nama_aktor": "Monica Potter",
+            "gender": 1,
+            "peran": "Alison Gordon",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2136,
+            "nama_aktor": "Michael Emerson",
+            "gender": 2,
+            "peran": "Zep Hindle",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2131,
+            "nama_aktor": "Ken Leung",
+            "gender": 2,
+            "peran": "Detective Steven Sing",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2144,
+            "nama_aktor": "Tobin Bell",
+            "gender": 2,
+            "peran": "John Kramer (a.k.a. Jigsaw)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2128,
+            "nama_aktor": "Leigh Whannell",
+            "gender": 2,
+            "peran": "Adam",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2133,
+            "nama_aktor": "Dina Meyer",
+            "gender": 1,
+            "peran": "Kerry",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2134,
+            "nama_aktor": "Mike Butters",
+            "gender": 2,
+            "peran": "Paul",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2135,
+            "nama_aktor": "Paul Gutrecht",
+            "gender": 2,
+            "peran": "Mark",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2137,
+            "nama_aktor": "Benito Martinez",
+            "gender": 2,
+            "peran": "Brett",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2138,
+            "nama_aktor": "Shawnee Smith",
+            "gender": 1,
+            "peran": "Amanda",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2139,
+            "nama_aktor": "Makenzie Vega Norfolk",
+            "gender": 1,
+            "peran": "Diana Gordon",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2141,
+            "nama_aktor": "Ned Bellamy",
+            "gender": 2,
+            "peran": "Jeff",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2142,
+            "nama_aktor": "Alexandra Bokyun Chun",
+            "gender": 1,
+            "peran": "Carla",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 2143,
+            "nama_aktor": "Avner Garbi",
+            "gender": 2,
+            "peran": "Father",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 176,
+            "id_tmdb": 1630461,
+            "nama_aktor": "Hans Raith",
+            "gender": 2,
+            "peran": "Detective (uncredited)",
+            "urutan": 16,
+            "foto_url": null
+        }
+    ]
+}

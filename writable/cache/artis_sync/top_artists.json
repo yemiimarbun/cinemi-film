@@ -1,0 +1,221 @@
+{
+    "updated_at": "2026-12-18T04:58:25+00:00",
+    "artists": [
+        {
+            "id_tmdb": 2231,
+            "nama_aktor": "Samuel L. Jackson",
+            "jumlah_film": 67,
+            "warna": "#0ea5e9"
+        },
+        {
+            "id_tmdb": 380,
+            "nama_aktor": "Robert De Niro",
+            "jumlah_film": 57,
+            "warna": "#ec4899"
+        },
+        {
+            "id_tmdb": 62,
+            "nama_aktor": "Bruce Willis",
+            "jumlah_film": 51,
+            "warna": "#f59e0b"
+        },
+        {
+            "id_tmdb": 1892,
+            "nama_aktor": "Matt Damon",
+            "jumlah_film": 48,
+            "warna": "#8b5cf6"
+        },
+        {
+            "id_tmdb": 192,
+            "nama_aktor": "Morgan Freeman",
+            "jumlah_film": 46,
+            "warna": "#10b981"
+        },
+        {
+            "id_tmdb": 884,
+            "nama_aktor": "Steve Buscemi",
+            "jumlah_film": 43,
+            "warna": "#ef4444"
+        },
+        {
+            "id_tmdb": 3896,
+            "nama_aktor": "Liam Neeson",
+            "jumlah_film": 41,
+            "warna": "#6366f1"
+        },
+        {
+            "id_tmdb": 85,
+            "nama_aktor": "Johnny Depp",
+            "jumlah_film": 40,
+            "warna": "#14b8a6"
+        },
+        {
+            "id_tmdb": 887,
+            "nama_aktor": "Owen Wilson",
+            "jumlah_film": 40,
+            "warna": "#0ea5e9"
+        },
+        {
+            "id_tmdb": 7447,
+            "nama_aktor": "Alec Baldwin",
+            "jumlah_film": 39,
+            "warna": "#ec4899"
+        },
+        {
+            "id_tmdb": 1230,
+            "nama_aktor": "John Goodman",
+            "jumlah_film": 39,
+            "warna": "#f59e0b"
+        },
+        {
+            "id_tmdb": 2963,
+            "nama_aktor": "Nicolas Cage",
+            "jumlah_film": 39,
+            "warna": "#8b5cf6"
+        },
+        {
+            "id_tmdb": 287,
+            "nama_aktor": "Brad Pitt",
+            "jumlah_film": 38,
+            "warna": "#10b981"
+        },
+        {
+            "id_tmdb": 388,
+            "nama_aktor": "Jim Broadbent",
+            "jumlah_film": 38,
+            "warna": "#ef4444"
+        },
+        {
+            "id_tmdb": 2283,
+            "nama_aktor": "Stanley Tucci",
+            "jumlah_film": 38,
+            "warna": "#6366f1"
+        },
+        {
+            "id_tmdb": 5293,
+            "nama_aktor": "Willem Dafoe",
+            "jumlah_film": 38,
+            "warna": "#14b8a6"
+        },
+        {
+            "id_tmdb": 13242,
+            "nama_aktor": "Paul Giamatti",
+            "jumlah_film": 37,
+            "warna": "#0ea5e9"
+        },
+        {
+            "id_tmdb": 23659,
+            "nama_aktor": "Will Ferrell",
+            "jumlah_film": 37,
+            "warna": "#ec4899"
+        },
+        {
+            "id_tmdb": 28633,
+            "nama_aktor": "Richard Jenkins",
+            "jumlah_film": 36,
+            "warna": "#f59e0b"
+        },
+        {
+            "id_tmdb": 4038,
+            "nama_aktor": "Susan Sarandon",
+            "jumlah_film": 36,
+            "warna": "#8b5cf6"
+        },
+        {
+            "id_tmdb": 1532,
+            "nama_aktor": "Bill Murray",
+            "jumlah_film": 35,
+            "warna": "#10b981"
+        },
+        {
+            "id_tmdb": 4690,
+            "nama_aktor": "Christopher Walken",
+            "jumlah_film": 35,
+            "warna": "#ef4444"
+        },
+        {
+            "id_tmdb": 18999,
+            "nama_aktor": "J.K. Simmons",
+            "jumlah_film": 35,
+            "warna": "#6366f1"
+        },
+        {
+            "id_tmdb": 65827,
+            "nama_aktor": "Keith David",
+            "jumlah_film": 35,
+            "warna": "#14b8a6"
+        },
+        {
+            "id_tmdb": 4173,
+            "nama_aktor": "Anthony Hopkins",
+            "jumlah_film": 34,
+            "warna": "#0ea5e9"
+        },
+        {
+            "id_tmdb": 2282,
+            "nama_aktor": "Ben Kingsley",
+            "jumlah_film": 34,
+            "warna": "#ec4899"
+        },
+        {
+            "id_tmdb": 19278,
+            "nama_aktor": "Bill Hader",
+            "jumlah_film": 34,
+            "warna": "#f59e0b"
+        },
+        {
+            "id_tmdb": 28638,
+            "nama_aktor": "David Koechner",
+            "jumlah_film": 34,
+            "warna": "#8b5cf6"
+        },
+        {
+            "id_tmdb": 1461,
+            "nama_aktor": "George Clooney",
+            "jumlah_film": 34,
+            "warna": "#10b981"
+        },
+        {
+            "id_tmdb": 70851,
+            "nama_aktor": "Jack Black",
+            "jumlah_film": 34,
+            "warna": "#ef4444"
+        },
+        {
+            "id_tmdb": 15033,
+            "nama_aktor": "Justin Long",
+            "jumlah_film": 34,
+            "warna": "#6366f1"
+        },
+        {
+            "id_tmdb": 22226,
+            "nama_aktor": "Paul Rudd",
+            "jumlah_film": 34,
+            "warna": "#14b8a6"
+        },
+        {
+            "id_tmdb": 2157,
+            "nama_aktor": "Robin Williams",
+            "jumlah_film": 34,
+            "warna": "#0ea5e9"
+        },
+        {
+            "id_tmdb": 7399,
+            "nama_aktor": "Ben Stiller",
+            "jumlah_film": 33,
+            "warna": "#ec4899"
+        },
+        {
+            "id_tmdb": 1248,
+            "nama_aktor": "Brian Cox",
+            "jumlah_film": 33,
+            "warna": "#f59e0b"
+        },
+        {
+            "id_tmdb": 1204,
+            "nama_aktor": "Julia Roberts",
+            "jumlah_film": 33,
+            "warna": "#8b5cf6"
+        }
+    ]
+}

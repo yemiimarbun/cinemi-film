@@ -1,0 +1,214 @@
+{
+    "updated_at": "2026-12-18T04:58:37+00:00",
+    "id_film": 104,
+    "total_cast": 23,
+    "cast": [
+        {
+            "id_film": 104,
+            "id_tmdb": 679,
+            "nama_aktor": "Franka Potente",
+            "gender": 1,
+            "peran": "Lola",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 677,
+            "nama_aktor": "Moritz Bleibtreu",
+            "gender": 2,
+            "peran": "Manni",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1081,
+            "nama_aktor": "Herbert Knaup",
+            "gender": 2,
+            "peran": "Lola's Father",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1082,
+            "nama_aktor": "Nina Petri",
+            "gender": 0,
+            "peran": "Frau Hansen",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1083,
+            "nama_aktor": "Armin Rohde",
+            "gender": 2,
+            "peran": "Herr Schuster",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1084,
+            "nama_aktor": "Joachim Król",
+            "gender": 2,
+            "peran": "Homeless Man",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1086,
+            "nama_aktor": "Heino Ferch",
+            "gender": 2,
+            "peran": "Ronnie",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1087,
+            "nama_aktor": "Lars Rudolph",
+            "gender": 0,
+            "peran": "Herr Kruse",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1088,
+            "nama_aktor": "Ludger Pistor",
+            "gender": 2,
+            "peran": "Herr Meier",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3702,
+            "nama_aktor": "Sebastian Schipper",
+            "gender": 0,
+            "peran": "Mike",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3703,
+            "nama_aktor": "Ute Lubosch",
+            "gender": 0,
+            "peran": "Mother",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3704,
+            "nama_aktor": "Julia Lindig",
+            "gender": 1,
+            "peran": "Doris",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3705,
+            "nama_aktor": "Andreas Petri",
+            "gender": 0,
+            "peran": "Cleaning Person",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3706,
+            "nama_aktor": "Klaus Müller",
+            "gender": 0,
+            "peran": "Croupier",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3707,
+            "nama_aktor": "Utz Krause",
+            "gender": 0,
+            "peran": "Casino Manager",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 3708,
+            "nama_aktor": "Volkhart Buff",
+            "gender": 2,
+            "peran": "Ambulance Driver",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 16782,
+            "nama_aktor": "Monica Bleibtreu",
+            "gender": 1,
+            "peran": "Blind Woman",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 142653,
+            "nama_aktor": "Suzanne von Borsody",
+            "gender": 0,
+            "peran": "Frau Jäger",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1194754,
+            "nama_aktor": "Marc Bischoff",
+            "gender": 0,
+            "peran": "Polizist (uncredited)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 1032959,
+            "nama_aktor": "Beate Finckh",
+            "gender": 0,
+            "peran": "Casino-Kassiererin (uncredited)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 46198,
+            "nama_aktor": "Hans Paetsch",
+            "gender": 2,
+            "peran": "Erzähler (voice) (uncredited)",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 13741,
+            "nama_aktor": "Peter Pauli",
+            "gender": 2,
+            "peran": "Wachmann Supermarkt (uncredited)",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 104,
+            "id_tmdb": 4780,
+            "nama_aktor": "Wolfgang Becker",
+            "gender": 2,
+            "peran": "Man on picture (uncredited)",
+            "urutan": 23,
+            "foto_url": null
+        }
+    ]
+}

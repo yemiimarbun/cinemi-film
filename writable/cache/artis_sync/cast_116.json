@@ -1,0 +1,277 @@
+{
+    "updated_at": "2026-12-18T04:58:39+00:00",
+    "id_film": 116,
+    "total_cast": 30,
+    "cast": [
+        {
+            "id_film": 116,
+            "id_tmdb": 1244,
+            "nama_aktor": "Jonathan Rhys Meyers",
+            "gender": 2,
+            "peran": "Chris Wilton",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1245,
+            "nama_aktor": "Scarlett Johansson",
+            "gender": 1,
+            "peran": "Nola Rice",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1246,
+            "nama_aktor": "Emily Mortimer",
+            "gender": 1,
+            "peran": "Chloe Hewett Wilton",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a9\/Premios_Goya_2018_-_Emily_Mortimer_%28cropped%29_%28cropped%29.jpg\/500px-Premios_Goya_2018_-_Emily_Mortimer_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1248,
+            "nama_aktor": "Brian Cox",
+            "gender": 2,
+            "peran": "Alec Hewett",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/06\/Brian_Cox_Edinburgh_2025.jpg\/500px-Brian_Cox_Edinburgh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1249,
+            "nama_aktor": "Penelope Wilton",
+            "gender": 1,
+            "peran": "Eleanor Hewett",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 34715,
+            "nama_aktor": "James Nesbitt",
+            "gender": 2,
+            "peran": "Detective Banner",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1125,
+            "nama_aktor": "Ewen Bremner",
+            "gender": 2,
+            "peran": "Inspector Dowd",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 195525,
+            "nama_aktor": "Miranda Raison",
+            "gender": 1,
+            "peran": "Heather",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 250,
+            "nama_aktor": "Margaret Tyzack",
+            "gender": 1,
+            "peran": "Mrs. Eastby",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 42276,
+            "nama_aktor": "Rupert Penry-Jones",
+            "gender": 2,
+            "peran": "Henry",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 20286,
+            "nama_aktor": "Toby Kebbell",
+            "gender": 2,
+            "peran": "Policeman",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1250,
+            "nama_aktor": "Alexander Armstrong",
+            "gender": 2,
+            "peran": "Mr. Townsend",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1247,
+            "nama_aktor": "Matthew Goode",
+            "gender": 2,
+            "peran": "Tom Hewett",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 71281,
+            "nama_aktor": "Paul Kaye",
+            "gender": 2,
+            "peran": "Estate Agent",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 34546,
+            "nama_aktor": "Mark Gatiss",
+            "gender": 2,
+            "peran": "Ping-Pong Player",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 10701,
+            "nama_aktor": "Simon Kunz",
+            "gender": 2,
+            "peran": "Rod Carver",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 80420,
+            "nama_aktor": "Geoffrey Streatfeild",
+            "gender": 2,
+            "peran": "Alan Sinclair",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 24272,
+            "nama_aktor": "John Fortune",
+            "gender": 0,
+            "peran": "John the Chauffeur",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 47944,
+            "nama_aktor": "Anthony O'Donnell",
+            "gender": 2,
+            "peran": "Custodian",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 141355,
+            "nama_aktor": "Rose Keegan",
+            "gender": 1,
+            "peran": "Carol",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 25655,
+            "nama_aktor": "Zoe Telford",
+            "gender": 1,
+            "peran": "Samantha",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 32559,
+            "nama_aktor": "Scott Handy",
+            "gender": 0,
+            "peran": "Hewetts' Friend",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 4573,
+            "nama_aktor": "Selina Cadell",
+            "gender": 1,
+            "peran": "Margaret",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 41547,
+            "nama_aktor": "Georgina Chapman",
+            "gender": 1,
+            "peran": "Nola Co-Worker",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 5414,
+            "nama_aktor": "Colin Salmon",
+            "gender": 2,
+            "peran": "Ian",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 28485,
+            "nama_aktor": "Steve Pemberton",
+            "gender": 2,
+            "peran": "Detective Parry",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1143403,
+            "nama_aktor": "Janis Kelly",
+            "gender": 1,
+            "peran": "'La Traviata' Performer",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1471825,
+            "nama_aktor": "Alan Oke",
+            "gender": 0,
+            "peran": "'La Traviata' Performer",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 55345,
+            "nama_aktor": "Emily Gilchrist",
+            "gender": 0,
+            "peran": "Hewetts' Friend",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 116,
+            "id_tmdb": 1665,
+            "nama_aktor": "Eddie Marsan",
+            "gender": 2,
+            "peran": "Office Worker (uncredited)",
+            "urutan": 29,
+            "foto_url": null
+        }
+    ]
+}

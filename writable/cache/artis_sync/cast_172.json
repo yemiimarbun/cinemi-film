@@ -1,0 +1,133 @@
+{
+    "updated_at": "2026-12-18T04:58:47+00:00",
+    "id_film": 172,
+    "total_cast": 14,
+    "cast": [
+        {
+            "id_film": 172,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "Captain James T. Kirk",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1749,
+            "nama_aktor": "Leonard Nimoy",
+            "gender": 2,
+            "peran": "Captain Spock",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1750,
+            "nama_aktor": "DeForest Kelley",
+            "gender": 0,
+            "peran": "Dr. Leonard McCoy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1752,
+            "nama_aktor": "George Takei",
+            "gender": 0,
+            "peran": "Cmdr. Hikaru Sulu",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Cmdr. Pavel Chekov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1753,
+            "nama_aktor": "Nichelle Nichols",
+            "gender": 1,
+            "peran": "Cmdr. Uhura",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2076,
+            "nama_aktor": "David Warner",
+            "gender": 2,
+            "peran": "St. John Talbot",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2077,
+            "nama_aktor": "Laurence Luckinbill",
+            "gender": 2,
+            "peran": "Sybok",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2078,
+            "nama_aktor": "Charles Cooper",
+            "gender": 2,
+            "peran": "Gen. Korrd",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2079,
+            "nama_aktor": "Cynthia Gouw",
+            "gender": 1,
+            "peran": "Caithlin Dar",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2080,
+            "nama_aktor": "Todd Bryant",
+            "gender": 2,
+            "peran": "Capt. Klaa",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 2081,
+            "nama_aktor": "George Murdock",
+            "gender": 2,
+            "peran": "God",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 172,
+            "id_tmdb": 1444735,
+            "nama_aktor": "Jonathan Simpson",
+            "gender": 0,
+            "peran": "Young Sarek",
+            "urutan": 13,
+            "foto_url": null
+        }
+    ]
+}

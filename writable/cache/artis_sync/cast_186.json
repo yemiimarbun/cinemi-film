@@ -1,0 +1,160 @@
+{
+    "updated_at": "2026-12-18T04:58:49+00:00",
+    "id_film": 186,
+    "total_cast": 17,
+    "cast": [
+        {
+            "id_film": 186,
+            "id_tmdb": 2299,
+            "nama_aktor": "Josh Hartnett",
+            "gender": 2,
+            "peran": "Slevin",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 62,
+            "nama_aktor": "Bruce Willis",
+            "gender": 2,
+            "peran": "Mr. Goodkat",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c4\/Bruce_Willis_by_Gage_Skidmore_3.jpg\/500px-Bruce_Willis_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 140,
+            "nama_aktor": "Lucy Liu",
+            "gender": 1,
+            "peran": "Lindsey",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 192,
+            "nama_aktor": "Morgan Freeman",
+            "gender": 2,
+            "peran": "The Boss",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/42\/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg\/500px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 2282,
+            "nama_aktor": "Ben Kingsley",
+            "gender": 2,
+            "peran": "The Rabbi",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/42\/Ben_Kingsley_by_Gage_Skidmore.jpg\/500px-Ben_Kingsley_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 205104,
+            "nama_aktor": "Michael Rubenfeld",
+            "gender": 0,
+            "peran": "Yitzchok",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 12978,
+            "nama_aktor": "Peter Outerbridge",
+            "gender": 2,
+            "peran": "Dumbrowski",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 2283,
+            "nama_aktor": "Stanley Tucci",
+            "gender": 2,
+            "peran": "Det. Brikowski",
+            "urutan": 7,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/0d\/ConclaveBFILFF101024_%289_of_44%29_%2854062519935%29_%28cropped%29.jpg\/500px-ConclaveBFILFF101024_%289_of_44%29_%2854062519935%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 34395,
+            "nama_aktor": "Kevin Chamberlin",
+            "gender": 2,
+            "peran": "Marty",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 26718,
+            "nama_aktor": "Dorian Missick",
+            "gender": 2,
+            "peran": "Elvis",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 34,
+            "nama_aktor": "Mykelti Williamson",
+            "gender": 2,
+            "peran": "Sloe",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 63859,
+            "nama_aktor": "Scott Gibson",
+            "gender": 2,
+            "peran": "Max",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 74541,
+            "nama_aktor": "Corey Stoll",
+            "gender": 2,
+            "peran": "Saul",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 5694,
+            "nama_aktor": "Robert Forster",
+            "gender": 2,
+            "peran": "Murphy",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 65727,
+            "nama_aktor": "Sam Jaeger",
+            "gender": 0,
+            "peran": "Nick Fisher",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 1004,
+            "nama_aktor": "Danny Aiello",
+            "gender": 2,
+            "peran": "Roth",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 186,
+            "id_tmdb": 64303,
+            "nama_aktor": "Jennifer Miller",
+            "gender": 1,
+            "peran": "Slevin's Girlfriend",
+            "urutan": 16,
+            "foto_url": null
+        }
+    ]
+}

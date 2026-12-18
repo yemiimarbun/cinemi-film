@@ -1,0 +1,178 @@
+{
+    "updated_at": "2026-12-18T04:58:34+00:00",
+    "id_film": 78,
+    "total_cast": 19,
+    "cast": [
+        {
+            "id_film": 78,
+            "id_tmdb": 3,
+            "nama_aktor": "Harrison Ford",
+            "gender": 2,
+            "peran": "Rick Deckard",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/81\/Harrison_Ford_-_Televerse_2025-03.jpg\/500px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 585,
+            "nama_aktor": "Rutger Hauer",
+            "gender": 2,
+            "peran": "Roy Batty",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 586,
+            "nama_aktor": "Sean Young",
+            "gender": 1,
+            "peran": "Rachael",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 587,
+            "nama_aktor": "Edward James Olmos",
+            "gender": 2,
+            "peran": "Gaff",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 588,
+            "nama_aktor": "M. Emmet Walsh",
+            "gender": 2,
+            "peran": "Bryant",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 589,
+            "nama_aktor": "Daryl Hannah",
+            "gender": 1,
+            "peran": "Pris",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 590,
+            "nama_aktor": "William Sanderson",
+            "gender": 2,
+            "peran": "J.F. Sebastian",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 591,
+            "nama_aktor": "Brion James",
+            "gender": 2,
+            "peran": "Leon Kowalski",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 592,
+            "nama_aktor": "Joe Turkel",
+            "gender": 0,
+            "peran": "Eldon Tyrell",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 593,
+            "nama_aktor": "Joanna Cassidy",
+            "gender": 1,
+            "peran": "Zhora",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 20904,
+            "nama_aktor": "James Hong",
+            "gender": 2,
+            "peran": "Hannibal Chew",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 58495,
+            "nama_aktor": "Morgan Paull",
+            "gender": 2,
+            "peran": "Holden",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 53760,
+            "nama_aktor": "Kevin Thompson",
+            "gender": 2,
+            "peran": "Bear",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 943481,
+            "nama_aktor": "John Edward Allen",
+            "gender": 2,
+            "peran": "Kaiser",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 107074,
+            "nama_aktor": "Hy Pyke",
+            "gender": 0,
+            "peran": "Taffey Lewis",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 951333,
+            "nama_aktor": "Kimiko Hiroshige",
+            "gender": 1,
+            "peran": "Cambodian Lady",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 1221198,
+            "nama_aktor": "Bob Okazaki",
+            "gender": 0,
+            "peran": "Howie Lee",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 949610,
+            "nama_aktor": "Carolyn DeMirjian",
+            "gender": 1,
+            "peran": "Saleslady",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 78,
+            "id_tmdb": 112965,
+            "nama_aktor": "Ben Astar",
+            "gender": 2,
+            "peran": "Abdul Ben Hassan",
+            "urutan": 18,
+            "foto_url": null
+        }
+    ]
+}

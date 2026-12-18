@@ -1,0 +1,187 @@
+{
+    "updated_at": "2026-12-18T04:58:47+00:00",
+    "id_film": 173,
+    "total_cast": 20,
+    "cast": [
+        {
+            "id_film": 173,
+            "id_tmdb": 2090,
+            "nama_aktor": "Kirk Douglas",
+            "gender": 2,
+            "peran": "Ned Land",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2091,
+            "nama_aktor": "James Mason",
+            "gender": 2,
+            "peran": "Captain Nemo",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2092,
+            "nama_aktor": "Paul Lukas",
+            "gender": 2,
+            "peran": "Prof. Pierre Arronax",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2094,
+            "nama_aktor": "Peter Lorre",
+            "gender": 2,
+            "peran": "Conseil",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2096,
+            "nama_aktor": "Robert J. Wilke",
+            "gender": 2,
+            "peran": "First Mate of the Nautilus",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2097,
+            "nama_aktor": "Ted de Corsia",
+            "gender": 2,
+            "peran": "Capt. Farragut",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2098,
+            "nama_aktor": "Carleton Young",
+            "gender": 2,
+            "peran": "John Howard",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2099,
+            "nama_aktor": "J. M. Kerrigan",
+            "gender": 0,
+            "peran": "Billy",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2101,
+            "nama_aktor": "Percy Helton",
+            "gender": 0,
+            "peran": "Coach Driver",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2102,
+            "nama_aktor": "Ted Cooper",
+            "gender": 2,
+            "peran": "Mate on 'Lincoln'",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 1239950,
+            "nama_aktor": "Gloria Pall",
+            "gender": 0,
+            "peran": "Blonde Girlfriend (uncredited)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 161766,
+            "nama_aktor": "Ron Nyman",
+            "gender": 2,
+            "peran": "Sailor (uncredited)",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 111827,
+            "nama_aktor": "Fred Graham",
+            "gender": 2,
+            "peran": "Casey Moore (uncredited)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 93628,
+            "nama_aktor": "Harry Harvey",
+            "gender": 2,
+            "peran": "Ticket Agent (uncredited)",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 28164,
+            "nama_aktor": "Charles Grodin",
+            "gender": 2,
+            "peran": "Drummer Boy (uncredited)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 2110,
+            "nama_aktor": "Harper Goff",
+            "gender": 2,
+            "peran": "Minister in San Francisco Steam Packet office (uncredited)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 81284,
+            "nama_aktor": "Eddie Marr",
+            "gender": 2,
+            "peran": "Shipping Agent (uncredited)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 1034935,
+            "nama_aktor": "Jack Gargan",
+            "gender": 2,
+            "peran": "Reporter from The Post (uncredited)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 91218,
+            "nama_aktor": "John Daheim",
+            "gender": 2,
+            "peran": "Nautilus Seaman (uncredited)",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 173,
+            "id_tmdb": 1120620,
+            "nama_aktor": "Jack Stoney",
+            "gender": 2,
+            "peran": "Police Detective (uncredited)",
+            "urutan": 19,
+            "foto_url": null
+        }
+    ]
+}

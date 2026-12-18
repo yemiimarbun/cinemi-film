@@ -1,0 +1,295 @@
+{
+    "updated_at": "2026-12-18T04:58:40+00:00",
+    "id_film": 118,
+    "total_cast": 32,
+    "cast": [
+        {
+            "id_film": 118,
+            "id_tmdb": 85,
+            "nama_aktor": "Johnny Depp",
+            "gender": 2,
+            "peran": "Willy Wonka",
+            "urutan": 0,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/2\/21\/Johnny_Depp_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1281,
+            "nama_aktor": "Freddie Highmore",
+            "gender": 2,
+            "peran": "Charlie Bucket",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1282,
+            "nama_aktor": "David Kelly",
+            "gender": 2,
+            "peran": "Grandpa Joe",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1285,
+            "nama_aktor": "AnnaSophia Robb",
+            "gender": 1,
+            "peran": "Violet Beauregarde",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1286,
+            "nama_aktor": "Julia Winter",
+            "gender": 1,
+            "peran": "Veruca Salt",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1290,
+            "nama_aktor": "Jordan Fry",
+            "gender": 2,
+            "peran": "Mike Teavee",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1291,
+            "nama_aktor": "Philip Wiegratz",
+            "gender": 2,
+            "peran": "Augustus Glupsch",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1283,
+            "nama_aktor": "Helena Bonham Carter",
+            "gender": 1,
+            "peran": "Mrs. Bucket",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1284,
+            "nama_aktor": "Noah Taylor",
+            "gender": 2,
+            "peran": "Mr. Bucket",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1294,
+            "nama_aktor": "Missi Pyle",
+            "gender": 1,
+            "peran": "Mrs. Beauregard",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1292,
+            "nama_aktor": "James Fox",
+            "gender": 2,
+            "peran": "Mr. Salt",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 113,
+            "nama_aktor": "Christopher Lee",
+            "gender": 2,
+            "peran": "Dr. Wonka",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 23429,
+            "nama_aktor": "Adam Godley",
+            "gender": 2,
+            "peran": "Mr. Teavee",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1293,
+            "nama_aktor": "Franziska Troegner",
+            "gender": 1,
+            "peran": "Mrs. Gloop",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1295,
+            "nama_aktor": "Deep Roy",
+            "gender": 2,
+            "peran": "Oompa Loompa",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 7320,
+            "nama_aktor": "Liz Smith",
+            "gender": 1,
+            "peran": "Grandma Georgina",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 52313,
+            "nama_aktor": "Eileen Essell",
+            "gender": 1,
+            "peran": "Grandma Josephine",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1815747,
+            "nama_aktor": "David Morris",
+            "gender": 0,
+            "peran": "Grandpa George",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 58776,
+            "nama_aktor": "Nitin Ganatra",
+            "gender": 2,
+            "peran": "Prince Pondicherry",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 73707,
+            "nama_aktor": "Shelley Conn",
+            "gender": 1,
+            "peran": "Princess Pondicherry",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1588373,
+            "nama_aktor": "Chris Cresswell",
+            "gender": 0,
+            "peran": "Prodnose",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1518112,
+            "nama_aktor": "Philip Philmar",
+            "gender": 0,
+            "peran": "Slugworth",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 568396,
+            "nama_aktor": "Tony Kirwood",
+            "gender": 0,
+            "peran": "Finckelgruber",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1815748,
+            "nama_aktor": "Harry Taylor",
+            "gender": 0,
+            "peran": "Mr. Gloop",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1370651,
+            "nama_aktor": "Francesca Hunt",
+            "gender": 0,
+            "peran": "Mrs. Salt",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 10225,
+            "nama_aktor": "Geoffrey Holder",
+            "gender": 2,
+            "peran": "Narrator (voice)",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 17354,
+            "nama_aktor": "Todd Boyce",
+            "gender": 2,
+            "peran": "TV Reporter",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 39185,
+            "nama_aktor": "Kevin Eldon",
+            "gender": 2,
+            "peran": "Man with Dog",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 47712,
+            "nama_aktor": "Mark Heap",
+            "gender": 0,
+            "peran": "Man with Dog",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 184997,
+            "nama_aktor": "Oscar James",
+            "gender": 0,
+            "peran": "Shopkeeper",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 30320,
+            "nama_aktor": "Annette Badland",
+            "gender": 1,
+            "peran": "Jolly Woman",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 118,
+            "id_tmdb": 1090804,
+            "nama_aktor": "Débora Monteiro",
+            "gender": 0,
+            "peran": null,
+            "urutan": 31,
+            "foto_url": null
+        }
+    ]
+}

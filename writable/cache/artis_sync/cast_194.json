@@ -1,0 +1,502 @@
+{
+    "updated_at": "2026-12-18T04:58:51+00:00",
+    "id_film": 194,
+    "total_cast": 55,
+    "cast": [
+        {
+            "id_film": 194,
+            "id_tmdb": 2405,
+            "nama_aktor": "Audrey Tautou",
+            "gender": 1,
+            "peran": "Amélie Poulain",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2406,
+            "nama_aktor": "Mathieu Kassovitz",
+            "gender": 2,
+            "peran": "Nino Quincampoix",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2407,
+            "nama_aktor": "Rufus",
+            "gender": 2,
+            "peran": "Raphaël Poulain",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2408,
+            "nama_aktor": "Jamel Debbouze",
+            "gender": 2,
+            "peran": "Lucien",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1654,
+            "nama_aktor": "Claire Maurier",
+            "gender": 1,
+            "peran": "Suzanne",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2412,
+            "nama_aktor": "Isabelle Nanty",
+            "gender": 1,
+            "peran": "Georgette",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2413,
+            "nama_aktor": "Dominique Pinon",
+            "gender": 2,
+            "peran": "Joseph",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2414,
+            "nama_aktor": "Artus de Penguern",
+            "gender": 2,
+            "peran": "Hipolito",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2415,
+            "nama_aktor": "Yolande Moreau",
+            "gender": 0,
+            "peran": "Madeleine Wallace",
+            "urutan": 8,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/0\/0d\/Yolande_Moreau_%C3%A9toiles_d%27or.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2409,
+            "nama_aktor": "Lorella Cravotta",
+            "gender": 0,
+            "peran": "Amandine Poulain",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2410,
+            "nama_aktor": "Serge Merlin",
+            "gender": 2,
+            "peran": "Raymond Dufayel",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2411,
+            "nama_aktor": "Clotilde Mollet",
+            "gender": 1,
+            "peran": "Gina",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2416,
+            "nama_aktor": "Urbain Cancelier",
+            "gender": 2,
+            "peran": "Collignon",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 2417,
+            "nama_aktor": "Maurice Bénichou",
+            "gender": 2,
+            "peran": "Dominique Bretodeau",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 32092,
+            "nama_aktor": "Michel Robin",
+            "gender": 0,
+            "peran": "M. Collignon",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 231607,
+            "nama_aktor": "Andrée Damant",
+            "gender": 0,
+            "peran": "Mme. Collignon",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 119199,
+            "nama_aktor": "Claude Perron",
+            "gender": 1,
+            "peran": "Eva",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 77736,
+            "nama_aktor": "Armelle",
+            "gender": 1,
+            "peran": "Philomène",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 13689,
+            "nama_aktor": "Ticky Holgado",
+            "gender": 2,
+            "peran": "L'homme dans la photo",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1336073,
+            "nama_aktor": "Marc Amyot",
+            "gender": 0,
+            "peran": "L'inconnu des photomatons",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 18177,
+            "nama_aktor": "André Dussollier",
+            "gender": 2,
+            "peran": "Narrator \/ Récitant (voice)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1145445,
+            "nama_aktor": "Eugène Berthier",
+            "gender": 0,
+            "peran": "Eugène Koler",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1377960,
+            "nama_aktor": "Charles-Roger Bour",
+            "gender": 0,
+            "peran": "L'homme à la vespasienne",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 144955,
+            "nama_aktor": "Luc Palun",
+            "gender": 0,
+            "peran": "épicier d'Amandine",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1457125,
+            "nama_aktor": "Fabienne Chaudat",
+            "gender": 0,
+            "peran": "La femme dans le coma",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 28462,
+            "nama_aktor": "Dominique Bettenfeld",
+            "gender": 0,
+            "peran": "Le voisin d'Amélie",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1086615,
+            "nama_aktor": "Fabien Béhar",
+            "gender": 2,
+            "peran": "Le client humilié",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 583312,
+            "nama_aktor": "Jean-Pierre Becker",
+            "gender": 0,
+            "peran": "Le clochard",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1379561,
+            "nama_aktor": "Jean Darie",
+            "gender": 0,
+            "peran": "L'aveugle",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 240388,
+            "nama_aktor": "Thierry Gibault",
+            "gender": 0,
+            "peran": "Le client aux endives",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 585017,
+            "nama_aktor": "Franck Monier",
+            "gender": 0,
+            "peran": "Dominique Bredoteau jeune",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 238388,
+            "nama_aktor": "Guillaume Viry",
+            "gender": 0,
+            "peran": "Le S.D.F.",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 51099,
+            "nama_aktor": "Valérie Zarrouk",
+            "gender": 0,
+            "peran": "Dominique Bredoteau femme",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 333422,
+            "nama_aktor": "Marie-Laure Descoureaux",
+            "gender": 0,
+            "peran": "La concierge du mort",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1376239,
+            "nama_aktor": "Sophie Tellier",
+            "gender": 1,
+            "peran": "La Tante Josette",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1117146,
+            "nama_aktor": "Gérald Weingand",
+            "gender": 0,
+            "peran": "L'instituteur",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1326530,
+            "nama_aktor": "François Viaur",
+            "gender": 0,
+            "peran": "Le patron du bistrot",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 231608,
+            "nama_aktor": "Paule Daré",
+            "gender": 0,
+            "peran": "Son employée",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 935429,
+            "nama_aktor": "Jean Rupert",
+            "gender": 0,
+            "peran": "L'opéré des cloisons nasales",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 17618,
+            "nama_aktor": "Frankie Pain",
+            "gender": 0,
+            "peran": "La marchande de journaux",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1129857,
+            "nama_aktor": "Philippe Paimblanc",
+            "gender": 2,
+            "peran": "Le contrôleur du train",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 117115,
+            "nama_aktor": "Robert Gendreu",
+            "gender": 0,
+            "peran": "Le client du café",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 64592,
+            "nama_aktor": "Christiane Bopp",
+            "gender": 0,
+            "peran": "La femme près du manège",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 230076,
+            "nama_aktor": "Patrick Paroux",
+            "gender": 0,
+            "peran": "Le souffleur de rue",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1319824,
+            "nama_aktor": "François Aubineau",
+            "gender": 0,
+            "peran": "Le facteur de la concierge",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1176105,
+            "nama_aktor": "Philippe Beautier",
+            "gender": 0,
+            "peran": "Le facteur de Poulain",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1469823,
+            "nama_aktor": "Régis Iacono",
+            "gender": 0,
+            "peran": "Félix L'Herbier",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 578093,
+            "nama_aktor": "Franck-Olivier Bonnet",
+            "gender": 0,
+            "peran": "Palace Video (voice)",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1195532,
+            "nama_aktor": "Alain Floret",
+            "gender": 0,
+            "peran": "Le mari de la concierge (voice)",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 553215,
+            "nama_aktor": "Jean-Pol Brissart",
+            "gender": 0,
+            "peran": "Jacques Grosjean (voice)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 123827,
+            "nama_aktor": "Frédéric Mitterrand",
+            "gender": 2,
+            "peran": "Himself (voice)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 1270534,
+            "nama_aktor": "Dean Baykan",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 236132,
+            "nama_aktor": "Clément Chebli",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 133747,
+            "nama_aktor": "Valérie Labro",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 194,
+            "id_tmdb": 98195,
+            "nama_aktor": "Manoush",
+            "gender": 0,
+            "peran": "Nymphomaniac (uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        }
+    ]
+}

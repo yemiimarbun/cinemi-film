@@ -1,0 +1,511 @@
+{
+    "updated_at": "2026-12-18T04:58:39+00:00",
+    "id_film": 117,
+    "total_cast": 56,
+    "cast": [
+        {
+            "id_film": 117,
+            "id_tmdb": 1269,
+            "nama_aktor": "Kevin Costner",
+            "gender": 2,
+            "peran": "Eliot Ness",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 738,
+            "nama_aktor": "Sean Connery",
+            "gender": 2,
+            "peran": "Jim Malone",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1270,
+            "nama_aktor": "Charles Martin Smith",
+            "gender": 2,
+            "peran": "Agent Oscar Wallace",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1271,
+            "nama_aktor": "Andy García",
+            "gender": 2,
+            "peran": "Agent George Stone\/Giuseppe Petri",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 380,
+            "nama_aktor": "Robert De Niro",
+            "gender": 2,
+            "peran": "Al Capone",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c1\/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg\/500px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1272,
+            "nama_aktor": "Richard Bradford",
+            "gender": 2,
+            "peran": "Police Chief Mike Dorsett",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1273,
+            "nama_aktor": "Jack Kehoe",
+            "gender": 2,
+            "peran": "Walter Payne",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1274,
+            "nama_aktor": "Brad Sullivan",
+            "gender": 0,
+            "peran": "George",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1275,
+            "nama_aktor": "Billy Drago",
+            "gender": 2,
+            "peran": "Frank Nitti",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1276,
+            "nama_aktor": "Patricia Clarkson",
+            "gender": 1,
+            "peran": "Catherine Ness",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1277,
+            "nama_aktor": "Vito D'Ambrosio",
+            "gender": 2,
+            "peran": "Bowtie Driver",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1278,
+            "nama_aktor": "Steven Goldstein",
+            "gender": 0,
+            "peran": "Scoop",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1279,
+            "nama_aktor": "Peter Aylward",
+            "gender": 0,
+            "peran": "Lt. Anderson",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1280,
+            "nama_aktor": "Don Harvey",
+            "gender": 2,
+            "peran": "Officer Preseuski",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 3217,
+            "nama_aktor": "Robert Swan",
+            "gender": 0,
+            "peran": "Mountie Captain",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886571,
+            "nama_aktor": "John J. Walsh",
+            "gender": 0,
+            "peran": "Bartender",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 119230,
+            "nama_aktor": "Del Close",
+            "gender": 2,
+            "peran": "Alderman",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886574,
+            "nama_aktor": "Colleen Bade",
+            "gender": 0,
+            "peran": "Mrs. Blackmer",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1802887,
+            "nama_aktor": "Greg Noonan",
+            "gender": 0,
+            "peran": "Shooting Range Master",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886575,
+            "nama_aktor": "Sean Grennan",
+            "gender": 0,
+            "peran": "Cop Cousin",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886576,
+            "nama_aktor": "Larry Viverito Sr.",
+            "gender": 0,
+            "peran": "Italian Waiter",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886577,
+            "nama_aktor": "Kevin Michael Doyle",
+            "gender": 0,
+            "peran": "Williamson",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 141417,
+            "nama_aktor": "Mike Bacarella",
+            "gender": 2,
+            "peran": "Overcoat Hood",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886578,
+            "nama_aktor": "Michael P. Byrne",
+            "gender": 0,
+            "peran": "Ness' Clerk",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886579,
+            "nama_aktor": "Kaitlin Montgomery",
+            "gender": 0,
+            "peran": "Ness' Daughter",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886580,
+            "nama_aktor": "Aditra Kohl",
+            "gender": 0,
+            "peran": "Blackmer Girl",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886581,
+            "nama_aktor": "Charles Keller Watson",
+            "gender": 0,
+            "peran": "Reporter",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 92119,
+            "nama_aktor": "Larry Brandenburg",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 10486,
+            "nama_aktor": "Chelcie Ross",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 987357,
+            "nama_aktor": "Tim Gamble",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886582,
+            "nama_aktor": "Pat Billingsley",
+            "gender": 0,
+            "peran": "Bailif",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1504098,
+            "nama_aktor": "Sam Smiley",
+            "gender": 0,
+            "peran": "Bailiff",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886583,
+            "nama_aktor": "John Bracci",
+            "gender": 0,
+            "peran": "Fat Man",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 59574,
+            "nama_aktor": "Jennifer Anglin",
+            "gender": 1,
+            "peran": "Woman in Elevator",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886584,
+            "nama_aktor": "Eddie Minasian",
+            "gender": 0,
+            "peran": "Butler",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 83197,
+            "nama_aktor": "Anthony Mockus Sr.",
+            "gender": 0,
+            "peran": "Judge",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886590,
+            "nama_aktor": "Louie Lanciloti",
+            "gender": 0,
+            "peran": "Barber",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1226696,
+            "nama_aktor": "Will Zahrn",
+            "gender": 0,
+            "peran": "Defense Attorney",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1512293,
+            "nama_aktor": "Vince Viverito",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1758644,
+            "nama_aktor": "Valentino Cimo",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1228768,
+            "nama_aktor": "Joe Greco",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 17921,
+            "nama_aktor": "Clem Caserta",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1178011,
+            "nama_aktor": "Bob Martana",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886585,
+            "nama_aktor": "Joseph Scianablo",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886586,
+            "nama_aktor": "George S. Spataro",
+            "gender": 0,
+            "peran": "Bodyguard",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886587,
+            "nama_aktor": "Melody Rae",
+            "gender": 0,
+            "peran": "Union Station Woman",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 20625,
+            "nama_aktor": "Robert Miranda",
+            "gender": 2,
+            "peran": "Gunned Head",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886588,
+            "nama_aktor": "James Guthrie",
+            "gender": 0,
+            "peran": "Pagliacci",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1886589,
+            "nama_aktor": "Basil Reale",
+            "gender": 0,
+            "peran": "Hotel Clerk",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 10224,
+            "nama_aktor": "Clifton James",
+            "gender": 2,
+            "peran": "District Attorney (uncredited)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 203907,
+            "nama_aktor": "Stephen Burrows",
+            "gender": 2,
+            "peran": "Hoodlum (uncredited)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1591740,
+            "nama_aktor": "William Rossman",
+            "gender": 0,
+            "peran": "Gangster (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 236495,
+            "nama_aktor": "Robert Minkoff",
+            "gender": 0,
+            "peran": "Bit (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 182287,
+            "nama_aktor": "John Barrowman",
+            "gender": 2,
+            "peran": "Street Person (uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 6852,
+            "nama_aktor": "Jack Fitzstephens",
+            "gender": 0,
+            "peran": "Train Announcer (uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 117,
+            "id_tmdb": 1591739,
+            "nama_aktor": "Matt Johnston",
+            "gender": 0,
+            "peran": "Union Station Bodyguard (uncredited)",
+            "urutan": 55,
+            "foto_url": null
+        }
+    ]
+}

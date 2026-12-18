@@ -1,0 +1,205 @@
+{
+    "updated_at": "2026-12-18T04:58:44+00:00",
+    "id_film": 153,
+    "total_cast": 22,
+    "cast": [
+        {
+            "id_film": 153,
+            "id_tmdb": 1532,
+            "nama_aktor": "Bill Murray",
+            "gender": 2,
+            "peran": "Bob Harris",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b6\/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg\/500px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1245,
+            "nama_aktor": "Scarlett Johansson",
+            "gender": 1,
+            "peran": "Charlotte",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1772,
+            "nama_aktor": "Anna Faris",
+            "gender": 1,
+            "peran": "Kelly",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1771,
+            "nama_aktor": "Giovanni Ribisi",
+            "gender": 2,
+            "peran": "John",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f1\/Giovanni_Ribisi_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg\/500px-Giovanni_Ribisi_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1770,
+            "nama_aktor": "Akiko Takeshita",
+            "gender": 0,
+            "peran": "Ms. Kawasaki",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1773,
+            "nama_aktor": "Kazuyoshi Minamimagoe",
+            "gender": 0,
+            "peran": "Press Agent",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1774,
+            "nama_aktor": "Kazuko Shibata",
+            "gender": 0,
+            "peran": "Press Agent",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1775,
+            "nama_aktor": "Take",
+            "gender": 0,
+            "peran": "Press Agent",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1785,
+            "nama_aktor": "Fumihiro Hayashi",
+            "gender": 2,
+            "peran": "Charlie",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1786,
+            "nama_aktor": "Hiroko Kawasaki",
+            "gender": 1,
+            "peran": "Hiroko",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1787,
+            "nama_aktor": "Daikon",
+            "gender": 0,
+            "peran": "Bambie",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 75491,
+            "nama_aktor": "Catherine Lambert",
+            "gender": 0,
+            "peran": "Jazz Singer",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1276607,
+            "nama_aktor": "Daiamondo Yukai",
+            "gender": 0,
+            "peran": "Commercial Director",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 237167,
+            "nama_aktor": "Akiko Monô",
+            "gender": 0,
+            "peran": "P Chan",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1185077,
+            "nama_aktor": "Françoise Dubois",
+            "gender": 0,
+            "peran": "Sausalito Piano",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 496263,
+            "nama_aktor": "Gregory Pekar",
+            "gender": 0,
+            "peran": "American Businessman #1",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1165229,
+            "nama_aktor": "Ikuko Takahashi",
+            "gender": 0,
+            "peran": "Ikebana Instructor",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 238826,
+            "nama_aktor": "Osamu Shigematu",
+            "gender": 0,
+            "peran": "Doctor",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 90159,
+            "nama_aktor": "Takashi Fujii",
+            "gender": 2,
+            "peran": "TV Host",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 1020826,
+            "nama_aktor": "Lisle Wilkerson",
+            "gender": 0,
+            "peran": "Sexy Businesswoman",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 5215,
+            "nama_aktor": "Nancy Steiner",
+            "gender": 1,
+            "peran": "Lydia Harris (voice) (uncredited)",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 153,
+            "id_tmdb": 30562,
+            "nama_aktor": "Kazuo Yamada",
+            "gender": 2,
+            "peran": "Hospital Receptionist",
+            "urutan": 22,
+            "foto_url": null
+        }
+    ]
+}

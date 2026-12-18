@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:43+00:00",
+    "id_film": 142,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 142,
+            "id_tmdb": 1810,
+            "nama_aktor": "Heath Ledger",
+            "gender": 2,
+            "peran": "Ennis Del Mar",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 131,
+            "nama_aktor": "Jake Gyllenhaal",
+            "gender": 2,
+            "peran": "Jack Twist",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1811,
+            "nama_aktor": "Randy Quaid",
+            "gender": 2,
+            "peran": "Joe Aguirre",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1812,
+            "nama_aktor": "Michelle Williams",
+            "gender": 1,
+            "peran": "Alma Beers del Mar",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1813,
+            "nama_aktor": "Anne Hathaway",
+            "gender": 1,
+            "peran": "Lureen Newsome",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1814,
+            "nama_aktor": "Larry Reese",
+            "gender": 0,
+            "peran": "Jolly Minister",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1815,
+            "nama_aktor": "Valerie Planche",
+            "gender": 0,
+            "peran": "Waitress",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1816,
+            "nama_aktor": "Marty Antonini",
+            "gender": 0,
+            "peran": "Timmy",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1817,
+            "nama_aktor": "Linda Cardellini",
+            "gender": 1,
+            "peran": "Cassie Cartwright",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1772,
+            "nama_aktor": "Anna Faris",
+            "gender": 1,
+            "peran": "LaShawn",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 35029,
+            "nama_aktor": "David Harbour",
+            "gender": 2,
+            "peran": "Randall",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 19489,
+            "nama_aktor": "Peter McRobbie",
+            "gender": 2,
+            "peran": "John Twist",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 51072,
+            "nama_aktor": "Kate Mara",
+            "gender": 1,
+            "peran": "Alma Jr. (Age 19)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 1081513,
+            "nama_aktor": "Dave Trimble",
+            "gender": 0,
+            "peran": "Basque",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 142,
+            "id_tmdb": 10362,
+            "nama_aktor": "Roberta Maxwell",
+            "gender": 1,
+            "peran": "Mrs. Twist",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

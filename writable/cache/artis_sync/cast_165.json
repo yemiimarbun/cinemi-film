@@ -1,0 +1,502 @@
+{
+    "updated_at": "2026-12-18T04:58:46+00:00",
+    "id_film": 165,
+    "total_cast": 55,
+    "cast": [
+        {
+            "id_film": 165,
+            "id_tmdb": 521,
+            "nama_aktor": "Michael J. Fox",
+            "gender": 2,
+            "peran": "Marty McFly Sr. \/ Marty McFly Jr. \/ Marlene McFly",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1062,
+            "nama_aktor": "Christopher Lloyd",
+            "gender": 2,
+            "peran": "Dr. Emmett Brown",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1063,
+            "nama_aktor": "Lea Thompson",
+            "gender": 1,
+            "peran": "Lorraine",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1951,
+            "nama_aktor": "Elisabeth Shue",
+            "gender": 1,
+            "peran": "Jennifer Parker \/ Jennifer McFly",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1072,
+            "nama_aktor": "James Tolkan",
+            "gender": 2,
+            "peran": "Mr. Strickland",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1952,
+            "nama_aktor": "Jeffrey Weissman",
+            "gender": 0,
+            "peran": "George McFly",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1953,
+            "nama_aktor": "Casey Siemaszko",
+            "gender": 2,
+            "peran": "3-D",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1954,
+            "nama_aktor": "Billy Zane",
+            "gender": 2,
+            "peran": "Match",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1955,
+            "nama_aktor": "Darlene Vogel",
+            "gender": 1,
+            "peran": "Spike",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 109,
+            "nama_aktor": "Elijah Wood",
+            "gender": 2,
+            "peran": "Video Game Boy",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 58319,
+            "nama_aktor": "Jason Scott Lee",
+            "gender": 2,
+            "peran": "Whitey",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 68851,
+            "nama_aktor": "Ricky Dean Logan",
+            "gender": 2,
+            "peran": "Data",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 12826,
+            "nama_aktor": "Charles Fleischer",
+            "gender": 2,
+            "peran": "Terry",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 11673,
+            "nama_aktor": "J.J. Cohen",
+            "gender": 2,
+            "peran": "Skinhead",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1237,
+            "nama_aktor": "Flea",
+            "gender": 2,
+            "peran": "Needles",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 59196,
+            "nama_aktor": "Joe Flaherty",
+            "gender": 2,
+            "peran": "Western Union Man",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 64951,
+            "nama_aktor": "Neil Ross",
+            "gender": 0,
+            "peran": "Biff Tannen Museum Narrator (voice)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 73337,
+            "nama_aktor": "Al White",
+            "gender": 2,
+            "peran": "Dad",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1065,
+            "nama_aktor": "Thomas F. Wilson",
+            "gender": 2,
+            "peran": "Biff Tannen \/ Griff",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434975,
+            "nama_aktor": "E. Casanova Evans",
+            "gender": 0,
+            "peran": "'Michael Jackson' Video Waiter",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434976,
+            "nama_aktor": "Jay Koch",
+            "gender": 0,
+            "peran": "'Ronald Reagan' Video Waiter",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434978,
+            "nama_aktor": "Charles Gherardi",
+            "gender": 0,
+            "peran": "'Ayatollah Khomeini' Video Waiter",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1024268,
+            "nama_aktor": "John Thornton",
+            "gender": 0,
+            "peran": "Video Game Boy",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434979,
+            "nama_aktor": "Theo Schwartz",
+            "gender": 0,
+            "peran": "Hoverboard Girl #1",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434980,
+            "nama_aktor": "Lindsey Whitney Barry",
+            "gender": 0,
+            "peran": "Hoverboard Girl #2",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1379150,
+            "nama_aktor": "Judy Ovitz",
+            "gender": 0,
+            "peran": "Antique Store Saleswoman",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 169769,
+            "nama_aktor": "Stephanie Williams",
+            "gender": 0,
+            "peran": "Officer Foley",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434981,
+            "nama_aktor": "Marty Levy",
+            "gender": 0,
+            "peran": "Cab Driver",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1217015,
+            "nama_aktor": "Jim Ishida",
+            "gender": 2,
+            "peran": "Fujitsu",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434984,
+            "nama_aktor": "Nikki Birdsong",
+            "gender": 0,
+            "peran": "Loretta",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434985,
+            "nama_aktor": "Junior Fann",
+            "gender": 0,
+            "peran": "Mom",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434986,
+            "nama_aktor": "Shaun Hunter",
+            "gender": 0,
+            "peran": "Harold",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 54564,
+            "nama_aktor": "George Buck Flower",
+            "gender": 2,
+            "peran": "Bum",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434987,
+            "nama_aktor": "Tamara Carrera",
+            "gender": 1,
+            "peran": "Jacuzzi Girl #1",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 37623,
+            "nama_aktor": "Tracy Dali",
+            "gender": 1,
+            "peran": "Jacuzzi Girl #2",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434988,
+            "nama_aktor": "Jennifer Brown",
+            "gender": 0,
+            "peran": "Basketball Kid #1",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434990,
+            "nama_aktor": "Irina Cashen",
+            "gender": 0,
+            "peran": "Basketball Kid #2",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434991,
+            "nama_aktor": "Angela Greenblatt",
+            "gender": 0,
+            "peran": "Basketball Kid #3",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434992,
+            "nama_aktor": "Cameron Moore",
+            "gender": 0,
+            "peran": "Basketball Kid #4",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1434994,
+            "nama_aktor": "Justin Mosley Spink",
+            "gender": 0,
+            "peran": "Basketball Kid #5",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 97708,
+            "nama_aktor": "Lisa Freeman",
+            "gender": 0,
+            "peran": "Babs",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 176053,
+            "nama_aktor": "John Erwin",
+            "gender": 2,
+            "peran": "Radio Sportscaster (voice)",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1074,
+            "nama_aktor": "Harry Waters, Jr.",
+            "gender": 0,
+            "peran": "Marvin Berry",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1200793,
+            "nama_aktor": "David Harold Brown",
+            "gender": 0,
+            "peran": "Starlighter",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1200791,
+            "nama_aktor": "Tommy Thomas",
+            "gender": 0,
+            "peran": "Starlighter",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1200794,
+            "nama_aktor": "Lloyd L. Tolbert",
+            "gender": 0,
+            "peran": "Starlighter",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1200792,
+            "nama_aktor": "Granville 'Danny' Young",
+            "gender": 0,
+            "peran": "Starlighter",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1214023,
+            "nama_aktor": "Wesley Mann",
+            "gender": 2,
+            "peran": "CPR Kid",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 2459,
+            "nama_aktor": "Freddie",
+            "gender": 0,
+            "peran": "Einstein",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1064,
+            "nama_aktor": "Crispin Glover",
+            "gender": 2,
+            "peran": "George McFly (archive footage)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1435060,
+            "nama_aktor": "Todd Blood",
+            "gender": 0,
+            "peran": "Dance Extra (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1435061,
+            "nama_aktor": "Sean Michael Fish",
+            "gender": 0,
+            "peran": "King Neptune (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 84494,
+            "nama_aktor": "Donald Fullilove",
+            "gender": 0,
+            "peran": "Goldie Wilson III (uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 1435062,
+            "nama_aktor": "Annette May",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 165,
+            "id_tmdb": 23967,
+            "nama_aktor": "Mary Ellen Trainor",
+            "gender": 0,
+            "peran": "Officer Reese (uncredited)",
+            "urutan": 55,
+            "foto_url": null
+        }
+    ]
+}

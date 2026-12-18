@@ -1,0 +1,223 @@
+{
+    "updated_at": "2026-12-18T04:58:26+00:00",
+    "id_film": 12,
+    "total_cast": 24,
+    "cast": [
+        {
+            "id_film": 12,
+            "id_tmdb": 13,
+            "nama_aktor": "Albert Brooks",
+            "gender": 2,
+            "peran": "Marlin (voice)",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 14,
+            "nama_aktor": "Ellen DeGeneres",
+            "gender": 1,
+            "peran": "Dory (voice)",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 12,
+            "nama_aktor": "Alexander Gould",
+            "gender": 2,
+            "peran": "Nemo (voice)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 5293,
+            "nama_aktor": "Willem Dafoe",
+            "gender": 2,
+            "peran": "Gill (voice)",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/12\/Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg\/500px-Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 18,
+            "nama_aktor": "Brad Garrett",
+            "gender": 2,
+            "peran": "Bloat (voice)",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 19,
+            "nama_aktor": "Allison Janney",
+            "gender": 1,
+            "peran": "Peach (voice)",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/05\/AllisonJanney-byPhilipRomano.jpg\/500px-AllisonJanney-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 6168,
+            "nama_aktor": "Austin Pendleton",
+            "gender": 2,
+            "peran": "Gurgle (voice)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 17401,
+            "nama_aktor": "Stephen Root",
+            "gender": 2,
+            "peran": "Bubbles (voice)",
+            "urutan": 7,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a7\/Stephen_Root_2024.jpg\/500px-Stephen_Root_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 14723,
+            "nama_aktor": "Vicki Lewis",
+            "gender": 1,
+            "peran": "Deb \/ Flo (voice)",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 7911,
+            "nama_aktor": "Joe Ranft",
+            "gender": 0,
+            "peran": "Jacques (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 118,
+            "nama_aktor": "Geoffrey Rush",
+            "gender": 2,
+            "peran": "Nigel (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 7,
+            "nama_aktor": "Andrew Stanton",
+            "gender": 2,
+            "peran": "Crush (voice)",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 20,
+            "nama_aktor": "Elizabeth Perkins",
+            "gender": 1,
+            "peran": "Coral (voice)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 981048,
+            "nama_aktor": "Nicholas Bird",
+            "gender": 2,
+            "peran": "Squirt (voice)",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 10,
+            "nama_aktor": "Bob Peterson",
+            "gender": 2,
+            "peran": "Mr. Ray (voice)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 22,
+            "nama_aktor": "Barry Humphries",
+            "gender": 2,
+            "peran": "Bruce (voice)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 8783,
+            "nama_aktor": "Eric Bana",
+            "gender": 2,
+            "peran": "Anchor (voice)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 27752,
+            "nama_aktor": "Bruce Spence",
+            "gender": 2,
+            "peran": "Chum (voice)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 23,
+            "nama_aktor": "Bill Hunter",
+            "gender": 2,
+            "peran": "Dentist (voice)",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 981049,
+            "nama_aktor": "LuLu Ebeling",
+            "gender": 1,
+            "peran": "Darla (voice)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 1211731,
+            "nama_aktor": "Jordan Ranft",
+            "gender": 0,
+            "peran": "Tad (voice)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 1372790,
+            "nama_aktor": "Erica Beck",
+            "gender": 0,
+            "peran": "Pearl (voice)",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 17190,
+            "nama_aktor": "Erik Per Sullivan",
+            "gender": 2,
+            "peran": "Sheldon (voice)",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 12,
+            "id_tmdb": 7907,
+            "nama_aktor": "John Ratzenberger",
+            "gender": 2,
+            "peran": "Fish School (voice)",
+            "urutan": 33,
+            "foto_url": null
+        }
+    ]
+}

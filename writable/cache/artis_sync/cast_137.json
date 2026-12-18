@@ -1,0 +1,277 @@
+{
+    "updated_at": "2026-12-18T04:58:42+00:00",
+    "id_film": 137,
+    "total_cast": 30,
+    "cast": [
+        {
+            "id_film": 137,
+            "id_tmdb": 1532,
+            "nama_aktor": "Bill Murray",
+            "gender": 2,
+            "peran": "Phil Connors",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b6\/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg\/500px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1533,
+            "nama_aktor": "Andie MacDowell",
+            "gender": 1,
+            "peran": "Rita",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1534,
+            "nama_aktor": "Chris Elliott",
+            "gender": 2,
+            "peran": "Larry",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 537,
+            "nama_aktor": "Stephen Tobolowsky",
+            "gender": 2,
+            "peran": "Ned Ryerson",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1535,
+            "nama_aktor": "Brian Doyle-Murray",
+            "gender": 2,
+            "peran": "Buster Green",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1537,
+            "nama_aktor": "Angela Paton",
+            "gender": 1,
+            "peran": "Mrs. Lancaster",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1538,
+            "nama_aktor": "Rick Ducommun",
+            "gender": 0,
+            "peran": "Gus",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1539,
+            "nama_aktor": "Rick Overton",
+            "gender": 2,
+            "peran": "Ralph",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1540,
+            "nama_aktor": "Robin Duke",
+            "gender": 1,
+            "peran": "Doris, the Waitress",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1542,
+            "nama_aktor": "Willie Garson",
+            "gender": 2,
+            "peran": "Kenny",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 236327,
+            "nama_aktor": "Ken Hudson Campbell",
+            "gender": 2,
+            "peran": "Man in Hallway",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 335,
+            "nama_aktor": "Michael Shannon",
+            "gender": 2,
+            "peran": "Fred",
+            "urutan": 11,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/72\/MichaelShannon-byPhilipRomano.jpg\/500px-MichaelShannon-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1524,
+            "nama_aktor": "Harold Ramis",
+            "gender": 2,
+            "peran": "Neurologist",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1536,
+            "nama_aktor": "Marita Geraghty",
+            "gender": 1,
+            "peran": "Nancy",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1318541,
+            "nama_aktor": "Les Podewell",
+            "gender": 0,
+            "peran": "Old Man",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 86571,
+            "nama_aktor": "Tom Milanovich",
+            "gender": 2,
+            "peran": "State Trooper",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 36093,
+            "nama_aktor": "Peggy Roeder",
+            "gender": 1,
+            "peran": "Piano Teacher",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 74487,
+            "nama_aktor": "David Pasquesi",
+            "gender": 2,
+            "peran": "Psychiatrist",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 122238,
+            "nama_aktor": "Lee R. Sellars",
+            "gender": 0,
+            "peran": "Cop",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 7690,
+            "nama_aktor": "C.O. Erickson",
+            "gender": 2,
+            "peran": "Bank Guard Herman",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1231189,
+            "nama_aktor": "Sandy Maschmeyer",
+            "gender": 0,
+            "peran": "Phil's Movie Date",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 113919,
+            "nama_aktor": "Hynden Walch",
+            "gender": 1,
+            "peran": "Debbie",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1178316,
+            "nama_aktor": "Barbara Ann Grimes",
+            "gender": 0,
+            "peran": "Flat Tire Lady",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 86565,
+            "nama_aktor": "Lucina Paquet",
+            "gender": 1,
+            "peran": "Flat Tire Lady",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 223577,
+            "nama_aktor": "Brenda Pickleman",
+            "gender": 0,
+            "peran": "Buster's Wife",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1228791,
+            "nama_aktor": "Eric Saiet",
+            "gender": 0,
+            "peran": "Buster's Son",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 1173804,
+            "nama_aktor": "Rob Riley",
+            "gender": 0,
+            "peran": "D.J. (voice)",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 103243,
+            "nama_aktor": "Tony DeGuide",
+            "gender": 0,
+            "peran": "Reporter (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 236495,
+            "nama_aktor": "Robert Minkoff",
+            "gender": 0,
+            "peran": "Bit (uncredited)",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 137,
+            "id_tmdb": 14784,
+            "nama_aktor": "Reni Santoni",
+            "gender": 2,
+            "peran": "State Trooper (voice) (uncredited)",
+            "urutan": 29,
+            "foto_url": null
+        }
+    ]
+}

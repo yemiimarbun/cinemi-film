@@ -1,0 +1,178 @@
+{
+    "updated_at": "2026-12-18T04:58:31+00:00",
+    "id_film": 65,
+    "total_cast": 19,
+    "cast": [
+        {
+            "id_film": 65,
+            "id_tmdb": 325,
+            "nama_aktor": "Eminem",
+            "gender": 2,
+            "peran": "Jimmy B. \"Rabbit\" Smith",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 327,
+            "nama_aktor": "Mekhi Phifer",
+            "gender": 2,
+            "peran": "David \"Future\" Porter",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 328,
+            "nama_aktor": "Brittany Murphy",
+            "gender": 1,
+            "peran": "Alex",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 326,
+            "nama_aktor": "Kim Basinger",
+            "gender": 1,
+            "peran": "Stephanie Smith",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 335,
+            "nama_aktor": "Michael Shannon",
+            "gender": 2,
+            "peran": "Greg Buehl",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/72\/MichaelShannon-byPhilipRomano.jpg\/500px-MichaelShannon-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 343,
+            "nama_aktor": "Taryn Manning",
+            "gender": 1,
+            "peran": "Janeane",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 53650,
+            "nama_aktor": "Anthony Mackie",
+            "gender": 2,
+            "peran": "Papa Doc",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 341,
+            "nama_aktor": "De'Angelo Wilson",
+            "gender": 2,
+            "peran": "DJ IZ",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 333,
+            "nama_aktor": "Evan Jones",
+            "gender": 2,
+            "peran": "Cheddar Bob",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 334,
+            "nama_aktor": "Omar Benson Miller",
+            "gender": 0,
+            "peran": "Sol George",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 342,
+            "nama_aktor": "Eugene Byrd",
+            "gender": 2,
+            "peran": "Wink",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 217173,
+            "nama_aktor": "Mike Bell",
+            "gender": 0,
+            "peran": "Shorty Mike",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 336,
+            "nama_aktor": "Xzibit",
+            "gender": 2,
+            "peran": "Mike",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 1069291,
+            "nama_aktor": "Proof",
+            "gender": 0,
+            "peran": "Lil'Tic",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 1543461,
+            "nama_aktor": "Strike",
+            "gender": 0,
+            "peran": "Lyckety-Splyt",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 1543462,
+            "nama_aktor": "Nashawn 'Ox' Breedlove",
+            "gender": 0,
+            "peran": "Lotto",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 1545768,
+            "nama_aktor": "Miz-Korona",
+            "gender": 0,
+            "peran": "Female Lunch Truck Rapper",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 1545774,
+            "nama_aktor": "Craig Chandler",
+            "gender": 0,
+            "peran": "Paul",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 65,
+            "id_tmdb": 344,
+            "nama_aktor": "Larry Hudson",
+            "gender": 0,
+            "peran": "Bouncer",
+            "urutan": 18,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,160 @@
+{
+    "updated_at": "2026-12-18T04:58:50+00:00",
+    "id_film": 193,
+    "total_cast": 17,
+    "cast": [
+        {
+            "id_film": 193,
+            "id_tmdb": 2387,
+            "nama_aktor": "Patrick Stewart",
+            "gender": 2,
+            "peran": "Captain Jean-Luc Picard",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2388,
+            "nama_aktor": "Jonathan Frakes",
+            "gender": 2,
+            "peran": "Commander William T. Riker",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 1213786,
+            "nama_aktor": "Brent Spiner",
+            "gender": 2,
+            "peran": "Lt. Commander Data",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2390,
+            "nama_aktor": "LeVar Burton",
+            "gender": 2,
+            "peran": "Lt. Commander Geordi La Forge",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2391,
+            "nama_aktor": "Michael Dorn",
+            "gender": 2,
+            "peran": "Lt. Commander Worf",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2392,
+            "nama_aktor": "Gates McFadden",
+            "gender": 1,
+            "peran": "Dr. Beverly Crusher",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2393,
+            "nama_aktor": "Marina Sirtis",
+            "gender": 1,
+            "peran": "Counselor Deanna Troi",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "James T. Kirk",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Pavel Chekov",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 56890,
+            "nama_aktor": "Malcolm McDowell",
+            "gender": 2,
+            "peran": "Dr. Tolian Soran",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2394,
+            "nama_aktor": "Alan Ruck",
+            "gender": 2,
+            "peran": "Capt. John Harriman",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 2395,
+            "nama_aktor": "Whoopi Goldberg",
+            "gender": 1,
+            "peran": "Guinan",
+            "urutan": 12,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f0\/WhoopiGoldberg-byPhilipRomano2.jpg\/500px-WhoopiGoldberg-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 34199,
+            "nama_aktor": "Thomas Dekker",
+            "gender": 2,
+            "peran": "Picard's Kid",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 1368723,
+            "nama_aktor": "Cameron Oppenheimer",
+            "gender": 0,
+            "peran": "Ensign Kellogg",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 3981,
+            "nama_aktor": "Jenette Goldstein",
+            "gender": 1,
+            "peran": "Science Officer",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 193,
+            "id_tmdb": 55538,
+            "nama_aktor": "Tim Russ",
+            "gender": 2,
+            "peran": "Lieutenant",
+            "urutan": 16,
+            "foto_url": null
+        }
+    ]
+}

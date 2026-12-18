@@ -1,0 +1,457 @@
+{
+    "updated_at": "2026-12-18T04:58:35+00:00",
+    "id_film": 85,
+    "total_cast": 50,
+    "cast": [
+        {
+            "id_film": 85,
+            "id_tmdb": 3,
+            "nama_aktor": "Harrison Ford",
+            "gender": 2,
+            "peran": "Indy",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/81\/Harrison_Ford_-_Televerse_2025-03.jpg\/500px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 650,
+            "nama_aktor": "Karen Allen",
+            "gender": 1,
+            "peran": "Marion Ravenwood",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 652,
+            "nama_aktor": "Paul Freeman",
+            "gender": 0,
+            "peran": "Dr. René Belloq",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 653,
+            "nama_aktor": "Ronald Lacey",
+            "gender": 2,
+            "peran": "Major Arnold Toht",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 655,
+            "nama_aktor": "John Rhys-Davies",
+            "gender": 2,
+            "peran": "Sallah",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 656,
+            "nama_aktor": "Denholm Elliott",
+            "gender": 2,
+            "peran": "Dr. Marcus Brody",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 659,
+            "nama_aktor": "Wolf Kahler",
+            "gender": 2,
+            "peran": "Colonel Dietrich",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 660,
+            "nama_aktor": "Anthony Higgins",
+            "gender": 2,
+            "peran": "Gobler",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 661,
+            "nama_aktor": "Vic Tablian",
+            "gender": 0,
+            "peran": "Barranca \/ Monkey Man",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 662,
+            "nama_aktor": "Don Fellows",
+            "gender": 0,
+            "peran": "Col. Musgrove",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 663,
+            "nama_aktor": "William Hootkins",
+            "gender": 2,
+            "peran": "Major Eaton",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 658,
+            "nama_aktor": "Alfred Molina",
+            "gender": 2,
+            "peran": "Satipo",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 55909,
+            "nama_aktor": "Eddie Tagoe",
+            "gender": 0,
+            "peran": "Messenger Pirate",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 2247,
+            "nama_aktor": "George Harris",
+            "gender": 2,
+            "peran": "Katanga",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402694,
+            "nama_aktor": "Bill Reimbold",
+            "gender": 0,
+            "peran": "Bureaucrat",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402695,
+            "nama_aktor": "Fred Sorenson",
+            "gender": 0,
+            "peran": "Jock",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402696,
+            "nama_aktor": "Patrick Durkin",
+            "gender": 0,
+            "peran": "Australian Climber",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 134116,
+            "nama_aktor": "Matthew Scurfield",
+            "gender": 2,
+            "peran": "2nd. Nazi",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402756,
+            "nama_aktor": "Malcolm Weaver",
+            "gender": 0,
+            "peran": "Ratty Nepalese",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1230490,
+            "nama_aktor": "Sonny Caldinez",
+            "gender": 0,
+            "peran": "Mean Mongolian",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1211876,
+            "nama_aktor": "Anthony Chinn",
+            "gender": 0,
+            "peran": "Mohan",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 10942,
+            "nama_aktor": "Pat Roach",
+            "gender": 2,
+            "peran": "Giant Sherpa \/ 1st Mechanic",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402807,
+            "nama_aktor": "Christopher Frederick",
+            "gender": 0,
+            "peran": "Otto",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1231662,
+            "nama_aktor": "Tutte Lemkow",
+            "gender": 2,
+            "peran": "Imam",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1220322,
+            "nama_aktor": "Ishaq Bux",
+            "gender": 0,
+            "peran": "Omar",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 5531,
+            "nama_aktor": "Kiran Shah",
+            "gender": 2,
+            "peran": "Abu",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402821,
+            "nama_aktor": "Souad Messaoudi",
+            "gender": 0,
+            "peran": "Fayah",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1229106,
+            "nama_aktor": "Terry Richards",
+            "gender": 2,
+            "peran": "Arab Swordsman",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402823,
+            "nama_aktor": "Steve Hanson",
+            "gender": 0,
+            "peran": "German Agent",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 664,
+            "nama_aktor": "Frank Marshall",
+            "gender": 2,
+            "peran": "Pilot",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1402828,
+            "nama_aktor": "Martin Kreidt",
+            "gender": 0,
+            "peran": "Young Soldier",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 145876,
+            "nama_aktor": "John Rees",
+            "gender": 0,
+            "peran": "Sergeant",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 24714,
+            "nama_aktor": "Tony Vogel",
+            "gender": 0,
+            "peran": "Tall Captain",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 8591,
+            "nama_aktor": "Ted Grossman",
+            "gender": 0,
+            "peran": "Peruvian Porter",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 15358,
+            "nama_aktor": "Vic Armstrong",
+            "gender": 2,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 53587,
+            "nama_aktor": "Peter Diamond",
+            "gender": 2,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 7024,
+            "nama_aktor": "Nick Gillard",
+            "gender": 2,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1469629,
+            "nama_aktor": "Romo Gorrara",
+            "gender": 0,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1401306,
+            "nama_aktor": "Rick Lester",
+            "gender": 0,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 40740,
+            "nama_aktor": "Rocky Taylor",
+            "gender": 2,
+            "peran": "German Soldier (uncredited)",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1271078,
+            "nama_aktor": "Reg Harding",
+            "gender": 0,
+            "peran": "German Lieutenant (uncredited)",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 202402,
+            "nama_aktor": "Harry Fielder",
+            "gender": 2,
+            "peran": "German (uncredited)",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1473724,
+            "nama_aktor": "Barrie Holland",
+            "gender": 0,
+            "peran": "Archivist (uncredited)",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 1608123,
+            "nama_aktor": "Billy Horrigan",
+            "gender": 2,
+            "peran": "Gobler's Gunner (uncredited)",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 19567,
+            "nama_aktor": "Terry Leonard",
+            "gender": 0,
+            "peran": "Driver of German Truck (uncredited)",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 589874,
+            "nama_aktor": "Sergio Mioni",
+            "gender": 0,
+            "peran": "Driver of German Truck (uncredited)",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 3993,
+            "nama_aktor": "Dennis Muren",
+            "gender": 2,
+            "peran": "Nazi Spy on the Airplane (uncredited)",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 9974,
+            "nama_aktor": "Glenn Randall Jr.",
+            "gender": 0,
+            "peran": "Flying Wing Mechanic (uncredited)",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 70417,
+            "nama_aktor": "Michael Sheard",
+            "gender": 2,
+            "peran": "U-Boat Captain (uncredited)",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 85,
+            "id_tmdb": 15831,
+            "nama_aktor": "Frank Welker",
+            "gender": 2,
+            "peran": "Special Vocal Effects (voice) (uncredited)",
+            "urutan": 49,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/1e\/Frank_Welker_Photo_Op_GalaxyCon_Raleigh_2023.jpg\/500px-Frank_Welker_Photo_Op_GalaxyCon_Raleigh_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+    ]
+}

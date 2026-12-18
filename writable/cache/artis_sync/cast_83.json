@@ -1,0 +1,61 @@
+{
+    "updated_at": "2026-12-18T04:58:34+00:00",
+    "id_film": 83,
+    "total_cast": 6,
+    "cast": [
+        {
+            "id_film": 83,
+            "id_tmdb": 644,
+            "nama_aktor": "Blanchard Ryan",
+            "gender": 1,
+            "peran": "Susan Watkins",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 83,
+            "id_tmdb": 646,
+            "nama_aktor": "Daniel Travis",
+            "gender": 2,
+            "peran": "Daniel Kintner",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 83,
+            "id_tmdb": 1187,
+            "nama_aktor": "Saul Stein",
+            "gender": 2,
+            "peran": "Seth",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 83,
+            "id_tmdb": 1420204,
+            "nama_aktor": "Michael E. Williamson",
+            "gender": 2,
+            "peran": "Davis",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 83,
+            "id_tmdb": 590483,
+            "nama_aktor": "Christina Zenato",
+            "gender": 0,
+            "peran": "Linda",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 83,
+            "id_tmdb": 64101,
+            "nama_aktor": "John Charles",
+            "gender": 0,
+            "peran": "Junior",
+            "urutan": 5,
+            "foto_url": null
+        }
+    ]
+}

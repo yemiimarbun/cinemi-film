@@ -1,0 +1,304 @@
+{
+    "updated_at": "2026-12-18T04:58:54+00:00",
+    "id_film": 218,
+    "total_cast": 33,
+    "cast": [
+        {
+            "id_film": 218,
+            "id_tmdb": 1100,
+            "nama_aktor": "Arnold Schwarzenegger",
+            "gender": 2,
+            "peran": "The Terminator",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/e\/e3\/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg\/500px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2712,
+            "nama_aktor": "Michael Biehn",
+            "gender": 2,
+            "peran": "Kyle Reese",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2713,
+            "nama_aktor": "Linda Hamilton",
+            "gender": 1,
+            "peran": "Sarah Connor",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1818,
+            "nama_aktor": "Paul Winfield",
+            "gender": 2,
+            "peran": "Lieutenant Ed Traxler",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2714,
+            "nama_aktor": "Lance Henriksen",
+            "gender": 2,
+            "peran": "Detective Vukovich",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2715,
+            "nama_aktor": "Bess Motta",
+            "gender": 1,
+            "peran": "Ginger Ventura",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2716,
+            "nama_aktor": "Earl Boen",
+            "gender": 2,
+            "peran": "Dr. Peter Silberman",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2717,
+            "nama_aktor": "Rick Rossovich",
+            "gender": 0,
+            "peran": "Matt Buchanan",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2053,
+            "nama_aktor": "Bill Paxton",
+            "gender": 2,
+            "peran": "Punk Leader",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2719,
+            "nama_aktor": "Brian Thompson",
+            "gender": 2,
+            "peran": "Punk",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 35710,
+            "nama_aktor": "Franco Columbu",
+            "gender": 2,
+            "peran": "Future Terminator",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 102441,
+            "nama_aktor": "Dick Miller",
+            "gender": 2,
+            "peran": "Pawnshop Clerk",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1378212,
+            "nama_aktor": "Joe Farago",
+            "gender": 0,
+            "peran": "TV Anchorman",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 65001,
+            "nama_aktor": "Shawn Schepps",
+            "gender": 1,
+            "peran": "Nancy",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1258399,
+            "nama_aktor": "Bruce M. Kerner",
+            "gender": 0,
+            "peran": "Desk Sergeant",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 100626,
+            "nama_aktor": "Brad Rearden",
+            "gender": 0,
+            "peran": "Punk",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 2711,
+            "nama_aktor": "William Wisher Jr.",
+            "gender": 2,
+            "peran": "Policeman",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1378202,
+            "nama_aktor": "Ken Fritz",
+            "gender": 0,
+            "peran": "Policeman",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 103219,
+            "nama_aktor": "Hettie Lynne Hurtes",
+            "gender": 0,
+            "peran": "TV Anchorwoman",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 54814,
+            "nama_aktor": "Philip Gordon",
+            "gender": 0,
+            "peran": "Mexican Boy",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 156085,
+            "nama_aktor": "Stan Yale",
+            "gender": 0,
+            "peran": "Derelict",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1377933,
+            "nama_aktor": "Leslie Morris",
+            "gender": 0,
+            "peran": "Customer",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1411308,
+            "nama_aktor": "Hugh Farrington",
+            "gender": 0,
+            "peran": "Customer",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 54941,
+            "nama_aktor": "Harriet Medin",
+            "gender": 1,
+            "peran": "Customer",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 192063,
+            "nama_aktor": "James Ralston",
+            "gender": 0,
+            "peran": "Customer",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1378207,
+            "nama_aktor": "Wayne Stone",
+            "gender": 0,
+            "peran": "Tanker Driver",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1391620,
+            "nama_aktor": "John E. Bristol",
+            "gender": 0,
+            "peran": "Phone Booth Man",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 61968,
+            "nama_aktor": "Patrick Pinney",
+            "gender": 2,
+            "peran": "Bar Customer",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1159421,
+            "nama_aktor": "Greg Robbins",
+            "gender": 2,
+            "peran": "Motel Customer",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 543,
+            "nama_aktor": "Marianne Muellerleile",
+            "gender": 1,
+            "peran": "Wrong Sarah",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1456721,
+            "nama_aktor": "Marian Green",
+            "gender": 1,
+            "peran": "Dancer shot by the Terminator (uncredited)",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1571206,
+            "nama_aktor": "J. Randolph Harrison",
+            "gender": 0,
+            "peran": "Policeman (uncredited)",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 218,
+            "id_tmdb": 1387846,
+            "nama_aktor": "Darrell Mapson",
+            "gender": 0,
+            "peran": "Bar Patron at Pay Phone with Sarah (uncredited)",
+            "urutan": 32,
+            "foto_url": null
+        }
+    ]
+}

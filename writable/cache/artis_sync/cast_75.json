@@ -1,0 +1,205 @@
+{
+    "updated_at": "2026-12-18T04:58:33+00:00",
+    "id_film": 75,
+    "total_cast": 22,
+    "cast": [
+        {
+            "id_film": 75,
+            "id_tmdb": 514,
+            "nama_aktor": "Jack Nicholson",
+            "gender": 2,
+            "peran": "President James Dale \/ Art Land",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 515,
+            "nama_aktor": "Glenn Close",
+            "gender": 1,
+            "peran": "First Lady Marsha Dale",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 516,
+            "nama_aktor": "Annette Bening",
+            "gender": 1,
+            "peran": "Barbara Land",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 517,
+            "nama_aktor": "Pierce Brosnan",
+            "gender": 2,
+            "peran": "Professor Donald Kessler",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/37\/PierceBrosnan-byPhilipRomano.jpg\/500px-PierceBrosnan-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 518,
+            "nama_aktor": "Danny DeVito",
+            "gender": 2,
+            "peran": "Rude Gambler",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/88\/Danny_DeVito_cropped_and_edited_for_brightness.jpg\/500px-Danny_DeVito_cropped_and_edited_for_brightness.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 519,
+            "nama_aktor": "Martin Short",
+            "gender": 2,
+            "peran": "Press Secretary Jerry Ross",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 520,
+            "nama_aktor": "Sarah Jessica Parker",
+            "gender": 1,
+            "peran": "Nathalie Lake",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 521,
+            "nama_aktor": "Michael J. Fox",
+            "gender": 2,
+            "peran": "Jason Stone",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 522,
+            "nama_aktor": "Rod Steiger",
+            "gender": 2,
+            "peran": "General Decker",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 523,
+            "nama_aktor": "Tom Jones",
+            "gender": 2,
+            "peran": "Himself",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 524,
+            "nama_aktor": "Natalie Portman",
+            "gender": 1,
+            "peran": "Taffy Dale",
+            "urutan": 10,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f9\/NataliePortman.jpg\/500px-NataliePortman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 526,
+            "nama_aktor": "Lukas Haas",
+            "gender": 2,
+            "peran": "Richie Norris",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 528,
+            "nama_aktor": "Sylvia Sidney",
+            "gender": 1,
+            "peran": "Grandma Florence Norris",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 4452,
+            "nama_aktor": "Lisa Marie",
+            "gender": 1,
+            "peran": "Martian Girl",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 4774,
+            "nama_aktor": "Jim Brown",
+            "gender": 2,
+            "peran": "Byron Williams",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 2230,
+            "nama_aktor": "Pam Grier",
+            "gender": 1,
+            "peran": "Louise Williams",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 70851,
+            "nama_aktor": "Jack Black",
+            "gender": 2,
+            "peran": "Billy Glenn Norris",
+            "urutan": 16,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/92\/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg\/500px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 10671,
+            "nama_aktor": "Joe Don Baker",
+            "gender": 2,
+            "peran": "Richie's Dad",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 1912,
+            "nama_aktor": "O-Lan Jones",
+            "gender": 1,
+            "peran": "Sue Ann Norris",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 18979,
+            "nama_aktor": "Christina Applegate",
+            "gender": 1,
+            "peran": "Sharona",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 1583720,
+            "nama_aktor": "Joseph Moynihan",
+            "gender": 2,
+            "peran": "Stranger",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 75,
+            "id_tmdb": 1786577,
+            "nama_aktor": "Tommy Bush",
+            "gender": 2,
+            "peran": "Hillbilly",
+            "urutan": 21,
+            "foto_url": null
+        }
+    ]
+}

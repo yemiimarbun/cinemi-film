@@ -1,0 +1,196 @@
+{
+    "updated_at": "2026-12-18T04:58:29+00:00",
+    "id_film": 35,
+    "total_cast": 21,
+    "cast": [
+        {
+            "id_film": 35,
+            "id_tmdb": 198,
+            "nama_aktor": "Dan Castellaneta",
+            "gender": 2,
+            "peran": "Homer \/ Itchy \/ Barney \/ Grampa \/ Stage Manager \/ Krusty the Clown \/ Mayor Quimby \/ Mayor's Aide \/ Multi-Eyed Squirrel \/ Panicky Man \/ Sideshow Mel \/ Mr. Teeny \/ EPA Official \/ Kissing Cop \/ Bear \/ Boy on Phone \/ NSA Worker \/ Officer \/ Santa's Little Helper \/ Squeaky-Voiced Teen (voice)",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 199,
+            "nama_aktor": "Julie Kavner",
+            "gender": 1,
+            "peran": "Marge Simpson \/ Selma \/ Patty (voice)",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 200,
+            "nama_aktor": "Nancy Cartwright",
+            "gender": 1,
+            "peran": "Bart Simpson \/ Maggie Simpson \/ Ralph \/ Nelson \/ Todd Flanders \/ TV Daughter \/ Woman on Phone (voice)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 5586,
+            "nama_aktor": "Yeardley Smith",
+            "gender": 1,
+            "peran": "Lisa Simpson (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 5587,
+            "nama_aktor": "Hank Azaria",
+            "gender": 2,
+            "peran": "Professor Frink \/ Comic Book Guy \/ Moe \/ Chief Wiggum \/ Lou \/ Carl \/ Cletus \/ Bumblebee Man \/ Male EPA Worker \/ Dome Depot Announcer \/ Kissing Cop \/ Carnival Barker \/ Counter Man \/ Apu \/ Drederick Tatum \/ Sea Captain \/ EPA Passenger \/ Robot \/ Dr. Nick \/ Wise Guy (voice)",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 6008,
+            "nama_aktor": "Harry Shearer",
+            "gender": 2,
+            "peran": "Scratchy \/ Mr. Burns \/ Rev. Lovejoy \/ Ned Flanders \/ Lenny \/ Skull \/ President Arnold Schwarzenegger \/ Kent Brockman \/ Principal Skinner \/ Dr. Hibbert \/ Smithers \/ Toll Booth Man \/ Guard \/ Otto \/ Kang (voice)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 7090,
+            "nama_aktor": "Kelsey Grammer",
+            "gender": 2,
+            "peran": "Sideshow Bob (voice)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 23211,
+            "nama_aktor": "Maile Flanagan",
+            "gender": 0,
+            "peran": "Colin (voice)",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 6009,
+            "nama_aktor": "Pamela Hayden",
+            "gender": 1,
+            "peran": "Milhouse Van Houten \/ Jimbo Jones \/ Rod Flanders (voice)",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 6036,
+            "nama_aktor": "Marcia Wallace",
+            "gender": 1,
+            "peran": "Mrs. Krabappel (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 3266,
+            "nama_aktor": "Joe Mantegna",
+            "gender": 2,
+            "peran": "Fat Tony (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 31,
+            "nama_aktor": "Tom Hanks",
+            "gender": 2,
+            "peran": "Himself (voice)",
+            "urutan": 11,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/39\/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg\/500px-TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 95866,
+            "nama_aktor": "Billie Joe Armstrong",
+            "gender": 2,
+            "peran": "Green Day (voice)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 95867,
+            "nama_aktor": "Mike Dirnt",
+            "gender": 0,
+            "peran": "Green Day (voice)",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 95868,
+            "nama_aktor": "Tre Cool",
+            "gender": 0,
+            "peran": "Green Day (voice)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 34983,
+            "nama_aktor": "Tress MacNeille",
+            "gender": 1,
+            "peran": "Sweet Old Lady \/ Colin \/ Mrs. Skinner \/ Nelson's Mother \/ Pig \/ Cat Lady \/ Female EPA Worker \/ G.P.S. Woman \/ Cookie Kwan \/ Lindsey Naegle \/ TV Son \/ Medicine Woman \/ Girl on Phone (voice)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 13,
+            "nama_aktor": "Albert Brooks",
+            "gender": 2,
+            "peran": "Russ Cargill (voice)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 6035,
+            "nama_aktor": "Russi Taylor",
+            "gender": 1,
+            "peran": "Martin (voice)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 156910,
+            "nama_aktor": "Karl Wiedergott",
+            "gender": 2,
+            "peran": "Man \/ EPA Driver (voice)",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 6007,
+            "nama_aktor": "Maggie Roswell",
+            "gender": 0,
+            "peran": "Helen Lovejoy (voice)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 35,
+            "id_tmdb": 179632,
+            "nama_aktor": "Philip Rosenthal",
+            "gender": 0,
+            "peran": "TV Dad (voice)",
+            "urutan": 20,
+            "foto_url": null
+        }
+    ]
+}

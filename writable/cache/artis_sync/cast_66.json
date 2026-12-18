@@ -1,0 +1,106 @@
+{
+    "updated_at": "2026-12-18T04:58:31+00:00",
+    "id_film": 66,
+    "total_cast": 11,
+    "cast": [
+        {
+            "id_film": 66,
+            "id_tmdb": 190,
+            "nama_aktor": "Clint Eastwood",
+            "gender": 2,
+            "peran": "Luther Whitney",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 193,
+            "nama_aktor": "Gene Hackman",
+            "gender": 2,
+            "peran": "President Allen Richmond",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 228,
+            "nama_aktor": "Ed Harris",
+            "gender": 2,
+            "peran": "Seth Frank",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/59\/EdHarris-byPhilipRomano.jpg\/500px-EdHarris-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 349,
+            "nama_aktor": "Scott Glenn",
+            "gender": 2,
+            "peran": "Bill Burton",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 350,
+            "nama_aktor": "Laura Linney",
+            "gender": 1,
+            "peran": "Kate Whitney",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 351,
+            "nama_aktor": "Judy Davis",
+            "gender": 1,
+            "peran": "Gloria Russell",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 352,
+            "nama_aktor": "Dennis Haysbert",
+            "gender": 2,
+            "peran": "Tim Collin",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 389,
+            "nama_aktor": "Alison Eastwood",
+            "gender": 1,
+            "peran": "Art Student",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 404,
+            "nama_aktor": "Melora Hardin",
+            "gender": 1,
+            "peran": "Christy Sullivan",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 5249,
+            "nama_aktor": "E.G. Marshall",
+            "gender": 2,
+            "peran": "Walter Sullivan",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 66,
+            "id_tmdb": 28633,
+            "nama_aktor": "Richard Jenkins",
+            "gender": 2,
+            "peran": "Michael McCarty",
+            "urutan": 10,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/fe\/Richard_Jenkins_2015_%28cropped%29.jpg\/500px-Richard_Jenkins_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+    ]
+}

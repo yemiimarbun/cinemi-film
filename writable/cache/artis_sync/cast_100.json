@@ -1,0 +1,250 @@
+{
+    "updated_at": "2026-12-18T04:58:37+00:00",
+    "id_film": 100,
+    "total_cast": 27,
+    "cast": [
+        {
+            "id_film": 100,
+            "id_tmdb": 973,
+            "nama_aktor": "Jason Flemyng",
+            "gender": 2,
+            "peran": "Tom",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 974,
+            "nama_aktor": "Dexter Fletcher",
+            "gender": 2,
+            "peran": "Soap",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 975,
+            "nama_aktor": "Nick Moran",
+            "gender": 2,
+            "peran": "Eddie",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 976,
+            "nama_aktor": "Jason Statham",
+            "gender": 2,
+            "peran": "Bacon",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/d\/d3\/Jason_Statham_2018.jpg\/500px-Jason_Statham_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 980,
+            "nama_aktor": "Vinnie Jones",
+            "gender": 2,
+            "peran": "Big Chris",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 982,
+            "nama_aktor": "Sting",
+            "gender": 0,
+            "peran": "JD",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 978,
+            "nama_aktor": "Steven Mackintosh",
+            "gender": 2,
+            "peran": "Winston",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 984,
+            "nama_aktor": "Nicholas Rowe",
+            "gender": 2,
+            "peran": "J",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 987,
+            "nama_aktor": "Lenny McLean",
+            "gender": 2,
+            "peran": "Barry the Baptist",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 989,
+            "nama_aktor": "P.H. Moriarty",
+            "gender": 0,
+            "peran": "'Hatchet' Harry Lonsdale",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 990,
+            "nama_aktor": "Frank Harper",
+            "gender": 2,
+            "peran": "Dog",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 992,
+            "nama_aktor": "Huggy Leaver",
+            "gender": 2,
+            "peran": "Paul",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 994,
+            "nama_aktor": "Stephen Marcus",
+            "gender": 2,
+            "peran": "Nick the Greek",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 988,
+            "nama_aktor": "Peter McNicholl",
+            "gender": 2,
+            "peran": "Little Chris",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 985,
+            "nama_aktor": "Nick Marcq",
+            "gender": 0,
+            "peran": "Charles",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 993,
+            "nama_aktor": "Tony McMahon",
+            "gender": 2,
+            "peran": "John",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 991,
+            "nama_aktor": "Steve Sweeney",
+            "gender": 2,
+            "peran": "Plank",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 986,
+            "nama_aktor": "Charles Forbes",
+            "gender": 2,
+            "peran": "Willie",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 995,
+            "nama_aktor": "Vas Blackwood",
+            "gender": 2,
+            "peran": "Rory Breaker",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 4317,
+            "nama_aktor": "Jake Abraham",
+            "gender": 2,
+            "peran": "Dean",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 4318,
+            "nama_aktor": "Victor McGuire",
+            "gender": 2,
+            "peran": "Gary",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 115787,
+            "nama_aktor": "Danny John-Jules",
+            "gender": 0,
+            "peran": "Barfly Jack",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 1473866,
+            "nama_aktor": "Elwin 'Chopper' David",
+            "gender": 2,
+            "peran": "Nathan",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 236388,
+            "nama_aktor": "Vera Day",
+            "gender": 1,
+            "peran": "Tanya",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 47632,
+            "nama_aktor": "Rob Brydon",
+            "gender": 2,
+            "peran": "Traffic Warden",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 1116,
+            "nama_aktor": "Alan Ford",
+            "gender": 2,
+            "peran": "Alan \/ Narrator",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 100,
+            "id_tmdb": 17290,
+            "nama_aktor": "Andrew Tiernan",
+            "gender": 2,
+            "peran": "Man in Pub",
+            "urutan": 26,
+            "foto_url": null
+        }
+    ]
+}

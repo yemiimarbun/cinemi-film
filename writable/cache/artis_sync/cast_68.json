@@ -1,0 +1,205 @@
+{
+    "updated_at": "2026-12-18T04:58:31+00:00",
+    "id_film": 68,
+    "total_cast": 22,
+    "cast": [
+        {
+            "id_film": 68,
+            "id_tmdb": 378,
+            "nama_aktor": "Jonathan Pryce",
+            "gender": 2,
+            "peran": "Sam Lowry",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 380,
+            "nama_aktor": "Robert De Niro",
+            "gender": 2,
+            "peran": "Archibald 'Harry' Tuttle",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c1\/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg\/500px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 381,
+            "nama_aktor": "Katherine Helmond",
+            "gender": 1,
+            "peran": "Mrs. Ida Lowry",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 65,
+            "nama_aktor": "Ian Holm",
+            "gender": 2,
+            "peran": "Mr. M. Kurtzmann",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 382,
+            "nama_aktor": "Bob Hoskins",
+            "gender": 2,
+            "peran": "Spoor",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/07\/Bob_hoskins_filming_ruby_blue_cropped_%28cropped%29.jpg\/500px-Bob_hoskins_filming_ruby_blue_cropped_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 383,
+            "nama_aktor": "Michael Palin",
+            "gender": 2,
+            "peran": "Jack Lint",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 385,
+            "nama_aktor": "Ian Richardson",
+            "gender": 2,
+            "peran": "Mr. Warrenn",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 280,
+            "nama_aktor": "Terry Gilliam",
+            "gender": 2,
+            "peran": "Smoking Man (uncredited)",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 386,
+            "nama_aktor": "Peter Vaughan",
+            "gender": 2,
+            "peran": "Mr. Helpmann",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 387,
+            "nama_aktor": "Kim Greist",
+            "gender": 1,
+            "peran": "Jill Layton",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 388,
+            "nama_aktor": "Jim Broadbent",
+            "gender": 2,
+            "peran": "Dr. Jaffe",
+            "urutan": 10,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/e\/e2\/Jim_Broadbent_2012.jpg\/500px-Jim_Broadbent_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 14325,
+            "nama_aktor": "Derrick O'Connor",
+            "gender": 2,
+            "peran": "Dowser",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 20243,
+            "nama_aktor": "Roger Ashton-Griffiths",
+            "gender": 2,
+            "peran": "Priest",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 141537,
+            "nama_aktor": "John Pierce Jones",
+            "gender": 2,
+            "peran": "Basement Guard",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 97167,
+            "nama_aktor": "Barbara Hicks",
+            "gender": 1,
+            "peran": "Mrs. Alma Terrain",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 374,
+            "nama_aktor": "Charles McKeown",
+            "gender": 0,
+            "peran": "Harvey Lime",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 177594,
+            "nama_aktor": "Kathryn Pogson",
+            "gender": 0,
+            "peran": "Shirley",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 22171,
+            "nama_aktor": "Bryan Pringle",
+            "gender": 0,
+            "peran": "Spiro",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 117555,
+            "nama_aktor": "Nigel Planer",
+            "gender": 2,
+            "peran": "Charlie--Dept. of Works",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 10732,
+            "nama_aktor": "Terence Bayler",
+            "gender": 0,
+            "peran": "T.V. Commercial Presenter",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 1215892,
+            "nama_aktor": "Gorden Kaye",
+            "gender": 0,
+            "peran": "M.O.I. Lobby Porter",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 68,
+            "id_tmdb": 132538,
+            "nama_aktor": "Jack Purvis",
+            "gender": 2,
+            "peran": "Dr. Chapman",
+            "urutan": 21,
+            "foto_url": null
+        }
+    ]
+}

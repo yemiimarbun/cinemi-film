@@ -1,0 +1,160 @@
+{
+    "updated_at": "2026-12-18T04:58:39+00:00",
+    "id_film": 114,
+    "total_cast": 17,
+    "cast": [
+        {
+            "id_film": 114,
+            "id_tmdb": 1204,
+            "nama_aktor": "Julia Roberts",
+            "gender": 1,
+            "peran": "Vivian Ward",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/d\/d3\/Julia_Roberts_2025.jpg\/500px-Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1205,
+            "nama_aktor": "Richard Gere",
+            "gender": 2,
+            "peran": "Edward Lewis",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1208,
+            "nama_aktor": "Ralph Bellamy",
+            "gender": 2,
+            "peran": "James Morse",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1206,
+            "nama_aktor": "Jason Alexander",
+            "gender": 2,
+            "peran": "Philip Stuckey",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1210,
+            "nama_aktor": "Héctor Elizondo",
+            "gender": 2,
+            "peran": "Barney Thompson",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1211,
+            "nama_aktor": "Larry Miller",
+            "gender": 2,
+            "peran": "Mr. Hollister",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1212,
+            "nama_aktor": "Laura San Giacomo",
+            "gender": 1,
+            "peran": "Kit De Luca",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 747,
+            "nama_aktor": "Alex Hyde-White",
+            "gender": 0,
+            "peran": "David Morse",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1209,
+            "nama_aktor": "Elinor Donahue",
+            "gender": 1,
+            "peran": "Bridget",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1219,
+            "nama_aktor": "Amy Yasbeck",
+            "gender": 1,
+            "peran": "Elizabeth Stuckey",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1220,
+            "nama_aktor": "Judith Baldwin",
+            "gender": 1,
+            "peran": "Susan",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 5587,
+            "nama_aktor": "Hank Azaria",
+            "gender": 2,
+            "peran": "Detective",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 42162,
+            "nama_aktor": "John David Carson",
+            "gender": 2,
+            "peran": "Mark",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1779786,
+            "nama_aktor": "Michael French",
+            "gender": 0,
+            "peran": "Maitre D'",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1708724,
+            "nama_aktor": "Allan Kent",
+            "gender": 0,
+            "peran": "Waiter",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 1211994,
+            "nama_aktor": "Stacy Keach, Sr.",
+            "gender": 0,
+            "peran": "Senator Adams",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 114,
+            "id_tmdb": 166393,
+            "nama_aktor": "Scott Marshall",
+            "gender": 2,
+            "peran": "Skateboard Kid",
+            "urutan": 16,
+            "foto_url": null
+        }
+    ]
+}

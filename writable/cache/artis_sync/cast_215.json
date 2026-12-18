@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:53+00:00",
+    "id_film": 215,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 215,
+            "id_tmdb": 2144,
+            "nama_aktor": "Tobin Bell",
+            "gender": 2,
+            "peran": "Jigsaw",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2138,
+            "nama_aktor": "Shawnee Smith",
+            "gender": 1,
+            "peran": "Amanda",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2680,
+            "nama_aktor": "Donnie Wahlberg",
+            "gender": 2,
+            "peran": "Eric Matthews",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2682,
+            "nama_aktor": "Franky G",
+            "gender": 0,
+            "peran": "Xavier",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2683,
+            "nama_aktor": "Glenn Plummer",
+            "gender": 2,
+            "peran": "Jonas",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2685,
+            "nama_aktor": "Beverley Mitchell",
+            "gender": 1,
+            "peran": "Laura",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2133,
+            "nama_aktor": "Dina Meyer",
+            "gender": 1,
+            "peran": "Kerry",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2684,
+            "nama_aktor": "Emmanuelle Vaugier",
+            "gender": 1,
+            "peran": "Addison",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2681,
+            "nama_aktor": "Erik Knudsen",
+            "gender": 0,
+            "peran": "Daniel Matthews",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2686,
+            "nama_aktor": "Tim Burd",
+            "gender": 2,
+            "peran": "Obi",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 2687,
+            "nama_aktor": "Lyriq Bent",
+            "gender": 2,
+            "peran": "Rigg",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 33668,
+            "nama_aktor": "Noam Jenkins",
+            "gender": 2,
+            "peran": "Michael",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 76528,
+            "nama_aktor": "Tony Nappo",
+            "gender": 2,
+            "peran": "Gus",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 76529,
+            "nama_aktor": "Kelly Jones",
+            "gender": 0,
+            "peran": "SWAT Member Pete",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 215,
+            "id_tmdb": 76530,
+            "nama_aktor": "Vincent Rother",
+            "gender": 0,
+            "peran": "SWAT Member Joe",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

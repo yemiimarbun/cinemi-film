@@ -1,0 +1,133 @@
+{
+    "updated_at": "2026-12-18T04:58:41+00:00",
+    "id_film": 128,
+    "total_cast": 14,
+    "cast": [
+        {
+            "id_film": 128,
+            "id_tmdb": 622,
+            "nama_aktor": "Yōji Matsuda",
+            "gender": 0,
+            "peran": "Ashitaka (voice)",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20330,
+            "nama_aktor": "Yuriko Ishida",
+            "gender": 1,
+            "peran": "San (voice)",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20331,
+            "nama_aktor": "Yūko Tanaka",
+            "gender": 0,
+            "peran": "Eboshi-gozen (voice)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20332,
+            "nama_aktor": "Kaoru Kobayashi",
+            "gender": 2,
+            "peran": "Jiko-bô (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20333,
+            "nama_aktor": "Masahiko Nishimura",
+            "gender": 2,
+            "peran": "Kouroku (voice)",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20334,
+            "nama_aktor": "Tsunehiko Kamijô",
+            "gender": 2,
+            "peran": "Gonza (voice)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 613,
+            "nama_aktor": "Sumi Shimamoto",
+            "gender": 0,
+            "peran": "Toki (voice)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20335,
+            "nama_aktor": "Tetsu Watanabe",
+            "gender": 0,
+            "peran": "Yama-inu (voice)",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20336,
+            "nama_aktor": "Mitsuru Satô",
+            "gender": 0,
+            "peran": "Tatari-gami (voice)",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20337,
+            "nama_aktor": "Akira Nagoya",
+            "gender": 0,
+            "peran": "Usi-kai (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20338,
+            "nama_aktor": "Akihiro Miwa",
+            "gender": 0,
+            "peran": "Moro-no-kimi (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20339,
+            "nama_aktor": "Mitsuko Mori",
+            "gender": 0,
+            "peran": "Hii-sama (voice)",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20340,
+            "nama_aktor": "Hisaya Morishige",
+            "gender": 2,
+            "peran": "Okkoto-nusi (voice)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 128,
+            "id_tmdb": 20329,
+            "nama_aktor": "Takako Fuji",
+            "gender": 1,
+            "peran": "Woman in Iron Town (voice)",
+            "urutan": 13,
+            "foto_url": null
+        }
+    ]
+}

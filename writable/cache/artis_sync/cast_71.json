@@ -1,0 +1,160 @@
+{
+    "updated_at": "2026-12-18T04:58:32+00:00",
+    "id_film": 71,
+    "total_cast": 17,
+    "cast": [
+        {
+            "id_film": 71,
+            "id_tmdb": 478,
+            "nama_aktor": "Jamie Bell",
+            "gender": 2,
+            "peran": "Billy Elliot",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 477,
+            "nama_aktor": "Julie Walters",
+            "gender": 1,
+            "peran": "Mrs. Wilkinson",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 481,
+            "nama_aktor": "Jean Heywood",
+            "gender": 1,
+            "peran": "Grandmother",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 479,
+            "nama_aktor": "Jamie Draven",
+            "gender": 2,
+            "peran": "Tony Elliot",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 480,
+            "nama_aktor": "Gary Lewis",
+            "gender": 2,
+            "peran": "Jackie Elliot",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 21345,
+            "nama_aktor": "Stephen Mangan",
+            "gender": 2,
+            "peran": "Ballet Doctor",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 8979,
+            "nama_aktor": "Patrick Malahide",
+            "gender": 2,
+            "peran": "Principal",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 482,
+            "nama_aktor": "Stuart Wells",
+            "gender": 2,
+            "peran": "Michael Caffrey",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 195254,
+            "nama_aktor": "Tracey Wilkinson",
+            "gender": 1,
+            "peran": "Geography Teacher",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 20494,
+            "nama_aktor": "Zoë Bell",
+            "gender": 1,
+            "peran": "Sandra",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 483,
+            "nama_aktor": "Nicola Blackwell",
+            "gender": 0,
+            "peran": "Debbie Wilkinson",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 487,
+            "nama_aktor": "Janine Birkett",
+            "gender": 0,
+            "peran": "Billy's mother",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 107381,
+            "nama_aktor": "Joe Renton",
+            "gender": 0,
+            "peran": "Gary Poulson",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 116991,
+            "nama_aktor": "Colin MacLachlan",
+            "gender": 2,
+            "peran": "Mr. Tom Wilkinson",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 938824,
+            "nama_aktor": "Trevor Fox",
+            "gender": 0,
+            "peran": "PC Jeff Peverly",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 1041491,
+            "nama_aktor": "Charlie Hardwick",
+            "gender": 0,
+            "peran": "Sheila Briggs",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 71,
+            "id_tmdb": 8228,
+            "nama_aktor": "Barbara Leigh-Hunt",
+            "gender": 1,
+            "peran": "Vice-Principal",
+            "urutan": 16,
+            "foto_url": null
+        }
+    ]
+}

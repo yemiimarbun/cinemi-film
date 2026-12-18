@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:53+00:00",
+    "id_film": 207,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 207,
+            "id_tmdb": 2157,
+            "nama_aktor": "Robin Williams",
+            "gender": 2,
+            "peran": "John Keating",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b7\/Robin_Williams_1996_%28cropped%29_2.jpg\/500px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 569,
+            "nama_aktor": "Ethan Hawke",
+            "gender": 2,
+            "peran": "Todd Anderson",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2692,
+            "nama_aktor": "Robert Sean Leonard",
+            "gender": 2,
+            "peran": "Neil Perry",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2693,
+            "nama_aktor": "Gale Hansen",
+            "gender": 2,
+            "peran": "Charlie Dalton",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2694,
+            "nama_aktor": "Josh Charles",
+            "gender": 2,
+            "peran": "Knox Overstreet",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2695,
+            "nama_aktor": "Dylan Kussman",
+            "gender": 2,
+            "peran": "Richard Cameron",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2696,
+            "nama_aktor": "Allelon Ruggiero",
+            "gender": 2,
+            "peran": "Steven Meeks",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2697,
+            "nama_aktor": "James Waterston",
+            "gender": 2,
+            "peran": "Gerard Pitts",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2698,
+            "nama_aktor": "Norman Lloyd",
+            "gender": 2,
+            "peran": "Mr. Nolan",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2115,
+            "nama_aktor": "Kurtwood Smith",
+            "gender": 2,
+            "peran": "Mr. Perry",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2699,
+            "nama_aktor": "Carla Belver",
+            "gender": 0,
+            "peran": "Mrs. Perry",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2700,
+            "nama_aktor": "Leon Pownall",
+            "gender": 2,
+            "peran": "McAllister",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 2701,
+            "nama_aktor": "George Martin",
+            "gender": 2,
+            "peran": "Dr. Hager",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 131183,
+            "nama_aktor": "Alexandra Powers",
+            "gender": 1,
+            "peran": "Chris Noel",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 207,
+            "id_tmdb": 6684,
+            "nama_aktor": "Lara Flynn Boyle",
+            "gender": 1,
+            "peran": "Ginny Danburry",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

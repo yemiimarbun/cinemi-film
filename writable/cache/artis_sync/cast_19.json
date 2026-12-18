@@ -1,0 +1,196 @@
+{
+    "updated_at": "2026-12-18T04:58:27+00:00",
+    "id_film": 19,
+    "total_cast": 21,
+    "cast": [
+        {
+            "id_film": 19,
+            "id_tmdb": 75,
+            "nama_aktor": "Brigitte Helm",
+            "gender": 1,
+            "peran": "Maria",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 73,
+            "nama_aktor": "Alfred Abel",
+            "gender": 2,
+            "peran": "Johann 'Joh' Fredersen",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 74,
+            "nama_aktor": "Gustav Fröhlich",
+            "gender": 2,
+            "peran": "Freder Fredersen",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 77,
+            "nama_aktor": "Rudolf Klein-Rogge",
+            "gender": 2,
+            "peran": "C.A. Rotwang, the inventor",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 78,
+            "nama_aktor": "Fritz Rasp",
+            "gender": 2,
+            "peran": "Der Schmale",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 79,
+            "nama_aktor": "Theodor Loos",
+            "gender": 0,
+            "peran": "Josaphat - Joseph",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 80,
+            "nama_aktor": "Erwin Biswanger",
+            "gender": 2,
+            "peran": "No. 11811 - Georgy",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 81,
+            "nama_aktor": "Heinrich George",
+            "gender": 2,
+            "peran": "Grot",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 82,
+            "nama_aktor": "Olaf Storm",
+            "gender": 2,
+            "peran": "Jan",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 2350,
+            "nama_aktor": "Helene Weigel",
+            "gender": 2,
+            "peran": "Arbeiterfrau",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 20534,
+            "nama_aktor": "Margarete Lanner",
+            "gender": 1,
+            "peran": "Frau im Wagen",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 83,
+            "nama_aktor": "Hanns Leo Reich",
+            "gender": 0,
+            "peran": "Marinus",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 20535,
+            "nama_aktor": "Fritz Alberti",
+            "gender": 0,
+            "peran": "Kreativer Mensch",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 20533,
+            "nama_aktor": "Heinrich Gotho",
+            "gender": 2,
+            "peran": "Zeremonienmeister",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 47173,
+            "nama_aktor": "Grete Berger",
+            "gender": 1,
+            "peran": "Working Woman (uncredited)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 5028,
+            "nama_aktor": "Curt Siodmak",
+            "gender": 2,
+            "peran": "Working Man (uncredited)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 50893,
+            "nama_aktor": "Rolf von Goth",
+            "gender": 0,
+            "peran": "Son in Eternal Gardens (uncredited)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 1288145,
+            "nama_aktor": "Helen von Münchofen",
+            "gender": 1,
+            "peran": "Woman of Eternal Gardens (uncredited)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 29129,
+            "nama_aktor": "Georg John",
+            "gender": 0,
+            "peran": "Working Man Who Causes Explosion of M-Machine (uncredited)",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 1531781,
+            "nama_aktor": "Arthur Reinhardt",
+            "gender": 0,
+            "peran": "Working Man (uncredited)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 19,
+            "id_tmdb": 1689706,
+            "nama_aktor": "Henrietta Siodmak",
+            "gender": 0,
+            "peran": "Working Woman (uncredited)",
+            "urutan": 20,
+            "foto_url": null
+        }
+    ]
+}

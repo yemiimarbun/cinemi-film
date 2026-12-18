@@ -1,0 +1,259 @@
+{
+    "updated_at": "2026-12-18T04:58:45+00:00",
+    "id_film": 162,
+    "total_cast": 28,
+    "cast": [
+        {
+            "id_film": 162,
+            "id_tmdb": 85,
+            "nama_aktor": "Johnny Depp",
+            "gender": 2,
+            "peran": "Edward Scissorhands",
+            "urutan": 0,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/2\/21\/Johnny_Depp_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1920,
+            "nama_aktor": "Winona Ryder",
+            "gender": 1,
+            "peran": "Kim Boggs",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1902,
+            "nama_aktor": "Dianne Wiest",
+            "gender": 1,
+            "peran": "Peg",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1903,
+            "nama_aktor": "Alan Arkin",
+            "gender": 2,
+            "peran": "Bill",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1904,
+            "nama_aktor": "Anthony Michael Hall",
+            "gender": 2,
+            "peran": "Jim",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1905,
+            "nama_aktor": "Vincent Price",
+            "gender": 2,
+            "peran": "The Inventor",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1907,
+            "nama_aktor": "Kathy Baker",
+            "gender": 1,
+            "peran": "Joyce",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1908,
+            "nama_aktor": "Robert Oliveri",
+            "gender": 2,
+            "peran": "Kevin",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1909,
+            "nama_aktor": "Conchata Ferrell",
+            "gender": 1,
+            "peran": "Helen",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1910,
+            "nama_aktor": "Caroline Aaron",
+            "gender": 1,
+            "peran": "Marge",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1911,
+            "nama_aktor": "Dick Anthony Williams",
+            "gender": 2,
+            "peran": "Officer Allen",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1912,
+            "nama_aktor": "O-Lan Jones",
+            "gender": 1,
+            "peran": "Esmeralda",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1913,
+            "nama_aktor": "Susan Blommaert",
+            "gender": 1,
+            "peran": "Tinka",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1914,
+            "nama_aktor": "Linda Perri",
+            "gender": 0,
+            "peran": "Cissy",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1915,
+            "nama_aktor": "John Davidson",
+            "gender": 2,
+            "peran": "Host TV",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1916,
+            "nama_aktor": "Biff Yeager",
+            "gender": 2,
+            "peran": "George",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 181154,
+            "nama_aktor": "Donna Pieroni",
+            "gender": 1,
+            "peran": "Blonde \/ TV",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 124131,
+            "nama_aktor": "Alan Fudge",
+            "gender": 2,
+            "peran": "Loan Officer",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 29934,
+            "nama_aktor": "Brett Rice",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 6908,
+            "nama_aktor": "Marc Macaulay",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 4596,
+            "nama_aktor": "Stuart Lancaster",
+            "gender": 0,
+            "peran": "Retired Man",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 32593,
+            "nama_aktor": "Steven Brill",
+            "gender": 2,
+            "peran": "Dishwasher Man",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1425156,
+            "nama_aktor": "Gina Gallagher",
+            "gender": 0,
+            "peran": "Granddaughter",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 140237,
+            "nama_aktor": "Aaron Lustig",
+            "gender": 2,
+            "peran": "Psychologist",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 98611,
+            "nama_aktor": "Peter Palmer",
+            "gender": 2,
+            "peran": "Editor",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1766817,
+            "nama_aktor": "Kathy Lockwood",
+            "gender": 0,
+            "peran": "Neighborhood Extra",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 82602,
+            "nama_aktor": "Nick Carter",
+            "gender": 2,
+            "peran": "Neighborhood Extra (uncredited)",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 162,
+            "id_tmdb": 1532886,
+            "nama_aktor": "Tim Rerucha",
+            "gender": 0,
+            "peran": "Van Friend (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        }
+    ]
+}

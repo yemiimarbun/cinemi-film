@@ -1,0 +1,178 @@
+{
+    "updated_at": "2026-12-18T04:58:30+00:00",
+    "id_film": 38,
+    "total_cast": 19,
+    "cast": [
+        {
+            "id_film": 38,
+            "id_tmdb": 206,
+            "nama_aktor": "Jim Carrey",
+            "gender": 2,
+            "peran": "Joel Barish",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 204,
+            "nama_aktor": "Kate Winslet",
+            "gender": 1,
+            "peran": "Clementine Kruczynski",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 205,
+            "nama_aktor": "Kirsten Dunst",
+            "gender": 1,
+            "peran": "Mary Svevo",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 103,
+            "nama_aktor": "Mark Ruffalo",
+            "gender": 2,
+            "peran": "Stan Fink",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/11\/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg\/500px-Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 109,
+            "nama_aktor": "Elijah Wood",
+            "gender": 2,
+            "peran": "Patrick",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 207,
+            "nama_aktor": "Tom Wilkinson",
+            "gender": 2,
+            "peran": "Dr. Howard Mierzwiak",
+            "urutan": 5,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/6\/65\/Tom_Wilkinson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 209,
+            "nama_aktor": "Jane Adams",
+            "gender": 1,
+            "peran": "Carrie Eakin",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 212,
+            "nama_aktor": "David Cross",
+            "gender": 2,
+            "peran": "Rob Eakin",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 77013,
+            "nama_aktor": "Deirdre O'Connell",
+            "gender": 1,
+            "peran": "Hollis Mierzwiak",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 130840,
+            "nama_aktor": "Thomas Jay Ryan",
+            "gender": 2,
+            "peran": "Frank",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 208,
+            "nama_aktor": "Ryan Whitney",
+            "gender": 0,
+            "peran": "Young Joel",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 220,
+            "nama_aktor": "Lola Daehler",
+            "gender": 0,
+            "peran": "Young Clementine",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 211,
+            "nama_aktor": "Debbon Ayer",
+            "gender": 1,
+            "peran": "Joel's Mother",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 213,
+            "nama_aktor": "Gerry Robert Byrne",
+            "gender": 2,
+            "peran": "Train Conducter",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 214,
+            "nama_aktor": "Brian Price",
+            "gender": 0,
+            "peran": "Young Bully",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 216,
+            "nama_aktor": "Josh Flitter",
+            "gender": 2,
+            "peran": "Young Bully",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 217,
+            "nama_aktor": "Paul Litowsky",
+            "gender": 2,
+            "peran": "Young Bully",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 210,
+            "nama_aktor": "Amir Ali Said",
+            "gender": 2,
+            "peran": "Young Bully",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 38,
+            "id_tmdb": 221,
+            "nama_aktor": "Lauren Adler",
+            "gender": 1,
+            "peran": "Rollerblader",
+            "urutan": 18,
+            "foto_url": null
+        }
+    ]
+}

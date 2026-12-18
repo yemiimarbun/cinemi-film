@@ -1,0 +1,232 @@
+{
+    "updated_at": "2026-12-18T04:58:48+00:00",
+    "id_film": 177,
+    "total_cast": 25,
+    "cast": [
+        {
+            "id_film": 177,
+            "id_tmdb": 1229,
+            "nama_aktor": "Jeff Bridges",
+            "gender": 2,
+            "peran": "Jack Lucas",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 2157,
+            "nama_aktor": "Robin Williams",
+            "gender": 2,
+            "peran": "Henry Sagan 'Parry'",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b7\/Robin_Williams_1996_%28cropped%29_2.jpg\/500px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 2167,
+            "nama_aktor": "Mercedes Ruehl",
+            "gender": 1,
+            "peran": "Anne Napolitano",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 99,
+            "nama_aktor": "Amanda Plummer",
+            "gender": 1,
+            "peran": "Lydia",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 2169,
+            "nama_aktor": "Michael Jeter",
+            "gender": 2,
+            "peran": "Homeless Cabaret Singer",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11073,
+            "nama_aktor": "Lara Harris",
+            "gender": 1,
+            "peran": "Sondra",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11074,
+            "nama_aktor": "Kathy Najimy",
+            "gender": 1,
+            "peran": "Crazy video customer",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11075,
+            "nama_aktor": "Paul Lombardi",
+            "gender": 0,
+            "peran": "Radio Engineer",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11076,
+            "nama_aktor": "David Hyde Pierce",
+            "gender": 2,
+            "peran": "Lou Rosen",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11077,
+            "nama_aktor": "John de Lancie",
+            "gender": 0,
+            "peran": "TV Executive",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 11078,
+            "nama_aktor": "Lisa Blades",
+            "gender": 0,
+            "peran": "Parry's Wife",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 981542,
+            "nama_aktor": "Adam Bryant",
+            "gender": 2,
+            "peran": "Radio Engineer",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 57357,
+            "nama_aktor": "Ted Ross",
+            "gender": 2,
+            "peran": "Limo Bum",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 1075039,
+            "nama_aktor": "Warren Olney",
+            "gender": 0,
+            "peran": "TV Anchorman",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 170237,
+            "nama_aktor": "Frazer Smith",
+            "gender": 2,
+            "peran": "News Reporter",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 6008,
+            "nama_aktor": "Harry Shearer",
+            "gender": 2,
+            "peran": "Sitcom Actor Ben Starr",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 105704,
+            "nama_aktor": "Melinda Culea",
+            "gender": 0,
+            "peran": "Sitcom Wife",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 1075040,
+            "nama_aktor": "James Remini",
+            "gender": 0,
+            "peran": "Bum at Hotel",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 12782,
+            "nama_aktor": "Mark Bowden",
+            "gender": 2,
+            "peran": "Doorman",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 171301,
+            "nama_aktor": "John Ottavino",
+            "gender": 2,
+            "peran": "Father at Hotel",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 5346,
+            "nama_aktor": "Dan Futterman",
+            "gender": 2,
+            "peran": "punk",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 21130,
+            "nama_aktor": "Jayce Bartok",
+            "gender": 2,
+            "peran": "Punk",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 3039,
+            "nama_aktor": "Bradley Gregg",
+            "gender": 2,
+            "peran": "Hippie Bum",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 2887,
+            "nama_aktor": "Tom Waits",
+            "gender": 0,
+            "peran": "Disabled Vet",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 177,
+            "id_tmdb": 157549,
+            "nama_aktor": "Diane Robin",
+            "gender": 1,
+            "peran": "Receptionist",
+            "urutan": 24,
+            "foto_url": null
+        }
+    ]
+}

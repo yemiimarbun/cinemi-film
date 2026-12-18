@@ -1,0 +1,331 @@
+{
+    "updated_at": "2026-12-18T04:58:29+00:00",
+    "id_film": 28,
+    "total_cast": 36,
+    "cast": [
+        {
+            "id_film": 28,
+            "id_tmdb": 8349,
+            "nama_aktor": "Martin Sheen",
+            "gender": 2,
+            "peran": "Captain Benjamin L. Willard",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 3084,
+            "nama_aktor": "Marlon Brando",
+            "gender": 2,
+            "peran": "Colonel Walter E. Kurtz",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 3087,
+            "nama_aktor": "Robert Duvall",
+            "gender": 2,
+            "peran": "Lieutenant Colonel Bill Kilgore",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f9\/Robert_Duvall_%28actor%2C_at_home%2C_New_York_City_apartment%2C_1984%29_%28cropped%29.jpg\/500px-Robert_Duvall_%28actor%2C_at_home%2C_New_York_City_apartment%2C_1984%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 8351,
+            "nama_aktor": "Frederic Forrest",
+            "gender": 2,
+            "peran": "Jay 'Chef' Hicks",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 8350,
+            "nama_aktor": "Sam Bottoms",
+            "gender": 2,
+            "peran": "Lance B. Johnson",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 2975,
+            "nama_aktor": "Laurence Fishburne",
+            "gender": 2,
+            "peran": "Tyrone 'Clean' Miller",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c7\/Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg\/500px-Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 8354,
+            "nama_aktor": "Albert Hall",
+            "gender": 2,
+            "peran": "Chief Phillips",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 3,
+            "nama_aktor": "Harrison Ford",
+            "gender": 2,
+            "peran": "Colonel Lucas",
+            "urutan": 7,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/81\/Harrison_Ford_-_Televerse_2025-03.jpg\/500px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 2778,
+            "nama_aktor": "Dennis Hopper",
+            "gender": 2,
+            "peran": "Photojournalist",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 3173,
+            "nama_aktor": "G. D. Spradlin",
+            "gender": 2,
+            "peran": "General Corman",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 8346,
+            "nama_aktor": "Jerry Ziesmer",
+            "gender": 2,
+            "peran": "Jerry, Civilian",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 349,
+            "nama_aktor": "Scott Glenn",
+            "gender": 2,
+            "peran": "Lieutenant Richard M. Colby",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1739,
+            "nama_aktor": "James Keane",
+            "gender": 2,
+            "peran": "Kilgore's Gunner",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1402117,
+            "nama_aktor": "Kerry Rossall",
+            "gender": 2,
+            "peran": "Mike from San Diego",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 13023,
+            "nama_aktor": "Colleen Camp",
+            "gender": 1,
+            "peran": "Miss May",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 550106,
+            "nama_aktor": "Cynthia Wood",
+            "gender": 1,
+            "peran": "Playmate of the Year",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1664821,
+            "nama_aktor": "Linda Carpenter",
+            "gender": 1,
+            "peran": "Playmate",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 14320,
+            "nama_aktor": "Jack Thibeau",
+            "gender": 2,
+            "peran": "Soldier in Trench",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 80874,
+            "nama_aktor": "Tom Mason",
+            "gender": 2,
+            "peran": "Supply Sergeant",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 159948,
+            "nama_aktor": "Damien Leake",
+            "gender": 2,
+            "peran": "Machine Gunner",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 103853,
+            "nama_aktor": "Marc Coppola",
+            "gender": 2,
+            "peran": "AFRS Announcer",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1532851,
+            "nama_aktor": "Glenn Walken",
+            "gender": 0,
+            "peran": "Lieutenant Carlsen",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 65553,
+            "nama_aktor": "Bill Graham",
+            "gender": 2,
+            "peran": "Agent",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1391387,
+            "nama_aktor": "Jerry Ross",
+            "gender": 2,
+            "peran": "Johnny from Malibu \/ Mike from San Diego",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 43524,
+            "nama_aktor": "Charles Robinson",
+            "gender": 2,
+            "peran": "Soldier with Colby (uncredited)",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 107323,
+            "nama_aktor": "Nick Nicholson",
+            "gender": 0,
+            "peran": "Soldier (uncredited)",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1073850,
+            "nama_aktor": "Don Gordon Bell",
+            "gender": 0,
+            "peran": "Soldier (uncredited)",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 57925,
+            "nama_aktor": "Evan A. Lottman",
+            "gender": 2,
+            "peran": "Soldier (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 8655,
+            "nama_aktor": "R. Lee Ermey",
+            "gender": 2,
+            "peran": "Eagle Thrust Seven Helicopter Pilot (uncredited)",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 45581,
+            "nama_aktor": "Jim Gaines",
+            "gender": 2,
+            "peran": "Extra (uncredited)",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 6952,
+            "nama_aktor": "Charlie Sheen",
+            "gender": 2,
+            "peran": "Extra (uncredited)",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 7202,
+            "nama_aktor": "Vittorio Storaro",
+            "gender": 2,
+            "peran": "TV Photographer (uncredited)",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1776,
+            "nama_aktor": "Francis Ford Coppola",
+            "gender": 2,
+            "peran": "Director of TV Crew (uncredited)",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 107322,
+            "nama_aktor": "Henry Strzalkowski",
+            "gender": 0,
+            "peran": "Bit Part (uncredited)",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 1604873,
+            "nama_aktor": "Lonnie Woodley",
+            "gender": 0,
+            "peran": "Helicopter Skid Marine (uncredited)",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 28,
+            "id_tmdb": 9893,
+            "nama_aktor": "Aurore Clément",
+            "gender": 1,
+            "peran": "Roxanne Sarrault",
+            "urutan": 35,
+            "foto_url": null
+        }
+    ]
+}

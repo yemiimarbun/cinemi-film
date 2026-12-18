@@ -1,0 +1,304 @@
+{
+    "updated_at": "2026-12-18T04:58:29+00:00",
+    "id_film": 33,
+    "total_cast": 33,
+    "cast": [
+        {
+            "id_film": 33,
+            "id_tmdb": 190,
+            "nama_aktor": "Clint Eastwood",
+            "gender": 2,
+            "peran": "Bill Munny",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 193,
+            "nama_aktor": "Gene Hackman",
+            "gender": 2,
+            "peran": "Little Bill Daggett",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 192,
+            "nama_aktor": "Morgan Freeman",
+            "gender": 2,
+            "peran": "Ned Logan",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/42\/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg\/500px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 194,
+            "nama_aktor": "Richard Harris",
+            "gender": 2,
+            "peran": "English Bob",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3710,
+            "nama_aktor": "Jaimz Woolvett",
+            "gender": 2,
+            "peran": "The Schofield Kid",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3711,
+            "nama_aktor": "Anna Levine",
+            "gender": 1,
+            "peran": "Delilah Fitzgerald",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3712,
+            "nama_aktor": "Saul Rubinek",
+            "gender": 2,
+            "peran": "W.W. Beauchamp",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3713,
+            "nama_aktor": "Frances Fisher",
+            "gender": 1,
+            "peran": "Strawberry Alice",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3714,
+            "nama_aktor": "David Mucci",
+            "gender": 2,
+            "peran": "Quick Mike",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 2843,
+            "nama_aktor": "Rob Campbell",
+            "gender": 0,
+            "peran": "Davey Bunting",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 3715,
+            "nama_aktor": "Anthony James",
+            "gender": 2,
+            "peran": "Skinny Dubois",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1242148,
+            "nama_aktor": "Ron White",
+            "gender": 2,
+            "peran": "Clyde Ledbetter",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 185111,
+            "nama_aktor": "Jefferson Mappin",
+            "gender": 2,
+            "peran": "Fatty Rossiter",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 44205,
+            "nama_aktor": "Jeremy Ratchford",
+            "gender": 2,
+            "peran": "Deputy Andy Russell",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 976171,
+            "nama_aktor": "Philip Maurice Hayes",
+            "gender": 2,
+            "peran": "Lippy MacGregor",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 188960,
+            "nama_aktor": "Tara Frederick",
+            "gender": 1,
+            "peran": "Little Sue",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1055157,
+            "nama_aktor": "Beverley Elliott",
+            "gender": 1,
+            "peran": "Silky",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 5481,
+            "nama_aktor": "Liisa Repo-Martell",
+            "gender": 1,
+            "peran": "Faith",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 130935,
+            "nama_aktor": "Shane Meier",
+            "gender": 0,
+            "peran": "Will Munny",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 87210,
+            "nama_aktor": "Robert Koons",
+            "gender": 0,
+            "peran": "Crocker",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 43555,
+            "nama_aktor": "Mina E. Mina",
+            "gender": 0,
+            "peran": "Muddy Chandler",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 95638,
+            "nama_aktor": "John Pyper-Ferguson",
+            "gender": 2,
+            "peran": "Charley Hecker",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1219890,
+            "nama_aktor": "Walter Marsh",
+            "gender": 2,
+            "peran": "Barber",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1814,
+            "nama_aktor": "Larry Reese",
+            "gender": 0,
+            "peran": "Tom Luckinbill",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1499017,
+            "nama_aktor": "Blair Haynes",
+            "gender": 0,
+            "peran": "Paddy McGee",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 61167,
+            "nama_aktor": "Frank C. Turner",
+            "gender": 2,
+            "peran": "Fuzzy",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 58058,
+            "nama_aktor": "Lochlyn Munro",
+            "gender": 2,
+            "peran": "Texas Slim",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 60433,
+            "nama_aktor": "Ben Cardinal",
+            "gender": 2,
+            "peran": "Johnny Foley",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 1366825,
+            "nama_aktor": "Michael Charrois",
+            "gender": 0,
+            "peran": "Wiggens",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 168769,
+            "nama_aktor": "Michael Maurer",
+            "gender": 0,
+            "peran": "Train Person",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 21380,
+            "nama_aktor": "Larry Joshua",
+            "gender": 2,
+            "peran": "Bucky",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 175871,
+            "nama_aktor": "George Orrison",
+            "gender": 0,
+            "peran": "The Shadow",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 33,
+            "id_tmdb": 91839,
+            "nama_aktor": "Greg Goossen",
+            "gender": 0,
+            "peran": "Fighter",
+            "urutan": 32,
+            "foto_url": null
+        }
+    ]
+}

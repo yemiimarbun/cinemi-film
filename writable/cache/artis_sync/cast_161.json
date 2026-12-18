@@ -1,0 +1,214 @@
+{
+    "updated_at": "2026-12-18T04:58:45+00:00",
+    "id_film": 161,
+    "total_cast": 23,
+    "cast": [
+        {
+            "id_film": 161,
+            "id_tmdb": 1461,
+            "nama_aktor": "George Clooney",
+            "gender": 2,
+            "peran": "Danny Ocean",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/7a\/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg\/500px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 287,
+            "nama_aktor": "Brad Pitt",
+            "gender": 2,
+            "peran": "Rusty Ryan",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/90\/Brad_Pitt-69858.jpg\/500px-Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1892,
+            "nama_aktor": "Matt Damon",
+            "gender": 2,
+            "peran": "Linus Caldwell",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f9\/MattDamon-byPhilipRomano2.jpg\/500px-MattDamon-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1271,
+            "nama_aktor": "Andy García",
+            "gender": 2,
+            "peran": "Terry Benedict",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1204,
+            "nama_aktor": "Julia Roberts",
+            "gender": 1,
+            "peran": "Tess Ocean",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/d\/d3\/Julia_Roberts_2025.jpg\/500px-Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1893,
+            "nama_aktor": "Casey Affleck",
+            "gender": 2,
+            "peran": "Virgil Malloy",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1894,
+            "nama_aktor": "Scott Caan",
+            "gender": 2,
+            "peran": "Turk Malloy",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1895,
+            "nama_aktor": "Carl Reiner",
+            "gender": 2,
+            "peran": "Saul Bloom",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1897,
+            "nama_aktor": "Bernie Mac",
+            "gender": 2,
+            "peran": "Frank Catton",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 827,
+            "nama_aktor": "Elliott Gould",
+            "gender": 2,
+            "peran": "Reuben Tishkoff",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1898,
+            "nama_aktor": "Eddie Jemison",
+            "gender": 2,
+            "peran": "Livingston Dell",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1900,
+            "nama_aktor": "Shaobo Qin",
+            "gender": 2,
+            "peran": "Yen",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1906,
+            "nama_aktor": "Scott L. Schwartz",
+            "gender": 0,
+            "peran": "Bulldog, the Bruiser",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 240770,
+            "nama_aktor": "Scott Beringer",
+            "gender": 0,
+            "peran": "Head Goon",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 14731,
+            "nama_aktor": "Henry Silva",
+            "gender": 2,
+            "peran": "Boxing Spectator",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 26469,
+            "nama_aktor": "Holly Marie Combs",
+            "gender": 1,
+            "peran": "Holly",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1884,
+            "nama_aktor": "Steven Soderbergh",
+            "gender": 2,
+            "peran": "Vault-Bombing Thief",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1402117,
+            "nama_aktor": "Kerry Rossall",
+            "gender": 2,
+            "peran": "Flashback Security Guard",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1655618,
+            "nama_aktor": "Tim Perez",
+            "gender": 2,
+            "peran": "Security Guard",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 235346,
+            "nama_aktor": "Rusty Meyers",
+            "gender": 0,
+            "peran": "Security Officer #1",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 1896,
+            "nama_aktor": "Don Cheadle",
+            "gender": 2,
+            "peran": "Basher Tarr (uncredited)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 81295,
+            "nama_aktor": "Shane West",
+            "gender": 2,
+            "peran": "Shane West (uncredited)",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 161,
+            "id_tmdb": 96901,
+            "nama_aktor": "Joe La Due",
+            "gender": 0,
+            "peran": "Billy Tim Denham",
+            "urutan": 22,
+            "foto_url": null
+        }
+    ]
+}

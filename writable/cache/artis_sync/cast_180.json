@@ -1,0 +1,214 @@
+{
+    "updated_at": "2026-12-18T04:58:49+00:00",
+    "id_film": 180,
+    "total_cast": 23,
+    "cast": [
+        {
+            "id_film": 180,
+            "id_tmdb": 500,
+            "nama_aktor": "Tom Cruise",
+            "gender": 2,
+            "peran": "Chief John Anderton",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/2\/23\/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg\/500px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 72466,
+            "nama_aktor": "Colin Farrell",
+            "gender": 2,
+            "peran": "Danny Witwer",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2206,
+            "nama_aktor": "Samantha Morton",
+            "gender": 1,
+            "peran": "Agatha",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2201,
+            "nama_aktor": "Max von Sydow",
+            "gender": 2,
+            "peran": "Director Lamar Burgess",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2207,
+            "nama_aktor": "Lois Smith",
+            "gender": 1,
+            "peran": "Dr. Iris Hineman",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 53,
+            "nama_aktor": "Peter Stormare",
+            "gender": 2,
+            "peran": "Dr. Solomon Eddie",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 1462,
+            "nama_aktor": "Tim Blake Nelson",
+            "gender": 2,
+            "peran": "Gideon",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2202,
+            "nama_aktor": "Steve Harris",
+            "gender": 2,
+            "peran": "Jad",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2208,
+            "nama_aktor": "Kathryn Morris",
+            "gender": 1,
+            "peran": "Lara Clarke",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 24173,
+            "nama_aktor": "Mike Binder",
+            "gender": 2,
+            "peran": "Leo Crow",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 95604,
+            "nama_aktor": "Daniel London",
+            "gender": 2,
+            "peran": "Wally the Caretaker",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2203,
+            "nama_aktor": "Neal McDonough",
+            "gender": 2,
+            "peran": "Fletcher",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 2205,
+            "nama_aktor": "Jessica Capshaw",
+            "gender": 1,
+            "peran": "Evanna",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 32286,
+            "nama_aktor": "Patrick Kilpatrick",
+            "gender": 2,
+            "peran": "Knott",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 69055,
+            "nama_aktor": "Jessica Harper",
+            "gender": 1,
+            "peran": "Anne Lively",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 155492,
+            "nama_aktor": "Ashley Crow",
+            "gender": 1,
+            "peran": "Sarah Marks",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 72028,
+            "nama_aktor": "Arye Gross",
+            "gender": 2,
+            "peran": "Howard Marks",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 1219313,
+            "nama_aktor": "Fiona Hale",
+            "gender": 1,
+            "peran": "Old Woman",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 1273694,
+            "nama_aktor": "George Wallace",
+            "gender": 2,
+            "peran": "Chief Justice Pollard",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 81685,
+            "nama_aktor": "Frank Grillo",
+            "gender": 2,
+            "peran": "Pre-Crime Cop",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 6941,
+            "nama_aktor": "Cameron Diaz",
+            "gender": 1,
+            "peran": "Bus Passenger (uncredited)",
+            "urutan": 22,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/99\/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg\/500px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 15338,
+            "nama_aktor": "William Mapother",
+            "gender": 2,
+            "peran": "Hotel Clerk",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 180,
+            "id_tmdb": 130749,
+            "nama_aktor": "Jason Antoon",
+            "gender": 2,
+            "peran": "Rufus Riley",
+            "urutan": 24,
+            "foto_url": null
+        }
+    ]
+}

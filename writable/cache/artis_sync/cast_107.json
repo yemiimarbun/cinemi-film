@@ -1,0 +1,214 @@
+{
+    "updated_at": "2026-12-18T04:58:38+00:00",
+    "id_film": 107,
+    "total_cast": 23,
+    "cast": [
+        {
+            "id_film": 107,
+            "id_tmdb": 976,
+            "nama_aktor": "Jason Statham",
+            "gender": 2,
+            "peran": "Turkish",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/d\/d3\/Jason_Statham_2018.jpg\/500px-Jason_Statham_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 287,
+            "nama_aktor": "Brad Pitt",
+            "gender": 2,
+            "peran": "Mickey O'Neil",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/90\/Brad_Pitt-69858.jpg\/500px-Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 980,
+            "nama_aktor": "Vinnie Jones",
+            "gender": 2,
+            "peran": "Bullet Tooth Tony",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1117,
+            "nama_aktor": "Dennis Farina",
+            "gender": 2,
+            "peran": "Abraham 'Cousin Avi' Denovitz",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1121,
+            "nama_aktor": "Benicio del Toro",
+            "gender": 2,
+            "peran": "Franky Four Fingers",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1115,
+            "nama_aktor": "Stephen Graham",
+            "gender": 2,
+            "peran": "Tommy",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1116,
+            "nama_aktor": "Alan Ford",
+            "gender": 2,
+            "peran": "Brick Top Polford",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1118,
+            "nama_aktor": "Rade Serbedzija",
+            "gender": 2,
+            "peran": "Boris 'The Blade' Yurinov",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1119,
+            "nama_aktor": "Robbie Gee",
+            "gender": 0,
+            "peran": "Vincent",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1120,
+            "nama_aktor": "Lennie James",
+            "gender": 2,
+            "peran": "Sol",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1122,
+            "nama_aktor": "Mike Reid",
+            "gender": 2,
+            "peran": "Doug 'The Head' Denovitz",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 973,
+            "nama_aktor": "Jason Flemyng",
+            "gender": 2,
+            "peran": "Darren",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1123,
+            "nama_aktor": "Andy Beckwith",
+            "gender": 0,
+            "peran": "Errol",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1124,
+            "nama_aktor": "William Beck",
+            "gender": 0,
+            "peran": "Neil",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1125,
+            "nama_aktor": "Ewen Bremner",
+            "gender": 2,
+            "peran": "Mullet",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 2302,
+            "nama_aktor": "Adam Fogerty",
+            "gender": 2,
+            "peran": "Gorgeous George",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 2627,
+            "nama_aktor": "Ade",
+            "gender": 2,
+            "peran": "Tyrone",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1340211,
+            "nama_aktor": "Trevor Steedman",
+            "gender": 2,
+            "peran": "Bomber Harris",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 956,
+            "nama_aktor": "Guy Ritchie",
+            "gender": 2,
+            "peran": "Man Reading Newspaper (uncredited)",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1473866,
+            "nama_aktor": "Elwin 'Chopper' David",
+            "gender": 2,
+            "peran": "Boxer (uncredited)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 1221763,
+            "nama_aktor": "Sorcha Cusack",
+            "gender": 0,
+            "peran": "Mum O'Neil",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 34515,
+            "nama_aktor": "Velibor Topic",
+            "gender": 2,
+            "peran": "The Russian",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 107,
+            "id_tmdb": 30323,
+            "nama_aktor": "Tim Faraday",
+            "gender": 0,
+            "peran": "Policeman",
+            "urutan": 22,
+            "foto_url": null
+        }
+    ]
+}

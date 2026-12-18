@@ -1,0 +1,232 @@
+{
+    "updated_at": "2026-12-18T04:58:30+00:00",
+    "id_film": 55,
+    "total_cast": 25,
+    "cast": [
+        {
+            "id_film": 55,
+            "id_tmdb": 258,
+            "nama_aktor": "Gael García Bernal",
+            "gender": 2,
+            "peran": "Octavio",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 259,
+            "nama_aktor": "Vanessa Bauche",
+            "gender": 1,
+            "peran": "Susana",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 261,
+            "nama_aktor": "Goya Toledo",
+            "gender": 1,
+            "peran": "Valeria",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 262,
+            "nama_aktor": "Alvaro Guerrero",
+            "gender": 0,
+            "peran": "Daniel",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 263,
+            "nama_aktor": "Emilio Echevarría",
+            "gender": 2,
+            "peran": "El Chivo",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 264,
+            "nama_aktor": "Jorge Salinas",
+            "gender": 2,
+            "peran": "Luis",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 265,
+            "nama_aktor": "Rodrigo Murray",
+            "gender": 0,
+            "peran": "Gustavo",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 266,
+            "nama_aktor": "Humberto Busto",
+            "gender": 2,
+            "peran": "Jorge",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 267,
+            "nama_aktor": "Gerardo Campbell",
+            "gender": 0,
+            "peran": "Mauricio",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 268,
+            "nama_aktor": "Rosa María Bianchi",
+            "gender": 0,
+            "peran": "Tía Luisa",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 269,
+            "nama_aktor": "Dunia Saldívar",
+            "gender": 1,
+            "peran": "Mama Susana",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 270,
+            "nama_aktor": "Adriana Barraza",
+            "gender": 1,
+            "peran": "Mama Octavio",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 271,
+            "nama_aktor": "José Sefami",
+            "gender": 0,
+            "peran": "Leonardo",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 272,
+            "nama_aktor": "Lourdes Echevarría",
+            "gender": 1,
+            "peran": "Maru",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 260,
+            "nama_aktor": "Marco Pérez",
+            "gender": 2,
+            "peran": "Ramiro",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 553140,
+            "nama_aktor": "Laura Almela",
+            "gender": 1,
+            "peran": "Julieta",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 18468,
+            "nama_aktor": "Gustavo Sánchez Parra",
+            "gender": 0,
+            "peran": "Jarocho",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 127825,
+            "nama_aktor": "Dagoberto Gama",
+            "gender": 0,
+            "peran": "Alvaro",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 1197402,
+            "nama_aktor": "Rodrigo Ostap",
+            "gender": 2,
+            "peran": "El jaibo",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 23875,
+            "nama_aktor": "Patricio Castillo",
+            "gender": 0,
+            "peran": "Doctor",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 174434,
+            "nama_aktor": "Roberto Medina",
+            "gender": 2,
+            "peran": "Conductor de T.V.",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 1044057,
+            "nama_aktor": "Carlos Samperio",
+            "gender": 0,
+            "peran": "Hombre deshuesadero",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 132018,
+            "nama_aktor": "Mauricio Martínez",
+            "gender": 2,
+            "peran": "Judicial",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 1234762,
+            "nama_aktor": "Ricardo Dalmacci",
+            "gender": 2,
+            "peran": "Andrés Salgado",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 55,
+            "id_tmdb": 1660431,
+            "nama_aktor": "Gustavo Muñoz",
+            "gender": 2,
+            "peran": "El Chispas",
+            "urutan": 24,
+            "foto_url": null
+        }
+    ]
+}

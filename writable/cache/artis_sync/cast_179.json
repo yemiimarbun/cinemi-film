@@ -1,0 +1,196 @@
+{
+    "updated_at": "2026-12-18T04:58:48+00:00",
+    "id_film": 179,
+    "total_cast": 21,
+    "cast": [
+        {
+            "id_film": 179,
+            "id_tmdb": 2227,
+            "nama_aktor": "Nicole Kidman",
+            "gender": 1,
+            "peran": "Silvia Broome",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/9e\/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg\/500px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2228,
+            "nama_aktor": "Sean Penn",
+            "gender": 2,
+            "peran": "Tobin Keller",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2229,
+            "nama_aktor": "Catherine Keener",
+            "gender": 1,
+            "peran": "Dot Woods",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/3f\/Catherine_Keener_-_The_40-Year-Old-Virgin.jpg\/500px-Catherine_Keener_-_The_40-Year-Old-Virgin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2244,
+            "nama_aktor": "Jesper Christensen",
+            "gender": 2,
+            "peran": "Nils Lud",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2245,
+            "nama_aktor": "Yvan Attal",
+            "gender": 2,
+            "peran": "Philippe",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2246,
+            "nama_aktor": "Earl Cameron",
+            "gender": 2,
+            "peran": "Dr. Zuwanie",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2247,
+            "nama_aktor": "George Harris",
+            "gender": 2,
+            "peran": "Kuman-Kuman",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2248,
+            "nama_aktor": "Michael Wright",
+            "gender": 2,
+            "peran": "Marcus",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2249,
+            "nama_aktor": "Clyde Kusatsu",
+            "gender": 2,
+            "peran": "Police Chief Lee Wu",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2250,
+            "nama_aktor": "Eric Keenleyside",
+            "gender": 2,
+            "peran": "Rory Robb",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2251,
+            "nama_aktor": "Hugo Speer",
+            "gender": 2,
+            "peran": "Simon Broome",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2252,
+            "nama_aktor": "Maz Jobrani",
+            "gender": 2,
+            "peran": "Mo",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2253,
+            "nama_aktor": "Yusuf Gatewood",
+            "gender": 2,
+            "peran": "Doug",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2254,
+            "nama_aktor": "Curtiss Cook",
+            "gender": 2,
+            "peran": "Ajene Xola",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2255,
+            "nama_aktor": "Byron Utley",
+            "gender": 2,
+            "peran": "Jean Gamba",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2256,
+            "nama_aktor": "Robert Clohessy",
+            "gender": 2,
+            "peran": "FBI Agent King",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 2257,
+            "nama_aktor": "Terry Serpico",
+            "gender": 2,
+            "peran": "FBI Agent Lewis",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 162500,
+            "nama_aktor": "Vladimir Bibic",
+            "gender": 0,
+            "peran": "G.A. President",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 22821,
+            "nama_aktor": "David Zayas",
+            "gender": 2,
+            "peran": "Charlie Russell",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 1480047,
+            "nama_aktor": "Pat Kiernan",
+            "gender": 2,
+            "peran": "Himself",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 179,
+            "id_tmdb": 1778209,
+            "nama_aktor": "Margot Staub",
+            "gender": 0,
+            "peran": "News Reporter",
+            "urutan": 20,
+            "foto_url": null
+        }
+    ]
+}

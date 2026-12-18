@@ -1,0 +1,223 @@
+{
+    "updated_at": "2026-12-18T04:58:25+00:00",
+    "id_film": 5,
+    "total_cast": 24,
+    "cast": [
+        {
+            "id_film": 5,
+            "id_tmdb": 3129,
+            "nama_aktor": "Tim Roth",
+            "gender": 2,
+            "peran": "Ted the Bellhop",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3131,
+            "nama_aktor": "Antonio Banderas",
+            "gender": 2,
+            "peran": "Man",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/72\/Goyas_2025_-_Antonio_Banderas_%28cropped%29.jpg\/500px-Goyas_2025_-_Antonio_Banderas_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3130,
+            "nama_aktor": "Jennifer Beals",
+            "gender": 1,
+            "peran": "Angela",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3125,
+            "nama_aktor": "Madonna",
+            "gender": 1,
+            "peran": "Elspeth",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3141,
+            "nama_aktor": "Marisa Tomei",
+            "gender": 1,
+            "peran": "Margaret",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 62,
+            "nama_aktor": "Bruce Willis",
+            "gender": 2,
+            "peran": "Leo",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c4\/Bruce_Willis_by_Gage_Skidmore_3.jpg\/500px-Bruce_Willis_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 138,
+            "nama_aktor": "Quentin Tarantino",
+            "gender": 2,
+            "peran": "Chester Rush",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3122,
+            "nama_aktor": "Sammi Davis",
+            "gender": 1,
+            "peran": "Jezebel",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3123,
+            "nama_aktor": "Amanda de Cadenet",
+            "gender": 1,
+            "peran": "Diana",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3124,
+            "nama_aktor": "Valeria Golino",
+            "gender": 1,
+            "peran": "Athena",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3127,
+            "nama_aktor": "Lili Taylor",
+            "gender": 1,
+            "peran": "Raven",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 2545,
+            "nama_aktor": "Lawrence Bender",
+            "gender": 2,
+            "peran": "Long Hair Yuppy Scum",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3126,
+            "nama_aktor": "Ione Skye",
+            "gender": 1,
+            "peran": "Eva",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3128,
+            "nama_aktor": "Alicia Witt",
+            "gender": 1,
+            "peran": "Kiva",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 2555,
+            "nama_aktor": "David Proval",
+            "gender": 2,
+            "peran": "Siegfried",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3132,
+            "nama_aktor": "Lana McKissack",
+            "gender": 1,
+            "peran": "Sarah",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3134,
+            "nama_aktor": "Tamlyn Tomita",
+            "gender": 1,
+            "peran": "Wife",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3138,
+            "nama_aktor": "Kathy Griffin",
+            "gender": 1,
+            "peran": "Betty",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3137,
+            "nama_aktor": "Paul Calderon",
+            "gender": 2,
+            "peran": "Norman",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3136,
+            "nama_aktor": "Salma Hayek",
+            "gender": 1,
+            "peran": "TV Dancing Girl",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3133,
+            "nama_aktor": "Patricia Vonne",
+            "gender": 1,
+            "peran": "Corpse",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3135,
+            "nama_aktor": "Danny Verduzco",
+            "gender": 0,
+            "peran": "Juancho",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 37336,
+            "nama_aktor": "Kimberly Blair",
+            "gender": 0,
+            "peran": "Hooker",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 5,
+            "id_tmdb": 3140,
+            "nama_aktor": "Marc Lawrence",
+            "gender": 2,
+            "peran": "Sam the Bellhop",
+            "urutan": 23,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,124 @@
+{
+    "updated_at": "2026-12-18T04:58:53+00:00",
+    "id_film": 214,
+    "total_cast": 13,
+    "cast": [
+        {
+            "id_film": 214,
+            "id_tmdb": 2144,
+            "nama_aktor": "Tobin Bell",
+            "gender": 2,
+            "peran": "John Kramer",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2138,
+            "nama_aktor": "Shawnee Smith",
+            "gender": 1,
+            "peran": "Amanda Young",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2464,
+            "nama_aktor": "Angus Macfadyen",
+            "gender": 2,
+            "peran": "Jeff Reinhart",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2677,
+            "nama_aktor": "Bahar Soomekh",
+            "gender": 1,
+            "peran": "Dr. Lynn Denlon",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2133,
+            "nama_aktor": "Dina Meyer",
+            "gender": 1,
+            "peran": "Kerry",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2676,
+            "nama_aktor": "Kim Roberts",
+            "gender": 1,
+            "peran": "Deborah",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2680,
+            "nama_aktor": "Donnie Wahlberg",
+            "gender": 2,
+            "peran": "Eric Matthews",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 2128,
+            "nama_aktor": "Leigh Whannell",
+            "gender": 2,
+            "peran": "Adam",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 139631,
+            "nama_aktor": "J. Larose",
+            "gender": 2,
+            "peran": "Troy",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 22434,
+            "nama_aktor": "Betsy Russell",
+            "gender": 1,
+            "peran": "Jill",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 36055,
+            "nama_aktor": "Costas Mandylor",
+            "gender": 2,
+            "peran": "Forensic Hoffman",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 51042,
+            "nama_aktor": "Niamh Wilson",
+            "gender": 1,
+            "peran": "Corbett Denlon",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 214,
+            "id_tmdb": 1795981,
+            "nama_aktor": "Dylan Trowbridge",
+            "gender": 2,
+            "peran": "Paramedic",
+            "urutan": 12,
+            "foto_url": null
+        }
+    ]
+}

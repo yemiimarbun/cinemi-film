@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:49+00:00",
+    "id_film": 182,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 182,
+            "id_tmdb": 1461,
+            "nama_aktor": "George Clooney",
+            "gender": 2,
+            "peran": "Jake Geismar",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/7a\/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg\/500px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 112,
+            "nama_aktor": "Cate Blanchett",
+            "gender": 1,
+            "peran": "Lena Brandt",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/2\/2a\/Cate_Blanchett-63298_%28cropped_2%29.jpg\/500px-Cate_Blanchett-63298_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 2219,
+            "nama_aktor": "Tobey Maguire",
+            "gender": 2,
+            "peran": "Tully",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 2220,
+            "nama_aktor": "Tony Curran",
+            "gender": 2,
+            "peran": "Danny",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 2221,
+            "nama_aktor": "Leland Orser",
+            "gender": 2,
+            "peran": "Bernie Teitel",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 2222,
+            "nama_aktor": "Beau Bridges",
+            "gender": 2,
+            "peran": "Colonel Muller",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 12536,
+            "nama_aktor": "Jack Thompson",
+            "gender": 2,
+            "peran": "Congressman Breimer",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 79087,
+            "nama_aktor": "Robin Weigert",
+            "gender": 1,
+            "peran": "Hannelore",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 41742,
+            "nama_aktor": "Ravil Isyanov",
+            "gender": 2,
+            "peran": "General Sikorsky",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 114034,
+            "nama_aktor": "Christian Oliver",
+            "gender": 0,
+            "peran": "Emil Brandt",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 78598,
+            "nama_aktor": "Dave Power",
+            "gender": 2,
+            "peran": "Lieutenant Schaeffer",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 157618,
+            "nama_aktor": "Don Pugsley",
+            "gender": 2,
+            "peran": "Gunther",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 200094,
+            "nama_aktor": "Dominic Comperatore",
+            "gender": 0,
+            "peran": "Levi",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 1278019,
+            "nama_aktor": "John Roeder",
+            "gender": 0,
+            "peran": "Gunther",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 182,
+            "id_tmdb": 1868278,
+            "nama_aktor": "Gian Franco Tordi",
+            "gender": 2,
+            "peran": "The Butcher",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,106 @@
+{
+    "updated_at": "2026-12-18T04:58:38+00:00",
+    "id_film": 106,
+    "total_cast": 11,
+    "cast": [
+        {
+            "id_film": 106,
+            "id_tmdb": 1100,
+            "nama_aktor": "Arnold Schwarzenegger",
+            "gender": 2,
+            "peran": "Major Alan 'Dutch' Schaeffer",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/e\/e3\/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg\/500px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1101,
+            "nama_aktor": "Carl Weathers",
+            "gender": 0,
+            "peran": "Major George Dillon",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1102,
+            "nama_aktor": "Elpidia Carrillo",
+            "gender": 1,
+            "peran": "Anna",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1103,
+            "nama_aktor": "Bill Duke",
+            "gender": 2,
+            "peran": "Sergeant 'Mac' Eliot",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1104,
+            "nama_aktor": "Jesse Ventura",
+            "gender": 2,
+            "peran": "Blain",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1105,
+            "nama_aktor": "Sonny Landham",
+            "gender": 2,
+            "peran": "Billy",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1106,
+            "nama_aktor": "Richard Chaves",
+            "gender": 2,
+            "peran": "Poncho Ramirez",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1107,
+            "nama_aktor": "R. G. Armstrong",
+            "gender": 2,
+            "peran": "General Phillips",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1108,
+            "nama_aktor": "Shane Black",
+            "gender": 2,
+            "peran": "Hawkins",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 1109,
+            "nama_aktor": "Kevin Peter Hall",
+            "gender": 2,
+            "peran": "Helicopter Pilot \/ Predator",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 106,
+            "id_tmdb": 20761,
+            "nama_aktor": "Sven-Ole Thorsen",
+            "gender": 2,
+            "peran": "Russian Officer (uncredited)",
+            "urutan": 11,
+            "foto_url": null
+        }
+    ]
+}

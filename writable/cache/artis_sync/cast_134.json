@@ -1,0 +1,214 @@
+{
+    "updated_at": "2026-12-18T04:58:42+00:00",
+    "id_film": 134,
+    "total_cast": 23,
+    "cast": [
+        {
+            "id_film": 134,
+            "id_tmdb": 1461,
+            "nama_aktor": "George Clooney",
+            "gender": 2,
+            "peran": "Ulysses Everett McGill",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/7a\/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg\/500px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1241,
+            "nama_aktor": "John Turturro",
+            "gender": 2,
+            "peran": "Pete Hogwallop",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/5c\/John_Turturro_at_the_2026_New_York_Film_Festival-006.jpg\/500px-John_Turturro_at_the_2026_New_York_Film_Festival-006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1462,
+            "nama_aktor": "Tim Blake Nelson",
+            "gender": 2,
+            "peran": "Delmar O'Donnell",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1230,
+            "nama_aktor": "John Goodman",
+            "gender": 2,
+            "peran": "Daniel \"Big Dan\" Teague",
+            "urutan": 3,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/f\/f8\/John_Goodman_%2830383991304%29_%28cropped%29.jpg\/500px-John_Goodman_%2830383991304%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 18686,
+            "nama_aktor": "Holly Hunter",
+            "gender": 1,
+            "peran": "Penny Wharvey-McGill",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1465,
+            "nama_aktor": "Chris Thomas King",
+            "gender": 2,
+            "peran": "Tommy Johnson",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1466,
+            "nama_aktor": "Charles Durning",
+            "gender": 2,
+            "peran": "Menelaus \"Pappy\" O'Daniel",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1467,
+            "nama_aktor": "Del Pentecost",
+            "gender": 0,
+            "peran": "Junior O'Daniel",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1010,
+            "nama_aktor": "Michael Badalucco",
+            "gender": 2,
+            "peran": "George Nelson",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1468,
+            "nama_aktor": "J.R. Horne",
+            "gender": 2,
+            "peran": "Pappy's Staff",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1469,
+            "nama_aktor": "Brian Reddy",
+            "gender": 2,
+            "peran": "Pappy's Staff",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1470,
+            "nama_aktor": "Wayne Duvall",
+            "gender": 2,
+            "peran": "Homer Stokes",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1471,
+            "nama_aktor": "Ed Gale",
+            "gender": 2,
+            "peran": "The Little Man",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1472,
+            "nama_aktor": "Ray McKinnon",
+            "gender": 2,
+            "peran": "Vernon T. Waldrip",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1473,
+            "nama_aktor": "Daniel von Bargen",
+            "gender": 2,
+            "peran": "Sheriff Cooley",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1474,
+            "nama_aktor": "Mia Tate",
+            "gender": 1,
+            "peran": "Siren",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1475,
+            "nama_aktor": "Musetta Vander",
+            "gender": 1,
+            "peran": "Siren",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1476,
+            "nama_aktor": "Christy Taylor",
+            "gender": 0,
+            "peran": "Siren",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1478,
+            "nama_aktor": "Millford Fortenberry",
+            "gender": 0,
+            "peran": "Pomade Vendor",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1479,
+            "nama_aktor": "Frank Collison",
+            "gender": 2,
+            "peran": "Washington B. \"Wash\" Hogwallop",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1480,
+            "nama_aktor": "Quinn Gasaway",
+            "gender": 0,
+            "peran": "Boy Hogwallop",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 1481,
+            "nama_aktor": "Lee Weaver",
+            "gender": 2,
+            "peran": "Blind Seer",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 134,
+            "id_tmdb": 17401,
+            "nama_aktor": "Stephen Root",
+            "gender": 2,
+            "peran": "Mr. Lund",
+            "urutan": 22,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a7\/Stephen_Root_2024.jpg\/500px-Stephen_Root_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+    ]
+}

@@ -1,0 +1,277 @@
+{
+    "updated_at": "2026-12-18T04:58:37+00:00",
+    "id_film": 103,
+    "total_cast": 30,
+    "cast": [
+        {
+            "id_film": 103,
+            "id_tmdb": 380,
+            "nama_aktor": "Robert De Niro",
+            "gender": 2,
+            "peran": "Travis Bickle",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c1\/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg\/500px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1036,
+            "nama_aktor": "Cybill Shepherd",
+            "gender": 1,
+            "peran": "Betsy",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1037,
+            "nama_aktor": "Harvey Keitel",
+            "gender": 2,
+            "peran": "'Sport' Matthew",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1038,
+            "nama_aktor": "Jodie Foster",
+            "gender": 1,
+            "peran": "Iris Steensma",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1039,
+            "nama_aktor": "Peter Boyle",
+            "gender": 2,
+            "peran": "Wizard",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1040,
+            "nama_aktor": "Leonard Harris",
+            "gender": 2,
+            "peran": "Senator Charles Palantine",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 13,
+            "nama_aktor": "Albert Brooks",
+            "gender": 2,
+            "peran": "Tom",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1041,
+            "nama_aktor": "Diahnne Abbott",
+            "gender": 1,
+            "peran": "Concession Girl",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1043,
+            "nama_aktor": "Gino Ardito",
+            "gender": 0,
+            "peran": "Policeman al rally",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1032,
+            "nama_aktor": "Martin Scorsese",
+            "gender": 2,
+            "peran": "Man in cab",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 77255,
+            "nama_aktor": "Murray Moston",
+            "gender": 2,
+            "peran": "Iris' Time Keeper",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1274408,
+            "nama_aktor": "Richard Higgs",
+            "gender": 0,
+            "peran": "Secret Service Agent",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1274409,
+            "nama_aktor": "Bill Minkin",
+            "gender": 0,
+            "peran": "Tom's Assistant",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 169093,
+            "nama_aktor": "Bob Maroff",
+            "gender": 0,
+            "peran": "Mafioso",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 2561,
+            "nama_aktor": "Victor Argo",
+            "gender": 2,
+            "peran": "Melio, Delicatessen Owner",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 16525,
+            "nama_aktor": "Joe Spinell",
+            "gender": 2,
+            "peran": "Personell Officer",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1042,
+            "nama_aktor": "Frank Adu",
+            "gender": 2,
+            "peran": "Angry Black Man",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 101977,
+            "nama_aktor": "Brenda Dickson",
+            "gender": 0,
+            "peran": "Soap Opera Woman",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 84684,
+            "nama_aktor": "Norman Matlock",
+            "gender": 0,
+            "peran": "Charlie T",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 127738,
+            "nama_aktor": "Harry Northup",
+            "gender": 2,
+            "peran": "Doughboy",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 954132,
+            "nama_aktor": "Harlan Cary Poe",
+            "gender": 0,
+            "peran": "Campaign Worker",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 76155,
+            "nama_aktor": "Steven Prince",
+            "gender": 2,
+            "peran": "Andy - Gun Salesman",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1422613,
+            "nama_aktor": "Peter Savage",
+            "gender": 0,
+            "peran": "The John",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 194066,
+            "nama_aktor": "Nicholas Shields",
+            "gender": 2,
+            "peran": "Palantine's Aide",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 18855,
+            "nama_aktor": "Ralph S. Singleton",
+            "gender": 2,
+            "peran": "T.V. Interviewer",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 170830,
+            "nama_aktor": "Annie Gagen",
+            "gender": 1,
+            "peran": "Campaign Worker (uncredited)",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 71813,
+            "nama_aktor": "Carson Grant",
+            "gender": 2,
+            "peran": "Political rallier (uncredited)",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 1213088,
+            "nama_aktor": "Mary-Pat Green",
+            "gender": 1,
+            "peran": "Campaign Aide (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 88161,
+            "nama_aktor": "Debbi Morgan",
+            "gender": 1,
+            "peran": "Girl at Columbus Circle (uncredited)",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 103,
+            "id_tmdb": 69494,
+            "nama_aktor": "Don Stroud",
+            "gender": 2,
+            "peran": "Policeman (uncredited)",
+            "urutan": 29,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,341 @@
+{
+    "updated_at": "2026-12-17T18:08:42+00:00",
+    "id_aktor": 2231,
+    "films": [
+        {
+            "id_film": 184,
+            "peran": "Ordell Robbie",
+            "urutan": 1
+        },
+        {
+            "id_film": 319,
+            "peran": "Big Don",
+            "urutan": 9
+        },
+        {
+            "id_film": 326,
+            "peran": "Neville Flynn",
+            "urutan": 0
+        },
+        {
+            "id_film": 329,
+            "peran": "Arnold",
+            "urutan": 9
+        },
+        {
+            "id_film": 393,
+            "peran": "Rufus",
+            "urutan": 8
+        },
+        {
+            "id_film": 479,
+            "peran": "John Shaft",
+            "urutan": 0
+        },
+        {
+            "id_film": 680,
+            "peran": "Jules Winfield",
+            "urutan": 1
+        },
+        {
+            "id_film": 769,
+            "peran": "Stacks Edwards",
+            "urutan": 50
+        },
+        {
+            "id_film": 925,
+            "peran": "Mister Señor Love Daddy",
+            "urutan": 15
+        },
+        {
+            "id_film": 1389,
+            "peran": "Hejira Henry",
+            "urutan": 14
+        },
+        {
+            "id_film": 1537,
+            "peran": "Doyle Gipson",
+            "urutan": 1
+        },
+        {
+            "id_film": 1572,
+            "peran": "Zeus Carver",
+            "urutan": 2
+        },
+        {
+            "id_film": 1613,
+            "peran": "Elmo McElroy",
+            "urutan": 0
+        },
+        {
+            "id_film": 1645,
+            "peran": "Carl Lee Hailey",
+            "urutan": 2
+        },
+        {
+            "id_film": 1726,
+            "peran": "Director Nick Fury",
+            "urutan": 11
+        },
+        {
+            "id_film": 1771,
+            "peran": "Director Nick Fury",
+            "urutan": 6
+        },
+        {
+            "id_film": 1893,
+            "peran": "Mace Windu",
+            "urutan": 13
+        },
+        {
+            "id_film": 1894,
+            "peran": "Mace Windu",
+            "urutan": 4
+        },
+        {
+            "id_film": 1895,
+            "peran": "Mace Windu",
+            "urutan": 4
+        },
+        {
+            "id_film": 3021,
+            "peran": "Gerald Olin",
+            "urutan": 1
+        },
+        {
+            "id_film": 6071,
+            "peran": "Calvin Hart",
+            "urutan": 1
+        },
+        {
+            "id_film": 7214,
+            "peran": "Ken Carter",
+            "urutan": 0
+        },
+        {
+            "id_film": 7451,
+            "peran": "Agent Augustus Gibbons",
+            "urutan": 2
+        },
+        {
+            "id_film": 7874,
+            "peran": "Lazarus",
+            "urutan": 0
+        },
+        {
+            "id_film": 8247,
+            "peran": "Roland",
+            "urutan": 2
+        },
+        {
+            "id_film": 8285,
+            "peran": "Octopuss",
+            "urutan": 2
+        },
+        {
+            "id_film": 8914,
+            "peran": "Russell Franklin",
+            "urutan": 4
+        },
+        {
+            "id_film": 9074,
+            "peran": "Derrick Vann",
+            "urutan": 0
+        },
+        {
+            "id_film": 9257,
+            "peran": "Sgt. Dan 'Hondo' Harrelson",
+            "urutan": 0
+        },
+        {
+            "id_film": 9516,
+            "peran": "Tat Lawson",
+            "urutan": 4
+        },
+        {
+            "id_film": 9631,
+            "peran": "Lt. Danny Roman",
+            "urutan": 0
+        },
+        {
+            "id_film": 9644,
+            "peran": "Sgt. Wes Luger",
+            "urutan": 1
+        },
+        {
+            "id_film": 9741,
+            "peran": "Elijah Price",
+            "urutan": 1
+        },
+        {
+            "id_film": 9806,
+            "peran": "Lucius Best \/ Frozone (voice)",
+            "urutan": 2
+        },
+        {
+            "id_film": 9869,
+            "peran": "Lt. Cmdr. Robby Jackson",
+            "urutan": 5
+        },
+        {
+            "id_film": 10138,
+            "peran": "Director Nick Fury",
+            "urutan": 6
+        },
+        {
+            "id_film": 10153,
+            "peran": "Dr. Harry Adams",
+            "urutan": 2
+        },
+        {
+            "id_film": 10195,
+            "peran": "Nick Fury",
+            "urutan": 21
+        },
+        {
+            "id_film": 10782,
+            "peran": "West",
+            "urutan": 2
+        },
+        {
+            "id_film": 11412,
+            "peran": "Mitch Henessey",
+            "urutan": 1
+        },
+        {
+            "id_film": 11679,
+            "peran": "Agent Augustus Gibbons",
+            "urutan": 1
+        },
+        {
+            "id_film": 12150,
+            "peran": "Black Guy",
+            "urutan": 9
+        },
+        {
+            "id_film": 12486,
+            "peran": "Narrator (voice)",
+            "urutan": 0
+        },
+        {
+            "id_film": 13074,
+            "peran": "Champ",
+            "urutan": 0
+        },
+        {
+            "id_film": 13279,
+            "peran": "Abel Turner",
+            "urutan": 0
+        },
+        {
+            "id_film": 14283,
+            "peran": "Charles Morritz (Montréal)",
+            "urutan": 37
+        },
+        {
+            "id_film": 14655,
+            "peran": "Louis Hinds",
+            "urutan": 0
+        },
+        {
+            "id_film": 16577,
+            "peran": "Zog (voice)",
+            "urutan": 8
+        },
+        {
+            "id_film": 16869,
+            "peran": "Narrator (uncredited \/ voice)",
+            "urutan": 56
+        },
+        {
+            "id_film": 24428,
+            "peran": "Director Nick Fury",
+            "urutan": 10
+        },
+        {
+            "id_film": 25208,
+            "peran": "Romulus",
+            "urutan": 0
+        },
+        {
+            "id_film": 25975,
+            "peran": "Himself",
+            "urutan": 5
+        },
+        {
+            "id_film": 27581,
+            "peran": "P.K. Highsmith",
+            "urutan": 3
+        },
+        {
+            "id_film": 27845,
+            "peran": "Wendell",
+            "urutan": 9
+        },
+        {
+            "id_film": 36739,
+            "peran": "Leeds",
+            "urutan": 0
+        },
+        {
+            "id_film": 37080,
+            "peran": "Paul",
+            "urutan": 1
+        },
+        {
+            "id_film": 41823,
+            "peran": "Madlock",
+            "urutan": 5
+        },
+        {
+            "id_film": 45145,
+            "peran": "B-Bop",
+            "urutan": 5
+        },
+        {
+            "id_film": 45153,
+            "peran": "Louis Batiste",
+            "urutan": 3
+        },
+        {
+            "id_film": 68718,
+            "peran": "Stephen",
+            "urutan": 4
+        },
+        {
+            "id_film": 77950,
+            "peran": "Whiplash (voice)",
+            "urutan": 3
+        },
+        {
+            "id_film": 97020,
+            "peran": "Pat Novak",
+            "urutan": 9
+        },
+        {
+            "id_film": 99861,
+            "peran": "Nick Fury",
+            "urutan": 7
+        },
+        {
+            "id_film": 100402,
+            "peran": "Nick Fury",
+            "urutan": 1
+        },
+        {
+            "id_film": 133931,
+            "peran": "Tendai (voice)",
+            "urutan": 1
+        },
+        {
+            "id_film": 258489,
+            "peran": "George Washington Williams",
+            "urutan": 3
+        },
+        {
+            "id_film": 273248,
+            "peran": "Major Marquis Warren",
+            "urutan": 0
+        }
+    ]
+}

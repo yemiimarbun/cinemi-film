@@ -1,0 +1,151 @@
+{
+    "updated_at": "2026-12-18T04:58:43+00:00",
+    "id_film": 152,
+    "total_cast": 16,
+    "cast": [
+        {
+            "id_film": 152,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "Captain James T. Kirk",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1749,
+            "nama_aktor": "Leonard Nimoy",
+            "gender": 2,
+            "peran": "Mr. Spock",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1750,
+            "nama_aktor": "DeForest Kelley",
+            "gender": 0,
+            "peran": "Dr. Leonard McCoy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1752,
+            "nama_aktor": "George Takei",
+            "gender": 0,
+            "peran": "Lt. Cmdr. Hikaru Sulu",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Lt. Pavel Chekov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1753,
+            "nama_aktor": "Nichelle Nichols",
+            "gender": 1,
+            "peran": "Lt. Cmdr. Uhura",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1755,
+            "nama_aktor": "Majel Barrett",
+            "gender": 0,
+            "peran": "Dr. Christine Chapel",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1757,
+            "nama_aktor": "Persis Khambatta",
+            "gender": 1,
+            "peran": "Lieutenant Ilia",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1756,
+            "nama_aktor": "Stephen Collins",
+            "gender": 2,
+            "peran": "Capt.\/Cmdr. Willard Decker",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1759,
+            "nama_aktor": "Grace Lee Whitney",
+            "gender": 1,
+            "peran": "CPO Janice Rand",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 1820,
+            "nama_aktor": "Mark Lenard",
+            "gender": 2,
+            "peran": "Klingon Captain",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 168423,
+            "nama_aktor": "Billy Van Zandt",
+            "gender": 2,
+            "peran": "Alien Boy",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 44054,
+            "nama_aktor": "Roger Aaron Brown",
+            "gender": 2,
+            "peran": "Epsilon Technician",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 178145,
+            "nama_aktor": "Gary Faga",
+            "gender": 0,
+            "peran": "Airlock Technician",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 152,
+            "id_tmdb": 72658,
+            "nama_aktor": "Franklyn Seales",
+            "gender": 2,
+            "peran": "Crew Member",
+            "urutan": 15,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,502 @@
+{
+    "updated_at": "2026-12-18T04:58:51+00:00",
+    "id_film": 197,
+    "total_cast": 55,
+    "cast": [
+        {
+            "id_film": 197,
+            "id_tmdb": 2461,
+            "nama_aktor": "Mel Gibson",
+            "gender": 2,
+            "peran": "William Wallace",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2462,
+            "nama_aktor": "Catherine McCormack",
+            "gender": 0,
+            "peran": "Murron MacClannough",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1957,
+            "nama_aktor": "Sophie Marceau",
+            "gender": 1,
+            "peran": "Princess Isabelle",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2463,
+            "nama_aktor": "Patrick McGoohan",
+            "gender": 2,
+            "peran": "King Edward",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2464,
+            "nama_aktor": "Angus Macfadyen",
+            "gender": 2,
+            "peran": "Robert the Bruce",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2039,
+            "nama_aktor": "Brendan Gleeson",
+            "gender": 2,
+            "peran": "Hamish Campbell",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/cc\/BansheesBFI131022_%2811_of_22%29_%2852448245670%29_%28Brendan_Gleeson%29.jpg\/500px-BansheesBFI131022_%2811_of_22%29_%2852448245670%29_%28Brendan_Gleeson%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2465,
+            "nama_aktor": "James Robinson",
+            "gender": 0,
+            "peran": "Young William Wallace",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2467,
+            "nama_aktor": "James Cosmo",
+            "gender": 2,
+            "peran": "Campbell",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2468,
+            "nama_aktor": "Sean McGinley",
+            "gender": 2,
+            "peran": "MacClannough",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2469,
+            "nama_aktor": "Gerda Stevenson",
+            "gender": 0,
+            "peran": "Mother MacClannough",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2470,
+            "nama_aktor": "Mhairi Calvey",
+            "gender": 0,
+            "peran": "Young Murron MacClannough",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2471,
+            "nama_aktor": "Jeanne Marine",
+            "gender": 0,
+            "peran": "Nicolette",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2472,
+            "nama_aktor": "Sean Lawlor",
+            "gender": 2,
+            "peran": "Malcolm Wallace",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2473,
+            "nama_aktor": "Sandy Nelson",
+            "gender": 0,
+            "peran": "John Wallace",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2474,
+            "nama_aktor": "Alan Tall",
+            "gender": 0,
+            "peran": "Elder Stewart",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2475,
+            "nama_aktor": "Andrew Weir",
+            "gender": 0,
+            "peran": "Young Hamish Campbell",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1248,
+            "nama_aktor": "Brian Cox",
+            "gender": 2,
+            "peran": "Argyle Wallace",
+            "urutan": 16,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/0\/06\/Brian_Cox_Edinburgh_2025.jpg\/500px-Brian_Cox_Edinburgh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2476,
+            "nama_aktor": "Peter Hanly",
+            "gender": 2,
+            "peran": "Edward, Prince of Wales",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2477,
+            "nama_aktor": "Stephen Billington",
+            "gender": 2,
+            "peran": "Phillip",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2478,
+            "nama_aktor": "Tommy Flanagan",
+            "gender": 2,
+            "peran": "Morrison",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2479,
+            "nama_aktor": "Rupert Vansittart",
+            "gender": 2,
+            "peran": "Lord Bottoms",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2480,
+            "nama_aktor": "Tam White",
+            "gender": 0,
+            "peran": "MacGregor",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2481,
+            "nama_aktor": "Ian Bannen",
+            "gender": 2,
+            "peran": "Robert Bruce Sr.",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2482,
+            "nama_aktor": "David O'Hara",
+            "gender": 2,
+            "peran": "Stephen, Irish Fighter",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 3064,
+            "nama_aktor": "Peter Mullan",
+            "gender": 2,
+            "peran": "Veteran",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 21431,
+            "nama_aktor": "David Gant",
+            "gender": 2,
+            "peran": "Chief Justice\/Executioner",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 166258,
+            "nama_aktor": "Malcolm Tierney",
+            "gender": 2,
+            "peran": "Magistrate",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1333582,
+            "nama_aktor": "Martin Murphy",
+            "gender": 0,
+            "peran": "Lord Talmadge",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 43131,
+            "nama_aktor": "Gerard McSorley",
+            "gender": 0,
+            "peran": "Cheltham",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 10174,
+            "nama_aktor": "Bernard Horsfall",
+            "gender": 2,
+            "peran": "Balliol",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 16792,
+            "nama_aktor": "Richard Leaf",
+            "gender": 2,
+            "peran": "Governor of York",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1333583,
+            "nama_aktor": "Liam Carney",
+            "gender": 0,
+            "peran": "Sean",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 17788,
+            "nama_aktor": "Ralph Riach",
+            "gender": 2,
+            "peran": "Priest No. 1",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 26094,
+            "nama_aktor": "Barry McGovern",
+            "gender": 2,
+            "peran": "King's Advisor",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 20282,
+            "nama_aktor": "John Kavanagh",
+            "gender": 2,
+            "peran": "Craig",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2629,
+            "nama_aktor": "Alun Armstrong",
+            "gender": 2,
+            "peran": "Mornay",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1774123,
+            "nama_aktor": "Julie Austin",
+            "gender": 0,
+            "peran": "Mrs. Morrison",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 2451,
+            "nama_aktor": "Alex Norton",
+            "gender": 2,
+            "peran": "Bride's Father",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 742,
+            "nama_aktor": "Michael Byrne",
+            "gender": 2,
+            "peran": "Smythe",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 20244,
+            "nama_aktor": "William Scott-Masson",
+            "gender": 0,
+            "peran": "Corporal",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 151305,
+            "nama_aktor": "Dean Lopata",
+            "gender": 2,
+            "peran": "Madbaker \/ Flagman",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 110315,
+            "nama_aktor": "Donal Gibson",
+            "gender": 2,
+            "peran": "Stewart",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1231412,
+            "nama_aktor": "Jimmy Chisholm",
+            "gender": 0,
+            "peran": "Faudron",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1073161,
+            "nama_aktor": "John Murtagh",
+            "gender": 0,
+            "peran": "Lochlan",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 16908,
+            "nama_aktor": "David McKay",
+            "gender": 2,
+            "peran": "Young soldier",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 104758,
+            "nama_aktor": "Niall O'Brien",
+            "gender": 0,
+            "peran": "English General",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 199755,
+            "nama_aktor": "Martin Dempsey",
+            "gender": 2,
+            "peran": "Drinker #1",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 188452,
+            "nama_aktor": "Jimmy Keogh",
+            "gender": 0,
+            "peran": "Drinker #2",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1234613,
+            "nama_aktor": "Joe Savino",
+            "gender": 0,
+            "peran": "Chief Assassin",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 188433,
+            "nama_aktor": "Mal Whyte",
+            "gender": 0,
+            "peran": "Jailor",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1227996,
+            "nama_aktor": "Paul Tucker",
+            "gender": 0,
+            "peran": "English Commander",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1394475,
+            "nama_aktor": "Graeme Ford",
+            "gender": 0,
+            "peran": "Doogal (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1084940,
+            "nama_aktor": "Greg Jeloudov",
+            "gender": 0,
+            "peran": "Warrior #2 (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 1209257,
+            "nama_aktor": "Rana Morrison",
+            "gender": 0,
+            "peran": "Lady at Wedding (uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 197,
+            "id_tmdb": 549342,
+            "nama_aktor": "Jer O'Leary",
+            "gender": 0,
+            "peran": "English General (uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        }
+    ]
+}

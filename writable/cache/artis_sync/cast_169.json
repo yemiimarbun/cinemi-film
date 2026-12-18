@@ -1,0 +1,349 @@
+{
+    "updated_at": "2026-12-18T04:58:46+00:00",
+    "id_film": 169,
+    "total_cast": 38,
+    "cast": [
+        {
+            "id_film": 169,
+            "id_tmdb": 1109,
+            "nama_aktor": "Kevin Peter Hall",
+            "gender": 2,
+            "peran": "The Predator",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2047,
+            "nama_aktor": "Danny Glover",
+            "gender": 2,
+            "peran": "Lieutenant Mike Harrigan",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c9\/Danny_Glover_2_%28cropped%29.JPG\/500px-Danny_Glover_2_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2048,
+            "nama_aktor": "Gary Busey",
+            "gender": 2,
+            "peran": "Peter Keyes",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2049,
+            "nama_aktor": "Rubén Blades",
+            "gender": 2,
+            "peran": "Danny Archuleta",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2051,
+            "nama_aktor": "María Conchita Alonso",
+            "gender": 1,
+            "peran": "Leona Cantrell",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2053,
+            "nama_aktor": "Bill Paxton",
+            "gender": 2,
+            "peran": "Jerry Lambert",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2059,
+            "nama_aktor": "Adam Baldwin",
+            "gender": 2,
+            "peran": "Garber",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2055,
+            "nama_aktor": "Robert Davi",
+            "gender": 2,
+            "peran": "Captain Phil Heinemann",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2062,
+            "nama_aktor": "Kent McCord",
+            "gender": 2,
+            "peran": "Captain B. Pilgrim",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2064,
+            "nama_aktor": "Morton Downey, Jr.",
+            "gender": 2,
+            "peran": "Tony Pope",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2067,
+            "nama_aktor": "Calvin Lockhart",
+            "gender": 2,
+            "peran": "King Willie",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2069,
+            "nama_aktor": "Corey Rand",
+            "gender": 0,
+            "peran": "Ramon Vega",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1102,
+            "nama_aktor": "Elpidia Carrillo",
+            "gender": 1,
+            "peran": "Anna",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2072,
+            "nama_aktor": "Lilyan Chauvin",
+            "gender": 1,
+            "peran": "Irene Edwards",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 2074,
+            "nama_aktor": "Michael Mark Edmondson",
+            "gender": 0,
+            "peran": "Gold Tooth",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 24969,
+            "nama_aktor": "Henry Kingi",
+            "gender": 2,
+            "peran": "El Scorpio",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1188761,
+            "nama_aktor": "Charles David Richards",
+            "gender": 2,
+            "peran": "Commuter",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 122239,
+            "nama_aktor": "Sylvia Kauders",
+            "gender": 1,
+            "peran": "Ruth",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1275523,
+            "nama_aktor": "Charles Haugk",
+            "gender": 2,
+            "peran": "Charlie",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1088201,
+            "nama_aktor": "Billy 'Sly' Williams",
+            "gender": 2,
+            "peran": "Paramedic",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1583678,
+            "nama_aktor": "Gerard G. Williams",
+            "gender": 2,
+            "peran": "Subway Gang",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 589956,
+            "nama_aktor": "John Cann",
+            "gender": 2,
+            "peran": "Subway Gang",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 20582,
+            "nama_aktor": "Michael Papajohn",
+            "gender": 2,
+            "peran": "Subway Gang",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 42141,
+            "nama_aktor": "Casey Sander",
+            "gender": 2,
+            "peran": "Federal Team",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 6326,
+            "nama_aktor": "Pat Skipper",
+            "gender": 2,
+            "peran": "Federal Team",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1128238,
+            "nama_aktor": "Carmine Zozzora",
+            "gender": 2,
+            "peran": "Federal Team",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 102710,
+            "nama_aktor": "Michael Wiseman",
+            "gender": 2,
+            "peran": "Cop",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 154713,
+            "nama_aktor": "Tom Finnegan",
+            "gender": 2,
+            "peran": "Officer",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1583695,
+            "nama_aktor": "George Christy",
+            "gender": 2,
+            "peran": "Reporter",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 87401,
+            "nama_aktor": "Paulo Tocha",
+            "gender": 2,
+            "peran": "Detective",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 13657,
+            "nama_aktor": "Jsu Garcia",
+            "gender": 2,
+            "peran": "Detective",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 14328,
+            "nama_aktor": "Steve Kahan",
+            "gender": 2,
+            "peran": "Sergeant",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 97725,
+            "nama_aktor": "Teri Weigel",
+            "gender": 1,
+            "peran": "Colombian Girl",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1877153,
+            "nama_aktor": "William R. Perry",
+            "gender": 2,
+            "peran": "Subway Gang Leader",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 95797,
+            "nama_aktor": "Vonte Sweet",
+            "gender": 2,
+            "peran": "Sweet",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1877156,
+            "nama_aktor": "Ronald Moss",
+            "gender": 0,
+            "peran": "Jerome",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 109693,
+            "nama_aktor": "Brian Levinson",
+            "gender": 2,
+            "peran": "Brian",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 169,
+            "id_tmdb": 1778745,
+            "nama_aktor": "Diana James",
+            "gender": 0,
+            "peran": "Leona's Friend",
+            "urutan": 37,
+            "foto_url": null
+        }
+    ]
+}

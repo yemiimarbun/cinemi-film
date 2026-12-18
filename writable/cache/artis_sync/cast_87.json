@@ -1,0 +1,628 @@
+{
+    "updated_at": "2026-12-18T04:58:35+00:00",
+    "id_film": 87,
+    "total_cast": 69,
+    "cast": [
+        {
+            "id_film": 87,
+            "id_tmdb": 3,
+            "nama_aktor": "Harrison Ford",
+            "gender": 2,
+            "peran": "Indiana Jones",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/81\/Harrison_Ford_-_Televerse_2025-03.jpg\/500px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 689,
+            "nama_aktor": "Kate Capshaw",
+            "gender": 1,
+            "peran": "Willie Scott",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 690,
+            "nama_aktor": "Jonathan Ke Quan",
+            "gender": 0,
+            "peran": "Short Round",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 691,
+            "nama_aktor": "Amrish Puri",
+            "gender": 0,
+            "peran": "Mola Ram",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 693,
+            "nama_aktor": "Roshan Seth",
+            "gender": 0,
+            "peran": "Chattar Lal",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 694,
+            "nama_aktor": "Philip Stone",
+            "gender": 2,
+            "peran": "Captain Blumburtt",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 695,
+            "nama_aktor": "Roy Chiao",
+            "gender": 0,
+            "peran": "Lao Che",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 696,
+            "nama_aktor": "David Yip",
+            "gender": 0,
+            "peran": "Wu Han",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 11397,
+            "nama_aktor": "Ric Young",
+            "gender": 2,
+            "peran": "Kao Kan",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 699,
+            "nama_aktor": "Chua Kah Joo",
+            "gender": 0,
+            "peran": "Chen",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 701,
+            "nama_aktor": "Rex Ngui",
+            "gender": 0,
+            "peran": "Maitre d'",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 702,
+            "nama_aktor": "Philip Tan",
+            "gender": 2,
+            "peran": "Chief Henchman",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 707,
+            "nama_aktor": "Dan Aykroyd",
+            "gender": 2,
+            "peran": "Weber",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402218,
+            "nama_aktor": "Akio Mitamura",
+            "gender": 0,
+            "peran": "Chinese Pilot",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 80123,
+            "nama_aktor": "Michael Yama",
+            "gender": 2,
+            "peran": "Chinese Co-Pilot",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1055317,
+            "nama_aktor": "D.R. Nanayakkara",
+            "gender": 0,
+            "peran": "Shaman",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402258,
+            "nama_aktor": "Dharmadasa Kuruppu",
+            "gender": 0,
+            "peran": "Chieftain",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402260,
+            "nama_aktor": "Stany De Silva",
+            "gender": 0,
+            "peran": "Sajnu",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402261,
+            "nama_aktor": "Ruby de Mel",
+            "gender": 0,
+            "peran": "Village Woman",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402263,
+            "nama_aktor": "Denavaka Hamine",
+            "gender": 0,
+            "peran": "Village Woman",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402266,
+            "nama_aktor": "Iranganie Serasinghe",
+            "gender": 0,
+            "peran": "Village Woman",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402267,
+            "nama_aktor": "Dharshana Panangala",
+            "gender": 0,
+            "peran": "Village Child",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402268,
+            "nama_aktor": "Raj Singh",
+            "gender": 0,
+            "peran": "Little Maharaja",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 977657,
+            "nama_aktor": "Frank Olegario",
+            "gender": 2,
+            "peran": "Merchant #1",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402269,
+            "nama_aktor": "Ahmed El Shenawi",
+            "gender": 0,
+            "peran": "Merchant #2",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 735,
+            "nama_aktor": "Arthur F. Repola",
+            "gender": 2,
+            "peran": "Eel Eater",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 213391,
+            "nama_aktor": "Nizwar Karanj",
+            "gender": 0,
+            "peran": "Sacrifice Victim",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 10942,
+            "nama_aktor": "Pat Roach",
+            "gender": 2,
+            "peran": "Chief Guard",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402504,
+            "nama_aktor": "Moti Makan",
+            "gender": 0,
+            "peran": "Guard",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 215400,
+            "nama_aktor": "Mellan Mitchell",
+            "gender": 0,
+            "peran": "Temple Guard",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 119792,
+            "nama_aktor": "Bhasker Patel",
+            "gender": 2,
+            "peran": "Temple Guard",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402509,
+            "nama_aktor": "Arjun Pandher",
+            "gender": 0,
+            "peran": "1st Boy in Cell",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402514,
+            "nama_aktor": "Zia Gelani",
+            "gender": 0,
+            "peran": "2nd Boy in Cell",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402517,
+            "nama_aktor": "Debbie Astell",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402521,
+            "nama_aktor": "Maureen Bacchus",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402523,
+            "nama_aktor": "Corinne Barton",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402527,
+            "nama_aktor": "Carol Beddington",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402528,
+            "nama_aktor": "Sharon Boone",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402609,
+            "nama_aktor": "Elizabeth Burville",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402610,
+            "nama_aktor": "Marisa Campbell",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402613,
+            "nama_aktor": "Christine Cartwright",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402614,
+            "nama_aktor": "Andrea Chance",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402615,
+            "nama_aktor": "Jan Colton",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402616,
+            "nama_aktor": "Louise Dalgleish",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 563900,
+            "nama_aktor": "Lorraine Doyle",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402617,
+            "nama_aktor": "Vanessa Fieldwright",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402618,
+            "nama_aktor": "Brenda Glassman",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402619,
+            "nama_aktor": "Elaine Gough",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402620,
+            "nama_aktor": "Sue Hadleigh",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402632,
+            "nama_aktor": "Sarah-Jane Hassell",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402641,
+            "nama_aktor": "Samantha Hughes",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402664,
+            "nama_aktor": "Julie Kirk",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402666,
+            "nama_aktor": "Deirdre Laird",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402669,
+            "nama_aktor": "Vicki McDonald",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402670,
+            "nama_aktor": "Nina McMahon",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402672,
+            "nama_aktor": "Julia Marstand",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 55,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402675,
+            "nama_aktor": "Gaynor Martine",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 56,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402676,
+            "nama_aktor": "Lisa Mulidore",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 57,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402677,
+            "nama_aktor": "Dawn Reddall",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 58,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402678,
+            "nama_aktor": "Rebekkah Sekyi",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 59,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402682,
+            "nama_aktor": "Clare Smalley",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 60,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402684,
+            "nama_aktor": "Lee Sprintall",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 61,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402685,
+            "nama_aktor": "Jenny Turnock",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 62,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1402686,
+            "nama_aktor": "Ruth Welby",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 63,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1495190,
+            "nama_aktor": "Dickey Beer",
+            "gender": 2,
+            "peran": "Thuggee in Railway Chase \/ Thuggee Knocked Off Ledge \/ Thuggee on Bridge (uncredited)",
+            "urutan": 64,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 20820,
+            "nama_aktor": "Sid Ganis",
+            "gender": 2,
+            "peran": "Missionary (uncredited)",
+            "urutan": 65,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 1,
+            "nama_aktor": "George Lucas",
+            "gender": 2,
+            "peran": "Missionary (uncredited)",
+            "urutan": 66,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 664,
+            "nama_aktor": "Frank Marshall",
+            "gender": 2,
+            "peran": "Tourist at Airport (uncredited)",
+            "urutan": 67,
+            "foto_url": null
+        },
+        {
+            "id_film": 87,
+            "id_tmdb": 488,
+            "nama_aktor": "Steven Spielberg",
+            "gender": 2,
+            "peran": "Tourist at Airport (uncredited)",
+            "urutan": 68,
+            "foto_url": null
+        }
+    ]
+}

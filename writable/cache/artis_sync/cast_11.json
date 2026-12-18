@@ -1,0 +1,961 @@
+{
+    "updated_at": "2026-12-18T04:58:26+00:00",
+    "id_film": 11,
+    "total_cast": 106,
+    "cast": [
+        {
+            "id_film": 11,
+            "id_tmdb": 2,
+            "nama_aktor": "Mark Hamill",
+            "gender": 2,
+            "peran": "Luke Skywalker",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 3,
+            "nama_aktor": "Harrison Ford",
+            "gender": 2,
+            "peran": "Han Solo",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/81\/Harrison_Ford_-_Televerse_2025-03.jpg\/500px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 4,
+            "nama_aktor": "Carrie Fisher",
+            "gender": 1,
+            "peran": "Princess Leia Organa",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 5,
+            "nama_aktor": "Peter Cushing",
+            "gender": 2,
+            "peran": "Grand Moff Tarkin",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 12248,
+            "nama_aktor": "Alec Guinness",
+            "gender": 2,
+            "peran": "Obi-Wan \"Ben\" Kenobi",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 6,
+            "nama_aktor": "Anthony Daniels",
+            "gender": 2,
+            "peran": "See Threepio (C-3PO)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 130,
+            "nama_aktor": "Kenny Baker",
+            "gender": 2,
+            "peran": "Artoo-Detoo (R2-D2)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 24343,
+            "nama_aktor": "Peter Mayhew",
+            "gender": 2,
+            "peran": "Chewbacca",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 24342,
+            "nama_aktor": "David Prowse",
+            "gender": 2,
+            "peran": "Darth Vader",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 15152,
+            "nama_aktor": "James Earl Jones",
+            "gender": 0,
+            "peran": "Voice of Darth Vader (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 33032,
+            "nama_aktor": "Phil Brown",
+            "gender": 2,
+            "peran": "Uncle Owen",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 131625,
+            "nama_aktor": "Shelagh Fraser",
+            "gender": 1,
+            "peran": "Aunt Beru",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 132538,
+            "nama_aktor": "Jack Purvis",
+            "gender": 2,
+            "peran": "Chief Jawa",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 69249,
+            "nama_aktor": "Eddie Byrne",
+            "gender": 2,
+            "peran": "General Willard",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 47698,
+            "nama_aktor": "Denis Lawson",
+            "gender": 2,
+            "peran": "Red Two (Wedge)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 17356,
+            "nama_aktor": "Garrick Hagon",
+            "gender": 2,
+            "peran": "Red Three (Biggs)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 42570,
+            "nama_aktor": "Don Henderson",
+            "gender": 2,
+            "peran": "General Taggi",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 79489,
+            "nama_aktor": "Leslie Schofield",
+            "gender": 2,
+            "peran": "Commander #1",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 12829,
+            "nama_aktor": "Richard LeParmentier",
+            "gender": 2,
+            "peran": "General Motti",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1729623,
+            "nama_aktor": "Michael Leader",
+            "gender": 2,
+            "peran": "Stormtrooper",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 216087,
+            "nama_aktor": "Alex McCrindle",
+            "gender": 2,
+            "peran": "General Dodonna",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 47401,
+            "nama_aktor": "Drewe Henley",
+            "gender": 2,
+            "peran": "Red Leader",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 162432,
+            "nama_aktor": "Jack Klaff",
+            "gender": 2,
+            "peran": "Red Four (John \"D\")",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 663,
+            "nama_aktor": "William Hootkins",
+            "gender": 2,
+            "peran": "Red Six (Porkins)",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 58475,
+            "nama_aktor": "Angus MacInnes",
+            "gender": 2,
+            "peran": "Gold Leader",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 151819,
+            "nama_aktor": "Jeremy Sinden",
+            "gender": 2,
+            "peran": "Gold Two",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 202276,
+            "nama_aktor": "Graham Ashley",
+            "gender": 2,
+            "peran": "Gold Five",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1216947,
+            "nama_aktor": "David Ankrum",
+            "gender": 2,
+            "peran": "Red Two (voice) (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271058,
+            "nama_aktor": "Mark Austin",
+            "gender": 2,
+            "peran": "Boba Fett (special edition) (uncredited)",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 3044,
+            "nama_aktor": "Scott Beach",
+            "gender": 2,
+            "peran": "Stormtrooper (voice) (uncredited)",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271059,
+            "nama_aktor": "Lightning Bear",
+            "gender": 2,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271060,
+            "nama_aktor": "Jon Berg",
+            "gender": 2,
+            "peran": "Cantina Alien (uncredited)",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271061,
+            "nama_aktor": "Doug Beswick",
+            "gender": 0,
+            "peran": "Cantina Alien (uncredited)",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 199356,
+            "nama_aktor": "Paul Blake",
+            "gender": 2,
+            "peran": "Greedo (uncredited)",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271062,
+            "nama_aktor": "Janice Burchette",
+            "gender": 0,
+            "peran": "Nabrun Leids (uncredited)",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271063,
+            "nama_aktor": "Ted Burnett",
+            "gender": 2,
+            "peran": "Wuher (uncredited)",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271064,
+            "nama_aktor": "John Chapman",
+            "gender": 2,
+            "peran": "Drifter (Red 12) (uncredited)",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271065,
+            "nama_aktor": "Gilda Cohen",
+            "gender": 2,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1178140,
+            "nama_aktor": "Tim Condren",
+            "gender": 2,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 186229,
+            "nama_aktor": "Barry Copping",
+            "gender": 0,
+            "peran": "Wioslea (uncredited)",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271066,
+            "nama_aktor": "Alfie Curtis",
+            "gender": 2,
+            "peran": "Dr. Evazan (uncredited)",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271067,
+            "nama_aktor": "Robert Davies",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 104149,
+            "nama_aktor": "Maria De Aragon",
+            "gender": 1,
+            "peran": "Greedo (uncredited)",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271068,
+            "nama_aktor": "Robert A. Denham",
+            "gender": 0,
+            "peran": "Hrchek Kal Fas (uncredited)",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271069,
+            "nama_aktor": "Frazer Diamond",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 53587,
+            "nama_aktor": "Peter Diamond",
+            "gender": 2,
+            "peran": "Stormtrooper \/ Tusken Raider \/ Death Star Trooper \/ Garouf Lafoe (uncredited)",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271070,
+            "nama_aktor": "Warwick Diamond",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271071,
+            "nama_aktor": "Sadie Eden",
+            "gender": 0,
+            "peran": "Garindan (uncredited)",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271072,
+            "nama_aktor": "Kim Falkinburg",
+            "gender": 0,
+            "peran": "Djas Puhr (uncredited)",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 202402,
+            "nama_aktor": "Harry Fielder",
+            "gender": 2,
+            "peran": "Death Star Trooper (uncredited)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271073,
+            "nama_aktor": "Ted Gagliano",
+            "gender": 0,
+            "peran": "Stormtrooper with Binoculars (uncredited)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271074,
+            "nama_aktor": "Salo Gardner",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1195602,
+            "nama_aktor": "Steve Gawley",
+            "gender": 0,
+            "peran": "Death Star Trooper (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271075,
+            "nama_aktor": "Barry Gnome",
+            "gender": 0,
+            "peran": "Kabe (uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 252527,
+            "nama_aktor": "Rusty Goffe",
+            "gender": 0,
+            "peran": "Kabe \/ Jawa \/ GONK Droid (uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271076,
+            "nama_aktor": "Isaac Grand",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 55,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271077,
+            "nama_aktor": "Nelson Hall",
+            "gender": 0,
+            "peran": "Stormtrooper (special edition) (uncredited)",
+            "urutan": 56,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271078,
+            "nama_aktor": "Reg Harding",
+            "gender": 0,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 57,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 964699,
+            "nama_aktor": "Alan Harris",
+            "gender": 2,
+            "peran": "Leia's Rebel Escort (uncredited)",
+            "urutan": 58,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271079,
+            "nama_aktor": "Frank Henson",
+            "gender": 0,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 59,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271080,
+            "nama_aktor": "Christine Hewett",
+            "gender": 0,
+            "peran": "Brea Tonnika (uncredited)",
+            "urutan": 60,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271081,
+            "nama_aktor": "Arthur Howell",
+            "gender": 0,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 61,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271082,
+            "nama_aktor": "Tommy Ilsley",
+            "gender": 0,
+            "peran": "Ponda Baba (uncredited)",
+            "urutan": 62,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 4945,
+            "nama_aktor": "Joe Johnston",
+            "gender": 2,
+            "peran": "Death Star Trooper (uncredited)",
+            "urutan": 63,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271083,
+            "nama_aktor": "Annette Jones",
+            "gender": 0,
+            "peran": "Mosep (uncredited)",
+            "urutan": 64,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1148750,
+            "nama_aktor": "Linda Jones",
+            "gender": 0,
+            "peran": "Chall Bekan (uncredited)",
+            "urutan": 65,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 201344,
+            "nama_aktor": "Joe Kaye",
+            "gender": 0,
+            "peran": "Solomohal (uncredited)",
+            "urutan": 66,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271085,
+            "nama_aktor": "Colin Michael Kitchens",
+            "gender": 0,
+            "peran": "Stormtrooper (voice) (uncredited)",
+            "urutan": 67,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271086,
+            "nama_aktor": "Melissa Kurtz",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 68,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1190780,
+            "nama_aktor": "Tiffany L. Kurtz",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 69,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 190453,
+            "nama_aktor": "Al Lampert",
+            "gender": 0,
+            "peran": "Daine Jir (uncredited)",
+            "urutan": 70,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1012562,
+            "nama_aktor": "Anthony Lang",
+            "gender": 0,
+            "peran": "BoShek (uncredited)",
+            "urutan": 71,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271091,
+            "nama_aktor": "Laine Liska",
+            "gender": 0,
+            "peran": "Muftak \/ Cantina Band Member (uncredited)",
+            "urutan": 72,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271092,
+            "nama_aktor": "Derek Lyons",
+            "gender": 2,
+            "peran": "Temple Guard \/ Medal Bearer (uncredited)",
+            "urutan": 73,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271095,
+            "nama_aktor": "Mahjoub",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 74,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271096,
+            "nama_aktor": "Alf Mangan",
+            "gender": 0,
+            "peran": "Takeel (uncredited)",
+            "urutan": 75,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 19801,
+            "nama_aktor": "Rick McCallum",
+            "gender": 0,
+            "peran": "Stormtrooper (special edition) (uncredited)",
+            "urutan": 76,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271102,
+            "nama_aktor": "Grant McCune",
+            "gender": 0,
+            "peran": "Death Star Gunner (uncredited)",
+            "urutan": 77,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271104,
+            "nama_aktor": "Geoffrey Moon",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 78,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271106,
+            "nama_aktor": "Mandy Morton",
+            "gender": 0,
+            "peran": "Swilla Corey (uncredited)",
+            "urutan": 79,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271107,
+            "nama_aktor": "Lorne Peterson",
+            "gender": 0,
+            "peran": "Massassi Base Rebel Scout (uncredited)",
+            "urutan": 80,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1183443,
+            "nama_aktor": "Marcus Powell",
+            "gender": 0,
+            "peran": "Rycar Ryjerd (uncredited)",
+            "urutan": 81,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 10657,
+            "nama_aktor": "Shane Rimmer",
+            "gender": 2,
+            "peran": "InCom Engineer (uncredited)",
+            "urutan": 82,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271116,
+            "nama_aktor": "Pam Rose",
+            "gender": 0,
+            "peran": "Leesub Sirln (uncredited)",
+            "urutan": 83,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 110319,
+            "nama_aktor": "George Roubicek",
+            "gender": 2,
+            "peran": "Cmdr. Praji (Imperial Officer #2 on rebel ship) (uncredited)",
+            "urutan": 84,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271121,
+            "nama_aktor": "Erica Simmons",
+            "gender": 0,
+            "peran": "Tawss Khaa (uncredited)",
+            "urutan": 85,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271122,
+            "nama_aktor": "Angela Staines",
+            "gender": 0,
+            "peran": "Senni Tonnika (uncredited)",
+            "urutan": 86,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271123,
+            "nama_aktor": "George Stock",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 87,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271124,
+            "nama_aktor": "Roy Straite",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 88,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271125,
+            "nama_aktor": "Peter Sturgeon",
+            "gender": 0,
+            "peran": "Sai'torr Kal Fas (uncredited)",
+            "urutan": 89,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 187398,
+            "nama_aktor": "Peter Sumner",
+            "gender": 0,
+            "peran": "Lt. Pol Treidum (uncredited)",
+            "urutan": 90,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271126,
+            "nama_aktor": "John Sylla",
+            "gender": 0,
+            "peran": "Cantina Voices (voice) (uncredited)",
+            "urutan": 91,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 390158,
+            "nama_aktor": "Tom Sylla",
+            "gender": 0,
+            "peran": "Massassi Outpost Announcer \/ Various Voices (voice) (uncredited)",
+            "urutan": 92,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 166258,
+            "nama_aktor": "Malcolm Tierney",
+            "gender": 2,
+            "peran": "Lt. Shann Childsen (uncredited)",
+            "urutan": 93,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 7727,
+            "nama_aktor": "Phil Tippett",
+            "gender": 2,
+            "peran": "Cantina Alien (uncredited)",
+            "urutan": 94,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 184980,
+            "nama_aktor": "Burnell Tucker",
+            "gender": 0,
+            "peran": "Del Goren (uncredited)",
+            "urutan": 95,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 160947,
+            "nama_aktor": "Morgan Upton",
+            "gender": 0,
+            "peran": "Stormtrooper (voice) (uncredited)",
+            "urutan": 96,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 161301,
+            "nama_aktor": "Jerry Walter",
+            "gender": 0,
+            "peran": "Stormtrooper (voice) (uncredited)",
+            "urutan": 97,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271127,
+            "nama_aktor": "Hal Wamsley",
+            "gender": 0,
+            "peran": "Jawa (uncredited)",
+            "urutan": 98,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 159108,
+            "nama_aktor": "Larry Ward",
+            "gender": 2,
+            "peran": "Greedo (voice) (uncredited)",
+            "urutan": 99,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271128,
+            "nama_aktor": "Diana Sadley Way",
+            "gender": 0,
+            "peran": "Thuku (uncredited)",
+            "urutan": 100,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271129,
+            "nama_aktor": "Harold Weed",
+            "gender": 0,
+            "peran": "Ketwol \/ Melas (uncredited)",
+            "urutan": 101,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 24278,
+            "nama_aktor": "Bill Weston",
+            "gender": 2,
+            "peran": "Stormtrooper (uncredited)",
+            "urutan": 102,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 60207,
+            "nama_aktor": "Steve 'Spaz' Williams",
+            "gender": 0,
+            "peran": "Mos Eisley Citizen (special edition) (uncredited)",
+            "urutan": 103,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 1271131,
+            "nama_aktor": "Fred Wood",
+            "gender": 0,
+            "peran": "Cantina Patron (uncredited)",
+            "urutan": 104,
+            "foto_url": null
+        },
+        {
+            "id_film": 11,
+            "id_tmdb": 301657,
+            "nama_aktor": "Colin Higgins",
+            "gender": 0,
+            "peran": "Rebel Pilot (uncredited)",
+            "urutan": 105,
+            "foto_url": null
+        }
+    ]
+}

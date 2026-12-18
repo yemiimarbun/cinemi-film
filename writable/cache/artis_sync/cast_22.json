@@ -1,0 +1,637 @@
+{
+    "updated_at": "2026-12-18T04:58:28+00:00",
+    "id_film": 22,
+    "total_cast": 70,
+    "cast": [
+        {
+            "id_film": 22,
+            "id_tmdb": 85,
+            "nama_aktor": "Johnny Depp",
+            "gender": 2,
+            "peran": "Captain Jack Sparrow",
+            "urutan": 0,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/2\/21\/Johnny_Depp_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 118,
+            "nama_aktor": "Geoffrey Rush",
+            "gender": 2,
+            "peran": "Captain Hector Barbossa",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 114,
+            "nama_aktor": "Orlando Bloom",
+            "gender": 2,
+            "peran": "Will Turner",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 116,
+            "nama_aktor": "Keira Knightley",
+            "gender": 1,
+            "peran": "Elizabeth Swann",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1709,
+            "nama_aktor": "Jack Davenport",
+            "gender": 2,
+            "peran": "Commodore James Norrington",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 378,
+            "nama_aktor": "Jonathan Pryce",
+            "gender": 2,
+            "peran": "Governor Weatherby Swann",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 2449,
+            "nama_aktor": "Kevin McNally",
+            "gender": 2,
+            "peran": "Joshamee Gibbs",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 8691,
+            "nama_aktor": "Zoe Saldana",
+            "gender": 1,
+            "peran": "Anamaria",
+            "urutan": 7,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/e\/e1\/Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg\/500px-Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1710,
+            "nama_aktor": "Lee Arenberg",
+            "gender": 2,
+            "peran": "Pintel",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1711,
+            "nama_aktor": "Mackenzie Crook",
+            "gender": 2,
+            "peran": "Ragetti",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1712,
+            "nama_aktor": "Damian O'Hare",
+            "gender": 0,
+            "peran": "Lieutenant Gillette",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 12802,
+            "nama_aktor": "Treva Etienne",
+            "gender": 2,
+            "peran": "Koehler",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1716,
+            "nama_aktor": "Michael Berry Jr.",
+            "gender": 0,
+            "peran": "Twigg",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1715,
+            "nama_aktor": "David Bailie",
+            "gender": 2,
+            "peran": "Cotton",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 21700,
+            "nama_aktor": "Christopher S. Capp",
+            "gender": 2,
+            "peran": "Cotton's Parrot (voice)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 4030,
+            "nama_aktor": "Martin Klebba",
+            "gender": 2,
+            "peran": "Marty",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1717,
+            "nama_aktor": "Isaac C. Singleton Jr.",
+            "gender": 2,
+            "peran": "Bo'sun",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1713,
+            "nama_aktor": "Giles New",
+            "gender": 0,
+            "peran": "Murtogg",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1714,
+            "nama_aktor": "Angus Barnett",
+            "gender": 2,
+            "peran": "Mullroy",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 4031,
+            "nama_aktor": "Greg Ellis",
+            "gender": 2,
+            "peran": "Lieutenant Theodore Groves",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 9298,
+            "nama_aktor": "Guy Siner",
+            "gender": 2,
+            "peran": "Harbormaster",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 155955,
+            "nama_aktor": "Ralph P. Martin",
+            "gender": 2,
+            "peran": "Mr. Brown",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 59056,
+            "nama_aktor": "Paula J. Newman",
+            "gender": 0,
+            "peran": "Estrella",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 116234,
+            "nama_aktor": "Paul Keith",
+            "gender": 0,
+            "peran": "Butler",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1172661,
+            "nama_aktor": "Dylan Smith",
+            "gender": 2,
+            "peran": "Young Will",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 82143,
+            "nama_aktor": "Lucinda Dryzek",
+            "gender": 1,
+            "peran": "Young Elizabeth",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 2450,
+            "nama_aktor": "Lauren Maher",
+            "gender": 1,
+            "peran": "Scarlett",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 2452,
+            "nama_aktor": "Vanessa Branch",
+            "gender": 1,
+            "peran": "Giselle",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 82636,
+            "nama_aktor": "Luke de Woolfson",
+            "gender": 2,
+            "peran": "Frightened Sailor",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 74578,
+            "nama_aktor": "Michael Sean Tighe",
+            "gender": 2,
+            "peran": "Seedy Looking Prisoner",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 106514,
+            "nama_aktor": "Dustin Seavey",
+            "gender": 0,
+            "peran": "Sentry",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269546,
+            "nama_aktor": "Christian Martin",
+            "gender": 0,
+            "peran": "Steersman",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 57252,
+            "nama_aktor": "Trevor Goddard",
+            "gender": 2,
+            "peran": "Grapple",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 88032,
+            "nama_aktor": "Vince Lozano",
+            "gender": 2,
+            "peran": "Jacoby",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1077834,
+            "nama_aktor": "Matthew Bowyer",
+            "gender": 0,
+            "peran": "Sailor \/ Edinburgh",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 931645,
+            "nama_aktor": "Brye Cooper",
+            "gender": 2,
+            "peran": "Mallot",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 60941,
+            "nama_aktor": "Ben Wilson",
+            "gender": 2,
+            "peran": "Seedy Prisoner #2",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269548,
+            "nama_aktor": "Antonio Valentino",
+            "gender": 0,
+            "peran": "Seedy Prisoner #3",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269549,
+            "nama_aktor": "Mike Babcock",
+            "gender": 0,
+            "peran": "Seedy Prisoner #4",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269550,
+            "nama_aktor": "Owen Finnegan",
+            "gender": 0,
+            "peran": "Town Clerk",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269551,
+            "nama_aktor": "Ian McIntyre",
+            "gender": 0,
+            "peran": "Sailor",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 67147,
+            "nama_aktor": "Israel Aduramo",
+            "gender": 2,
+            "peran": "Crippled Man",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269553,
+            "nama_aktor": "Sam Roberts",
+            "gender": 0,
+            "peran": "Crying Boy",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269554,
+            "nama_aktor": "Ben Roberts",
+            "gender": 0,
+            "peran": "Crying Boy",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269555,
+            "nama_aktor": "Félix Castro",
+            "gender": 0,
+            "peran": "Moises: Jack's Crew",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269556,
+            "nama_aktor": "Mike Haberecht",
+            "gender": 0,
+            "peran": "Kursar: Jack's Crew",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269557,
+            "nama_aktor": "Rudolph McCollum",
+            "gender": 0,
+            "peran": "Matelot: Jack's Crew",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269559,
+            "nama_aktor": "Gerard J. Reyes",
+            "gender": 0,
+            "peran": "Tearlach: Jack's Crew (as Gerard Reyes)",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269560,
+            "nama_aktor": "M. Scott Shields",
+            "gender": 0,
+            "peran": "Duncan: Jack's Crew",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269561,
+            "nama_aktor": "Christopher Sullivan",
+            "gender": 0,
+            "peran": "Ladbroc: Jack's Crew (as Chris 'Sully' Sullivan)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269562,
+            "nama_aktor": "Craig Thomson",
+            "gender": 0,
+            "peran": "Crimp: Jack's Crew",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269602,
+            "nama_aktor": "Fred Toft",
+            "gender": 0,
+            "peran": "Quartetto: Jack's Crew",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269604,
+            "nama_aktor": "Jerry Gauny",
+            "gender": 0,
+            "peran": "Ketchum: Barbossa's Crew",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 145555,
+            "nama_aktor": "Maxie J. Santillan Jr.",
+            "gender": 2,
+            "peran": "Maximo: Barbossa's Crew",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269605,
+            "nama_aktor": "Michael Earl Lane",
+            "gender": 0,
+            "peran": "Monk: Barbossa's Crew (as Michael Lane)",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269607,
+            "nama_aktor": "David Patykewich",
+            "gender": 0,
+            "peran": "Clubba: Barbossa's Crew",
+            "urutan": 55,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269608,
+            "nama_aktor": "Tommy Schooler",
+            "gender": 0,
+            "peran": "Scarus: Barbossa's Crew",
+            "urutan": 56,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 182212,
+            "nama_aktor": "Finneus Egan",
+            "gender": 2,
+            "peran": "Scratch: Barbossa's Crew",
+            "urutan": 57,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269603,
+            "nama_aktor": "D.P. FitzGerald",
+            "gender": 0,
+            "peran": "Weatherby: Barbossa's Crew",
+            "urutan": 58,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269606,
+            "nama_aktor": "Tobias McKinney",
+            "gender": 0,
+            "peran": "Dog Ear: Barbossa's Crew",
+            "urutan": 59,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269609,
+            "nama_aktor": "Michael A. Thompson",
+            "gender": 0,
+            "peran": "Simbakka: Barbossa's Crew",
+            "urutan": 60,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1196317,
+            "nama_aktor": "Michael W. Williams",
+            "gender": 2,
+            "peran": "Hawksmoor: Barbossa's Crew",
+            "urutan": 61,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 180394,
+            "nama_aktor": "Jose Zelaya",
+            "gender": 0,
+            "peran": "Katracho: Barbossa's Crew",
+            "urutan": 62,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269610,
+            "nama_aktor": "Don LaDaga",
+            "gender": 0,
+            "peran": "Nipperkin: Barbossa's Crew",
+            "urutan": 63,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269611,
+            "nama_aktor": "LeJon",
+            "gender": 2,
+            "peran": "Lejon",
+            "urutan": 64,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269612,
+            "nama_aktor": "Gregory Alosio",
+            "gender": 0,
+            "peran": "Pirate (uncredited)",
+            "urutan": 65,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 59215,
+            "nama_aktor": "Jordi Caballero",
+            "gender": 2,
+            "peran": "Pirate (uncredited)",
+            "urutan": 66,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 74666,
+            "nama_aktor": "Paul Gagné",
+            "gender": 0,
+            "peran": "Sailor (uncredited)",
+            "urutan": 67,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1146942,
+            "nama_aktor": "Joe Grisaffi",
+            "gender": 0,
+            "peran": "Marine (uncredited)",
+            "urutan": 68,
+            "foto_url": null
+        },
+        {
+            "id_film": 22,
+            "id_tmdb": 1269613,
+            "nama_aktor": "James McAuley",
+            "gender": 0,
+            "peran": "Barbossa's Crew (uncredited)",
+            "urutan": 69,
+            "foto_url": null
+        }
+    ]
+}

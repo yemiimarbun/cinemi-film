@@ -1,0 +1,169 @@
+{
+    "updated_at": "2026-12-18T04:58:44+00:00",
+    "id_film": 157,
+    "total_cast": 18,
+    "cast": [
+        {
+            "id_film": 157,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "Admiral James T. Kirk",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1749,
+            "nama_aktor": "Leonard Nimoy",
+            "gender": 2,
+            "peran": "Capt. Spock\/Elevator Voice",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1750,
+            "nama_aktor": "DeForest Kelley",
+            "gender": 0,
+            "peran": "Dr. Leonard McCoy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1752,
+            "nama_aktor": "George Takei",
+            "gender": 0,
+            "peran": "Hikaru Sulu",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Pavel Chekov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1753,
+            "nama_aktor": "Nichelle Nichols",
+            "gender": 1,
+            "peran": "Cmdr. Uhura",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1795,
+            "nama_aktor": "Merritt Butrick",
+            "gender": 2,
+            "peran": "Dr. David Marcus",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1062,
+            "nama_aktor": "Christopher Lloyd",
+            "gender": 2,
+            "peran": "Cmdr. Kruge",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1819,
+            "nama_aktor": "Robin Curtis",
+            "gender": 1,
+            "peran": "Lt. Saavik",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1820,
+            "nama_aktor": "Mark Lenard",
+            "gender": 2,
+            "peran": "Ambassador Sarek",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1829,
+            "nama_aktor": "Carl Steven",
+            "gender": 2,
+            "peran": "Spock...Age 9",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1830,
+            "nama_aktor": "Vadia Potenza",
+            "gender": 0,
+            "peran": "Spock...Age 13",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1831,
+            "nama_aktor": "Stephen Manley",
+            "gender": 2,
+            "peran": "Spock...Age 17",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 1832,
+            "nama_aktor": "Joe W. Davis",
+            "gender": 0,
+            "peran": "Spock at age 25",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 3362,
+            "nama_aktor": "Judith Anderson",
+            "gender": 1,
+            "peran": "Vulcan High Priestess",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 15860,
+            "nama_aktor": "Miguel Ferrer",
+            "gender": 2,
+            "peran": "First Officer",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 157,
+            "id_tmdb": 65568,
+            "nama_aktor": "James Sikking",
+            "gender": 0,
+            "peran": "Captain Styles",
+            "urutan": 17,
+            "foto_url": null
+        }
+    ]
+}

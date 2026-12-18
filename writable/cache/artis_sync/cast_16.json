@@ -1,0 +1,268 @@
+{
+    "updated_at": "2026-12-18T04:58:27+00:00",
+    "id_film": 16,
+    "total_cast": 29,
+    "cast": [
+        {
+            "id_film": 16,
+            "id_tmdb": 47,
+            "nama_aktor": "Björk",
+            "gender": 1,
+            "peran": "Selma Jezkova",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 50,
+            "nama_aktor": "Catherine Deneuve",
+            "gender": 1,
+            "peran": "Kathy",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 52,
+            "nama_aktor": "David Morse",
+            "gender": 2,
+            "peran": "Bill Houston",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 53,
+            "nama_aktor": "Peter Stormare",
+            "gender": 2,
+            "peran": "Jeff",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6748,
+            "nama_aktor": "Joel Grey",
+            "gender": 2,
+            "peran": "Oldrich Novy",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 2617,
+            "nama_aktor": "Cara Seymour",
+            "gender": 1,
+            "peran": "Linda Houston",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6749,
+            "nama_aktor": "Vladica Kostic",
+            "gender": 0,
+            "peran": "Gene Jezkova",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1642,
+            "nama_aktor": "Jean-Marc Barr",
+            "gender": 2,
+            "peran": "Norman",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6750,
+            "nama_aktor": "Vincent Paterson",
+            "gender": 0,
+            "peran": "Samuel",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6751,
+            "nama_aktor": "Siobhan Fallon",
+            "gender": 1,
+            "peran": "Brenda",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6752,
+            "nama_aktor": "Zeljko Ivanek",
+            "gender": 2,
+            "peran": "District Attorney",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1646,
+            "nama_aktor": "Udo Kier",
+            "gender": 2,
+            "peran": "Dr. Porkorny",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6121,
+            "nama_aktor": "Jens Albinus",
+            "gender": 2,
+            "peran": "Morty",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6753,
+            "nama_aktor": "Reathel Bean",
+            "gender": 0,
+            "peran": "Judge",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6754,
+            "nama_aktor": "Mette Berggreen",
+            "gender": 0,
+            "peran": "Receptionist",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6755,
+            "nama_aktor": "Lars Michael Dinesen",
+            "gender": 0,
+            "peran": "Defense Attorney",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6756,
+            "nama_aktor": "Katrine Falkenberg",
+            "gender": 1,
+            "peran": "Suzan",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6757,
+            "nama_aktor": "Michael Flessas",
+            "gender": 0,
+            "peran": "Angry Man",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6758,
+            "nama_aktor": "John Randolph Jones",
+            "gender": 2,
+            "peran": "Detective",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1640,
+            "nama_aktor": "Stellan Skarsgård",
+            "gender": 2,
+            "peran": "Doctor",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 4458,
+            "nama_aktor": "Paprika Steen",
+            "gender": 0,
+            "peran": "Woman on Night Shift",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1439629,
+            "nama_aktor": "Noah Lazarus",
+            "gender": 0,
+            "peran": "Officer of the Court \/ Dancer",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 6135,
+            "nama_aktor": "John Martinus",
+            "gender": 2,
+            "peran": "Chairman \/ Dancer",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1507755,
+            "nama_aktor": "Luke Reilly",
+            "gender": 0,
+            "peran": "New Defense Council",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1190848,
+            "nama_aktor": "Sean-Michael Smith",
+            "gender": 2,
+            "peran": "Person in Doorway",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1445063,
+            "nama_aktor": "Al Agami",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 148629,
+            "nama_aktor": "Anna Norberg",
+            "gender": 0,
+            "peran": "Dancer",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1151162,
+            "nama_aktor": "Troels Asmussen",
+            "gender": 0,
+            "peran": "Dancer (uncredited)",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 16,
+            "id_tmdb": 1335599,
+            "nama_aktor": "Caroline Sascha Cogez",
+            "gender": 0,
+            "peran": "Prison Guard - Serving Selma Jezkova's last meal (uncredited)",
+            "urutan": 28,
+            "foto_url": null
+        }
+    ]
+}

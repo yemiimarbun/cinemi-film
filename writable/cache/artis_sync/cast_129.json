@@ -1,0 +1,178 @@
+{
+    "updated_at": "2026-12-18T04:58:41+00:00",
+    "id_film": 129,
+    "total_cast": 19,
+    "cast": [
+        {
+            "id_film": 129,
+            "id_tmdb": 19587,
+            "nama_aktor": "Rumi Hiiragi",
+            "gender": 0,
+            "peran": "Chihiro (voice)",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19588,
+            "nama_aktor": "Miyu Irino",
+            "gender": 0,
+            "peran": "Haku (voice)",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19589,
+            "nama_aktor": "Mari Natsuki",
+            "gender": 1,
+            "peran": "Yubaba (voice)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19590,
+            "nama_aktor": "Takashi Naito",
+            "gender": 0,
+            "peran": "Chihiro's Father (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19591,
+            "nama_aktor": "Yasuko Sawaguchi",
+            "gender": 0,
+            "peran": "Chihiro's Mother (voice)",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19592,
+            "nama_aktor": "Tatsuya Gashûin",
+            "gender": 1,
+            "peran": "Aogaeru (voice)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 19594,
+            "nama_aktor": "Yumi Tamai",
+            "gender": 0,
+            "peran": "Lin (voice)",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 40450,
+            "nama_aktor": "Yo Oizumi",
+            "gender": 2,
+            "peran": "Bandai-gaeru (voice)",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 554423,
+            "nama_aktor": "Koba Hayashi",
+            "gender": 0,
+            "peran": "Kawa no Kami (voice)",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 20334,
+            "nama_aktor": "Tsunehiko Kamijô",
+            "gender": 2,
+            "peran": "Chichiyaku (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 544088,
+            "nama_aktor": "Takehiko Ono",
+            "gender": 2,
+            "peran": "Aniyaku (voice)",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 225730,
+            "nama_aktor": "Ryunosuke Kamiki",
+            "gender": 2,
+            "peran": "Bôh (voice)",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 119243,
+            "nama_aktor": "Bunta Sugawara",
+            "gender": 0,
+            "peran": "Kamajî (voice)",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 554612,
+            "nama_aktor": "Akio Nakamura",
+            "gender": 0,
+            "peran": "Kaonashi (voice)",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 1039220,
+            "nama_aktor": "Ken Yasuda",
+            "gender": 2,
+            "peran": "Oshirasama (voice)",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 1243817,
+            "nama_aktor": "Shirō Saitō",
+            "gender": 0,
+            "peran": "(voice)",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 1608518,
+            "nama_aktor": "Michiko Yamamoto",
+            "gender": 0,
+            "peran": "(voice)",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 554367,
+            "nama_aktor": "Kaori Yamagata",
+            "gender": 1,
+            "peran": "(voice)",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 129,
+            "id_tmdb": 1251804,
+            "nama_aktor": "Shigeyuki Totsugi",
+            "gender": 0,
+            "peran": "(voice)",
+            "urutan": 18,
+            "foto_url": null
+        }
+    ]
+}

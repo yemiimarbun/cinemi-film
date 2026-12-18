@@ -1,0 +1,250 @@
+{
+    "updated_at": "2026-12-18T04:58:36+00:00",
+    "id_film": 96,
+    "total_cast": 27,
+    "cast": [
+        {
+            "id_film": 96,
+            "id_tmdb": 776,
+            "nama_aktor": "Eddie Murphy",
+            "gender": 2,
+            "peran": "Det. Axel Foley",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/5f\/Eddie_Murphy_by_David_Shankbone.jpg\/500px-Eddie_Murphy_by_David_Shankbone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 777,
+            "nama_aktor": "Judge Reinhold",
+            "gender": 2,
+            "peran": "Det. William 'Billy' Rosewood",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 778,
+            "nama_aktor": "John Ashton",
+            "gender": 2,
+            "peran": "Det. Sgt. John Taggart",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 780,
+            "nama_aktor": "Ronny Cox",
+            "gender": 2,
+            "peran": "Capt.\/Chief Andrew Bogomil",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 781,
+            "nama_aktor": "Paul Reiser",
+            "gender": 2,
+            "peran": "Det. Jeffrey Friedman",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 787,
+            "nama_aktor": "Gilbert R. Hill",
+            "gender": 2,
+            "peran": "Insp. Douglas Todd",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 921,
+            "nama_aktor": "Brigitte Nielsen",
+            "gender": 1,
+            "peran": "Karla Fry",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 923,
+            "nama_aktor": "Dean Stockwell",
+            "gender": 2,
+            "peran": "Charles 'Chip' Cain",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 920,
+            "nama_aktor": "Jürgen Prochnow",
+            "gender": 2,
+            "peran": "Maxwell Dent",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 922,
+            "nama_aktor": "Allen Garfield",
+            "gender": 2,
+            "peran": "Police Chief Harold Lutz",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 925,
+            "nama_aktor": "Paul Guilfoyle",
+            "gender": 2,
+            "peran": "Nikos Thomopolis",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 25626,
+            "nama_aktor": "Robert Ridgely",
+            "gender": 2,
+            "peran": "Mayor Egan",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 2632,
+            "nama_aktor": "Chris Rock",
+            "gender": 2,
+            "peran": "Playboy Mansion Valet",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 15832,
+            "nama_aktor": "Gilbert Gottfried",
+            "gender": 2,
+            "peran": "Sidney Bernstein",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 101279,
+            "nama_aktor": "Brian O'Connor",
+            "gender": 0,
+            "peran": "Biddle",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 1590786,
+            "nama_aktor": "Alice Adair",
+            "gender": 0,
+            "peran": "Jan Bogomil",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 87479,
+            "nama_aktor": "Eugene Butler",
+            "gender": 2,
+            "peran": "May",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 95428,
+            "nama_aktor": "Peggy McIntaggart",
+            "gender": 0,
+            "peran": "Stripper",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 1379424,
+            "nama_aktor": "Darryl Henriques",
+            "gender": 2,
+            "peran": "Maitre d' at 385",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 8396,
+            "nama_aktor": "Tom Lister Jr.",
+            "gender": 2,
+            "peran": "Orvis",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 928,
+            "nama_aktor": "Rebecca Ferratti",
+            "gender": 0,
+            "peran": "Playboy Playmate",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 175055,
+            "nama_aktor": "Kymberly Herrin",
+            "gender": 1,
+            "peran": "Playboy Playmate",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 31309,
+            "nama_aktor": "Hugh M. Hefner",
+            "gender": 2,
+            "peran": "Himself",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 1416801,
+            "nama_aktor": "Carrie Leigh",
+            "gender": 0,
+            "peran": "Herself",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 106798,
+            "nama_aktor": "Teal Roberts",
+            "gender": 0,
+            "peran": "Stripper",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 926,
+            "nama_aktor": "Ola Ray",
+            "gender": 1,
+            "peran": "Playboy Playmate",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 96,
+            "id_tmdb": 122076,
+            "nama_aktor": "Kopi Sotiropulos",
+            "gender": 0,
+            "peran": "Barkeep",
+            "urutan": 26,
+            "foto_url": null
+        }
+    ]
+}

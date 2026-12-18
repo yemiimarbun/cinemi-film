@@ -1,0 +1,133 @@
+{
+    "updated_at": "2026-12-18T04:58:51+00:00",
+    "id_film": 199,
+    "total_cast": 14,
+    "cast": [
+        {
+            "id_film": 199,
+            "id_tmdb": 2387,
+            "nama_aktor": "Patrick Stewart",
+            "gender": 2,
+            "peran": "Captain Jean-Luc Picard",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2388,
+            "nama_aktor": "Jonathan Frakes",
+            "gender": 2,
+            "peran": "Commander William T. Riker",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 1213786,
+            "nama_aktor": "Brent Spiner",
+            "gender": 2,
+            "peran": "Lt. Commander Data",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2390,
+            "nama_aktor": "LeVar Burton",
+            "gender": 2,
+            "peran": "Commander Geordi La Forge",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2391,
+            "nama_aktor": "Michael Dorn",
+            "gender": 2,
+            "peran": "Lieutenant Commander Worf",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2392,
+            "nama_aktor": "Gates McFadden",
+            "gender": 1,
+            "peran": "Commander Beverly Crusher",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2393,
+            "nama_aktor": "Marina Sirtis",
+            "gender": 1,
+            "peran": "Counselor Deanna Troi",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2505,
+            "nama_aktor": "James Cromwell",
+            "gender": 2,
+            "peran": "Dr. Zefram Cochrane",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 1981,
+            "nama_aktor": "Alfre Woodard",
+            "gender": 1,
+            "peran": "Lily Sloane",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2506,
+            "nama_aktor": "Alice Krige",
+            "gender": 1,
+            "peran": "Borg Queen",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 2203,
+            "nama_aktor": "Neal McDonough",
+            "gender": 2,
+            "peran": "Lieutenant Hawk",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 28248,
+            "nama_aktor": "Dwight Schultz",
+            "gender": 2,
+            "peran": "Lt. Barclay",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 1368723,
+            "nama_aktor": "Cameron Oppenheimer",
+            "gender": 0,
+            "peran": "Ensign Kellogg",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 199,
+            "id_tmdb": 16180,
+            "nama_aktor": "Robert Picardo",
+            "gender": 2,
+            "peran": "Enterprise EMH",
+            "urutan": 13,
+            "foto_url": null
+        }
+    ]
+}

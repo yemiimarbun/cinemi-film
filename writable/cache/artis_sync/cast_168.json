@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:46+00:00",
+    "id_film": 168,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 168,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "Admiral\/Captain James T. Kirk",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1749,
+            "nama_aktor": "Leonard Nimoy",
+            "gender": 2,
+            "peran": "Captain Spock",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1750,
+            "nama_aktor": "DeForest Kelley",
+            "gender": 0,
+            "peran": "Dr. Leonard McCoy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1752,
+            "nama_aktor": "George Takei",
+            "gender": 0,
+            "peran": "Cmdr. Hikaru Sulu",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Cmdr. Pavel Chekov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1753,
+            "nama_aktor": "Nichelle Nichols",
+            "gender": 1,
+            "peran": "Cmdr. Uhura",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 2021,
+            "nama_aktor": "Jane Wyatt",
+            "gender": 1,
+            "peran": "Amanda",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 2022,
+            "nama_aktor": "Catherine Hicks",
+            "gender": 1,
+            "peran": "Dr. Gillian Taylor",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1820,
+            "nama_aktor": "Mark Lenard",
+            "gender": 2,
+            "peran": "Ambassador Sarek",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1819,
+            "nama_aktor": "Robin Curtis",
+            "gender": 1,
+            "peran": "Lt. Saavik",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 2647,
+            "nama_aktor": "Robert Ellenstein",
+            "gender": 2,
+            "peran": "Federation Council President",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 24046,
+            "nama_aktor": "John Schuck",
+            "gender": 2,
+            "peran": "Klingon Ambassador",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 2112,
+            "nama_aktor": "Brock Peters",
+            "gender": 2,
+            "peran": "Admiral Cartwright",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 168,
+            "id_tmdb": 1219391,
+            "nama_aktor": "Michael Snyder",
+            "gender": 0,
+            "peran": "Starfleet Communications Officer",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,115 @@
+{
+    "updated_at": "2026-12-18T04:58:28+00:00",
+    "id_film": 20,
+    "total_cast": 12,
+    "cast": [
+        {
+            "id_film": 20,
+            "id_tmdb": 98,
+            "nama_aktor": "Sarah Polley",
+            "gender": 1,
+            "peran": "Ann",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 99,
+            "nama_aktor": "Amanda Plummer",
+            "gender": 1,
+            "peran": "Laurie",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 100,
+            "nama_aktor": "Scott Speedman",
+            "gender": 2,
+            "peran": "Don",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 101,
+            "nama_aktor": "Leonor Watling",
+            "gender": 1,
+            "peran": "Neighbor Ann",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 102,
+            "nama_aktor": "Deborah Harry",
+            "gender": 1,
+            "peran": "Ann's Mother",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 103,
+            "nama_aktor": "Mark Ruffalo",
+            "gender": 2,
+            "peran": "Lee",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/11\/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg\/500px-Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 2319,
+            "nama_aktor": "Maria de Medeiros",
+            "gender": 1,
+            "peran": "Hairdresser",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 2320,
+            "nama_aktor": "Julian Richings",
+            "gender": 2,
+            "peran": "Dr. Thompson",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 2321,
+            "nama_aktor": "Jessica Amlee",
+            "gender": 1,
+            "peran": "Penny",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 2322,
+            "nama_aktor": "Kenya Jo Kennedy",
+            "gender": 0,
+            "peran": "Patsy",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 2323,
+            "nama_aktor": "Camille Martinez",
+            "gender": 0,
+            "peran": "Camille Martínez",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 20,
+            "id_tmdb": 658,
+            "nama_aktor": "Alfred Molina",
+            "gender": 2,
+            "peran": "Ann's Father",
+            "urutan": 11,
+            "foto_url": null
+        }
+    ]
+}

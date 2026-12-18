@@ -1,0 +1,268 @@
+{
+    "updated_at": "2026-12-18T04:58:41+00:00",
+    "id_film": 122,
+    "total_cast": 29,
+    "cast": [
+        {
+            "id_film": 122,
+            "id_tmdb": 109,
+            "nama_aktor": "Elijah Wood",
+            "gender": 2,
+            "peran": "Frodo Baggins",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1327,
+            "nama_aktor": "Ian McKellen",
+            "gender": 2,
+            "peran": "Gandalf the White",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 110,
+            "nama_aktor": "Viggo Mortensen",
+            "gender": 2,
+            "peran": "Aragorn",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 882,
+            "nama_aktor": "Liv Tyler",
+            "gender": 1,
+            "peran": "Arwen Evenstar",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 114,
+            "nama_aktor": "Orlando Bloom",
+            "gender": 2,
+            "peran": "Legolas",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 655,
+            "nama_aktor": "John Rhys-Davies",
+            "gender": 2,
+            "peran": "Gimli & Treebeard (Voice)",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1328,
+            "nama_aktor": "Sean Astin",
+            "gender": 2,
+            "peran": "Sam Gamgee",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1329,
+            "nama_aktor": "Billy Boyd",
+            "gender": 2,
+            "peran": "Peregrin 'Pippin' Took",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1330,
+            "nama_aktor": "Dominic Monaghan",
+            "gender": 2,
+            "peran": "Meriadoc 'Merry' Brandybuck",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1333,
+            "nama_aktor": "Andy Serkis",
+            "gender": 2,
+            "peran": "Gollum",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1331,
+            "nama_aktor": "Hugo Weaving",
+            "gender": 2,
+            "peran": "Elrond",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 65,
+            "nama_aktor": "Ian Holm",
+            "gender": 2,
+            "peran": "Bilbo Baggins",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1369,
+            "nama_aktor": "Bernard Hill",
+            "gender": 2,
+            "peran": "Théoden, King of Rohan",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 502,
+            "nama_aktor": "Miranda Otto",
+            "gender": 1,
+            "peran": "Éowyn",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1371,
+            "nama_aktor": "David Wenham",
+            "gender": 2,
+            "peran": "Faramir",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1372,
+            "nama_aktor": "Karl Urban",
+            "gender": 2,
+            "peran": "Éomer",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1381,
+            "nama_aktor": "John Noble",
+            "gender": 0,
+            "peran": "Denethor",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 112,
+            "nama_aktor": "Cate Blanchett",
+            "gender": 1,
+            "peran": "Galadriel",
+            "urutan": 17,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/2\/2a\/Cate_Blanchett-63298_%28cropped_2%29.jpg\/500px-Cate_Blanchett-63298_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1365,
+            "nama_aktor": "Lawrence Makoare",
+            "gender": 0,
+            "peran": "Gothmog & Witchking of Angmar",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1382,
+            "nama_aktor": "Paul Norell",
+            "gender": 0,
+            "peran": "King of the Dead",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1383,
+            "nama_aktor": "Thomas Robins",
+            "gender": 0,
+            "peran": "Deagol",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 965278,
+            "nama_aktor": "Sarah McLeod",
+            "gender": 1,
+            "peran": "Rosie Cotton",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 48,
+            "nama_aktor": "Sean Bean",
+            "gender": 2,
+            "peran": "Boromir",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 20982,
+            "nama_aktor": "Marton Csokas",
+            "gender": 2,
+            "peran": "Celeborn",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 113,
+            "nama_aktor": "Christopher Lee",
+            "gender": 2,
+            "peran": "saruman",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 9383,
+            "nama_aktor": "David Aston",
+            "gender": 0,
+            "peran": "Gondorian Soldier 3",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 1668317,
+            "nama_aktor": "Sadwyn Brophy",
+            "gender": 0,
+            "peran": "Damrod",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 186469,
+            "nama_aktor": "Alistair Browning",
+            "gender": 0,
+            "peran": "Damrod",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 122,
+            "id_tmdb": 75256,
+            "nama_aktor": "Ian Hughes",
+            "gender": 2,
+            "peran": "Irolas",
+            "urutan": 28,
+            "foto_url": null
+        }
+    ]
+}

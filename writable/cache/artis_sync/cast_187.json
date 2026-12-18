@@ -1,0 +1,475 @@
+{
+    "updated_at": "2026-12-18T04:58:50+00:00",
+    "id_film": 187,
+    "total_cast": 52,
+    "cast": [
+        {
+            "id_film": 187,
+            "id_tmdb": 56731,
+            "nama_aktor": "Jessica Alba",
+            "gender": 1,
+            "peran": "Nancy Callahan",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 6278,
+            "nama_aktor": "Devon Aoki",
+            "gender": 1,
+            "peran": "Miho",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2296,
+            "nama_aktor": "Clive Owen",
+            "gender": 2,
+            "peran": "Dwight McCarthy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 5916,
+            "nama_aktor": "Rosario Dawson",
+            "gender": 1,
+            "peran": "Gail",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2295,
+            "nama_aktor": "Mickey Rourke",
+            "gender": 2,
+            "peran": "Marv",
+            "urutan": 4,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/30\/Mickey_Rourke_10_December_2010_%28cropped%29.jpeg\/500px-Mickey_Rourke_10_December_2010_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 62,
+            "nama_aktor": "Bruce Willis",
+            "gender": 2,
+            "peran": "Det. John Hartigan",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c4\/Bruce_Willis_by_Gage_Skidmore_3.jpg\/500px-Bruce_Willis_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1121,
+            "nama_aktor": "Benicio del Toro",
+            "gender": 2,
+            "peran": "Det. Lt. Jack \"Jackie Boy\" Rafferty",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 61981,
+            "nama_aktor": "Michael Clarke Duncan",
+            "gender": 2,
+            "peran": "Manute",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 6279,
+            "nama_aktor": "Alexis Bledel",
+            "gender": 1,
+            "peran": "Becky",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 17832,
+            "nama_aktor": "Carla Gugino",
+            "gender": 1,
+            "peran": "Lucille",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2299,
+            "nama_aktor": "Josh Hartnett",
+            "gender": 2,
+            "peran": "The Salesman",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 6280,
+            "nama_aktor": "Powers Boothe",
+            "gender": 2,
+            "peran": "Senator Roark",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 585,
+            "nama_aktor": "Rutger Hauer",
+            "gender": 2,
+            "peran": "Cardinal Patrick Henry Roark",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 5915,
+            "nama_aktor": "Jaime King",
+            "gender": 1,
+            "peran": "Goldie\/Wendy",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 147,
+            "nama_aktor": "Michael Madsen",
+            "gender": 2,
+            "peran": "Bob",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 328,
+            "nama_aktor": "Brittany Murphy",
+            "gender": 1,
+            "peran": "Shellie",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 6408,
+            "nama_aktor": "Nick Stahl",
+            "gender": 2,
+            "peran": "Roark Jr.\/The Yellow Bastard",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 109,
+            "nama_aktor": "Elijah Wood",
+            "gender": 2,
+            "peran": "Kevin",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 8693,
+            "nama_aktor": "Jude Ciccolella",
+            "gender": 2,
+            "peran": "Liebowitz",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 23285,
+            "nama_aktor": "Jeffrey J. Dashnaw",
+            "gender": 2,
+            "peran": "Motorcycle Cop",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 977061,
+            "nama_aktor": "Jesse De Luna",
+            "gender": 2,
+            "peran": "Corporal Rivera",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 20496,
+            "nama_aktor": "Jason Douglas",
+            "gender": 0,
+            "peran": "Hitman",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2478,
+            "nama_aktor": "Tommy Flanagan",
+            "gender": 2,
+            "peran": "Brian",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 123532,
+            "nama_aktor": "Rick Gomez",
+            "gender": 2,
+            "peran": "Douglas Klump",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 134015,
+            "nama_aktor": "David H. Hickey",
+            "gender": 2,
+            "peran": "Juicer",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1358928,
+            "nama_aktor": "Greg Ingram",
+            "gender": 2,
+            "peran": "Bouncer",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 18070,
+            "nama_aktor": "Nicky Katt",
+            "gender": 2,
+            "peran": "Stuka",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 717568,
+            "nama_aktor": "Helen Kirk",
+            "gender": 0,
+            "peran": "Maeve",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1224272,
+            "nama_aktor": "John McLeod",
+            "gender": 0,
+            "peran": "Mercenary",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1075540,
+            "nama_aktor": "Lisa Marie Newmyer",
+            "gender": 1,
+            "peran": "Tammy",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 96004,
+            "nama_aktor": "Tommy Nix",
+            "gender": 0,
+            "peran": "Weevil",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 17039,
+            "nama_aktor": "Nick Offerman",
+            "gender": 2,
+            "peran": "Burt Shlubb",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 994259,
+            "nama_aktor": "Marco Perella",
+            "gender": 2,
+            "peran": "Skinny Dude",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 215887,
+            "nama_aktor": "Randal Reeder",
+            "gender": 2,
+            "peran": "Man w\/ Hitman",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1372211,
+            "nama_aktor": "Jeff Schwan",
+            "gender": 2,
+            "peran": "Louie",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 6407,
+            "nama_aktor": "Marley Shelton",
+            "gender": 1,
+            "peran": "The Customer",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2293,
+            "nama_aktor": "Frank Miller",
+            "gender": 2,
+            "peran": "Priest",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 568605,
+            "nama_aktor": "Korey Simeone",
+            "gender": 2,
+            "peran": "Priest #2",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1133460,
+            "nama_aktor": "Paul T. Taylor",
+            "gender": 0,
+            "peran": "Assistant DA",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1401151,
+            "nama_aktor": "Rico Torres",
+            "gender": 2,
+            "peran": "Cop #2",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 2139,
+            "nama_aktor": "Makenzie Vega Norfolk",
+            "gender": 1,
+            "peran": "Nancy (11 Years)",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 91612,
+            "nama_aktor": "Arie Verveen",
+            "gender": 2,
+            "peran": "Murphy",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 3133,
+            "nama_aktor": "Patricia Vonne",
+            "gender": 1,
+            "peran": "Dallas",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 61847,
+            "nama_aktor": "Ethan Maniquis",
+            "gender": 0,
+            "peran": "Bozo #1",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 59456,
+            "nama_aktor": "Ken Thomas",
+            "gender": 2,
+            "peran": "Bozo #2",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 139235,
+            "nama_aktor": "Chris Warner",
+            "gender": 2,
+            "peran": "Bozo #3",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 964848,
+            "nama_aktor": "Ethan Rains",
+            "gender": 2,
+            "peran": "Bozo #4",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1883083,
+            "nama_aktor": "Cara D. Briggs",
+            "gender": 1,
+            "peran": "Hearing Panel Person",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1883091,
+            "nama_aktor": "Christina Frankenfield",
+            "gender": 0,
+            "peran": "Judge",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1883093,
+            "nama_aktor": "Evelyn Hurley",
+            "gender": 0,
+            "peran": "Josie",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 1883096,
+            "nama_aktor": "Jason McDonald",
+            "gender": 0,
+            "peran": "Ronnie",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 187,
+            "id_tmdb": 171538,
+            "nama_aktor": "Clark Middleton",
+            "gender": 2,
+            "peran": "Schutz",
+            "urutan": 51,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,241 @@
+{
+    "updated_at": "2026-12-18T04:58:40+00:00",
+    "id_film": 120,
+    "total_cast": 26,
+    "cast": [
+        {
+            "id_film": 120,
+            "id_tmdb": 109,
+            "nama_aktor": "Elijah Wood",
+            "gender": 2,
+            "peran": "Frodo Baggins",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1327,
+            "nama_aktor": "Ian McKellen",
+            "gender": 2,
+            "peran": "Gandalf the Grey",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 112,
+            "nama_aktor": "Cate Blanchett",
+            "gender": 1,
+            "peran": "Galadriel",
+            "urutan": 2,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/2\/2a\/Cate_Blanchett-63298_%28cropped_2%29.jpg\/500px-Cate_Blanchett-63298_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 114,
+            "nama_aktor": "Orlando Bloom",
+            "gender": 2,
+            "peran": "Legolas",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 48,
+            "nama_aktor": "Sean Bean",
+            "gender": 2,
+            "peran": "Boromir",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 110,
+            "nama_aktor": "Viggo Mortensen",
+            "gender": 2,
+            "peran": "Aragorn",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1331,
+            "nama_aktor": "Hugo Weaving",
+            "gender": 2,
+            "peran": "Elrond",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 882,
+            "nama_aktor": "Liv Tyler",
+            "gender": 1,
+            "peran": "Arwen Evenstar",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 655,
+            "nama_aktor": "John Rhys-Davies",
+            "gender": 2,
+            "peran": "Gimli",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 113,
+            "nama_aktor": "Christopher Lee",
+            "gender": 2,
+            "peran": "Saruman",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1329,
+            "nama_aktor": "Billy Boyd",
+            "gender": 2,
+            "peran": "Peregrin 'Pippin' Took",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1330,
+            "nama_aktor": "Dominic Monaghan",
+            "gender": 2,
+            "peran": "Meriadoc 'Merry' Brandybuck",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1328,
+            "nama_aktor": "Sean Astin",
+            "gender": 2,
+            "peran": "Samwise 'Sam' Gamgee",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1333,
+            "nama_aktor": "Andy Serkis",
+            "gender": 2,
+            "peran": "Gollum",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 65,
+            "nama_aktor": "Ian Holm",
+            "gender": 2,
+            "peran": "Bilbo Baggins",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1332,
+            "nama_aktor": "Craig Parker",
+            "gender": 2,
+            "peran": "Haldir",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1365,
+            "nama_aktor": "Lawrence Makoare",
+            "gender": 0,
+            "peran": "Lurtz",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1366,
+            "nama_aktor": "Sala Baker",
+            "gender": 2,
+            "peran": "Sauron",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 965278,
+            "nama_aktor": "Sarah McLeod",
+            "gender": 1,
+            "peran": "Rose 'Rosie' Cotton",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 20982,
+            "nama_aktor": "Marton Csokas",
+            "gender": 2,
+            "peran": "Celeborn",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1367,
+            "nama_aktor": "Alan Howard",
+            "gender": 2,
+            "peran": "Voice of the Ring (voice)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 585902,
+            "nama_aktor": "Noel Appleby",
+            "gender": 0,
+            "peran": "Everard Proudfoot",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1201328,
+            "nama_aktor": "Megan Edwards",
+            "gender": 0,
+            "peran": "Mrs. Proudfoot",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1590834,
+            "nama_aktor": "Michael Elsworth",
+            "gender": 2,
+            "peran": "Gondorian Archivist",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1217771,
+            "nama_aktor": "Mark Ferguson",
+            "gender": 2,
+            "peran": "Gil-galad",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 120,
+            "id_tmdb": 1590835,
+            "nama_aktor": "Brent McIntyre",
+            "gender": 0,
+            "peran": "Witch-king",
+            "urutan": 25,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,169 @@
+{
+    "updated_at": "2026-12-18T04:58:36+00:00",
+    "id_film": 90,
+    "total_cast": 18,
+    "cast": [
+        {
+            "id_film": 90,
+            "id_tmdb": 776,
+            "nama_aktor": "Eddie Murphy",
+            "gender": 2,
+            "peran": "Det. Axel Foley",
+            "urutan": 0,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/5f\/Eddie_Murphy_by_David_Shankbone.jpg\/500px-Eddie_Murphy_by_David_Shankbone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 777,
+            "nama_aktor": "Judge Reinhold",
+            "gender": 2,
+            "peran": "Det. William 'Billy' Rosewood",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 778,
+            "nama_aktor": "John Ashton",
+            "gender": 2,
+            "peran": "Det. Sgt. John Taggart",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 780,
+            "nama_aktor": "Ronny Cox",
+            "gender": 2,
+            "peran": "Lt. Andrew Bogomil",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 781,
+            "nama_aktor": "Paul Reiser",
+            "gender": 2,
+            "peran": "Jeffrey",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 787,
+            "nama_aktor": "Gilbert R. Hill",
+            "gender": 2,
+            "peran": "Insp. Douglas Todd",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 779,
+            "nama_aktor": "Lisa Eilbacher",
+            "gender": 1,
+            "peran": "Jeannette 'Jenny' Summers",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 782,
+            "nama_aktor": "Steven Berkoff",
+            "gender": 2,
+            "peran": "Victor Maitland",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 785,
+            "nama_aktor": "James Russo",
+            "gender": 2,
+            "peran": "Mikey Tandino",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 783,
+            "nama_aktor": "Jonathan Banks",
+            "gender": 2,
+            "peran": "Zack, Maitland's Thug",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 786,
+            "nama_aktor": "Stephen Elliott",
+            "gender": 2,
+            "peran": "Police Chief Hubbard",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 4689,
+            "nama_aktor": "Bronson Pinchot",
+            "gender": 2,
+            "peran": "Serge",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 790,
+            "nama_aktor": "Michael Champion",
+            "gender": 2,
+            "peran": "Casey",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 59221,
+            "nama_aktor": "Michael Gregory",
+            "gender": 2,
+            "peran": "Hotel Manager",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 1539,
+            "nama_aktor": "Rick Overton",
+            "gender": 2,
+            "peran": "Bonded Warehouse Night Supervisor",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 22675,
+            "nama_aktor": "Damon Wayans",
+            "gender": 2,
+            "peran": "Banana Man",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 788,
+            "nama_aktor": "Art Kimbro",
+            "gender": 0,
+            "peran": "Det. Foster",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 90,
+            "id_tmdb": 789,
+            "nama_aktor": "Joel Bailey",
+            "gender": 0,
+            "peran": "Det. McCabe",
+            "urutan": 17,
+            "foto_url": null
+        }
+    ]
+}

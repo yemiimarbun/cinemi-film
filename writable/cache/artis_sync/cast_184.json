@@ -1,0 +1,295 @@
+{
+    "updated_at": "2026-12-18T04:58:49+00:00",
+    "id_film": 184,
+    "total_cast": 32,
+    "cast": [
+        {
+            "id_film": 184,
+            "id_tmdb": 2230,
+            "nama_aktor": "Pam Grier",
+            "gender": 1,
+            "peran": "Jackie Brown",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 2231,
+            "nama_aktor": "Samuel L. Jackson",
+            "gender": 2,
+            "peran": "Ordell Robbie",
+            "urutan": 1,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/2\/29\/SamuelLJackson.jpg\/500px-SamuelLJackson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 5694,
+            "nama_aktor": "Robert Forster",
+            "gender": 2,
+            "peran": "Max Cherry",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 2233,
+            "nama_aktor": "Bridget Fonda",
+            "gender": 1,
+            "peran": "Melanie Ralston",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 2232,
+            "nama_aktor": "Michael Keaton",
+            "gender": 2,
+            "peran": "Ray Nicolette",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 380,
+            "nama_aktor": "Robert De Niro",
+            "gender": 2,
+            "peran": "Louis Gara",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c1\/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg\/500px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 2234,
+            "nama_aktor": "Michael Bowen",
+            "gender": 2,
+            "peran": "Mark Dargus",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 66,
+            "nama_aktor": "Chris Tucker",
+            "gender": 2,
+            "peran": "Beaumont Livingston",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 64908,
+            "nama_aktor": "Lisa Gay Hamilton",
+            "gender": 0,
+            "peran": "Sheronda",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 8396,
+            "nama_aktor": "Tom Lister Jr.",
+            "gender": 2,
+            "peran": "Winston",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 5695,
+            "nama_aktor": "Sid Haig",
+            "gender": 2,
+            "peran": "Judge",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 35545,
+            "nama_aktor": "Aimee Graham",
+            "gender": 1,
+            "peran": "Amy, Billingsley Sales Girl",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 97260,
+            "nama_aktor": "Tangie Ambrose",
+            "gender": 0,
+            "peran": "Billingsley Sales Girl #2",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 534301,
+            "nama_aktor": "T'Keyah Crystal Keymah",
+            "gender": 1,
+            "peran": "Raynelle, Ordell's Junkie Friend",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265427,
+            "nama_aktor": "Vanessia Valentino",
+            "gender": 0,
+            "peran": "Cabo Flight Attendant",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1214957,
+            "nama_aktor": "Diana Uribe",
+            "gender": 0,
+            "peran": "Anita Lopez",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265429,
+            "nama_aktor": "Elizabeth McInerney",
+            "gender": 1,
+            "peran": "Bartender at Sam's",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265430,
+            "nama_aktor": "Colleen Mayne",
+            "gender": 0,
+            "peran": "Girl at Security Gate",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 11807,
+            "nama_aktor": "Laura Lovelace",
+            "gender": 0,
+            "peran": "Steakhouse Waitress",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 106886,
+            "nama_aktor": "Christine Lydon",
+            "gender": 0,
+            "peran": "Tec-9 Sidney - Chicks Who Love Guns",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265431,
+            "nama_aktor": "Julia Ervin",
+            "gender": 0,
+            "peran": "Steyr AUG Cindy - Chicks Who Love Guns",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265432,
+            "nama_aktor": "Juliet Long",
+            "gender": 0,
+            "peran": "AK-47 Gloria - Chicks Who Love Guns",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265433,
+            "nama_aktor": "Michelle Berube",
+            "gender": 0,
+            "peran": "Baretta 12S Brittany - Chicks Who Love Guns",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265435,
+            "nama_aktor": "Candice Briese",
+            "gender": 0,
+            "peran": "The Deputy",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265436,
+            "nama_aktor": "Gary Mann",
+            "gender": 0,
+            "peran": "The Deputy",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265437,
+            "nama_aktor": "Jeffrey Deedrick",
+            "gender": 0,
+            "peran": "The Sheriff",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265438,
+            "nama_aktor": "Roy Nesvold",
+            "gender": 0,
+            "peran": "The Sheriff",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1265439,
+            "nama_aktor": "Herbert Hans Wilmsen",
+            "gender": 0,
+            "peran": "The Sheriff",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1212688,
+            "nama_aktor": "Hattie Winston",
+            "gender": 0,
+            "peran": "Simone",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 106243,
+            "nama_aktor": "Mary Ann Schmidt",
+            "gender": 1,
+            "peran": "Flight Attendant (uncredited)",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1274297,
+            "nama_aktor": "Glendon Rich",
+            "gender": 2,
+            "peran": "Restaurant Regular (uncredited)",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 184,
+            "id_tmdb": 1219510,
+            "nama_aktor": "Ellis E. Williams",
+            "gender": 2,
+            "peran": "Cockatoo Bartender",
+            "urutan": 34,
+            "foto_url": null
+        }
+    ]
+}

@@ -1,0 +1,547 @@
+{
+    "updated_at": "2026-12-18T04:58:31+00:00",
+    "id_film": 62,
+    "total_cast": 60,
+    "cast": [
+        {
+            "id_film": 62,
+            "id_tmdb": 245,
+            "nama_aktor": "Keir Dullea",
+            "gender": 2,
+            "peran": "Dr. Dave Bowman",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 246,
+            "nama_aktor": "Gary Lockwood",
+            "gender": 2,
+            "peran": "Dr. Frank Poole",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 247,
+            "nama_aktor": "William Sylvester",
+            "gender": 2,
+            "peran": "Dr. Heywood R. Floyd",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 253,
+            "nama_aktor": "Douglas Rain",
+            "gender": 2,
+            "peran": "HAL 9000 (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 248,
+            "nama_aktor": "Daniel Richter",
+            "gender": 0,
+            "peran": "Moon-Watcher",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 249,
+            "nama_aktor": "Leonard Rossiter",
+            "gender": 2,
+            "peran": "Dr. Andrei Smyslov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 250,
+            "nama_aktor": "Margaret Tyzack",
+            "gender": 1,
+            "peran": "Elena",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 251,
+            "nama_aktor": "Robert Beatty",
+            "gender": 2,
+            "peran": "Dr. Ralph Halvorsen",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 252,
+            "nama_aktor": "Sean Sullivan",
+            "gender": 2,
+            "peran": "Dr. Bill Michaels",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 102573,
+            "nama_aktor": "Frank Miller",
+            "gender": 2,
+            "peran": "Mission Controller (voice)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 108277,
+            "nama_aktor": "Ed Bishop",
+            "gender": 0,
+            "peran": "Aries-1B Lunar Shuttle Captain",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 117540,
+            "nama_aktor": "Edwina Carroll",
+            "gender": 1,
+            "peran": "Aries-1B Stewardess",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 127363,
+            "nama_aktor": "Penny Brahms",
+            "gender": 0,
+            "peran": "Stewardess",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1102076,
+            "nama_aktor": "Heather Downham",
+            "gender": 0,
+            "peran": "Stewardess",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1819434,
+            "nama_aktor": "Maggie d'Abo",
+            "gender": 0,
+            "peran": "stewardess",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1819435,
+            "nama_aktor": "Chela Matthison",
+            "gender": 0,
+            "peran": "stewardess",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1819436,
+            "nama_aktor": "Judy Kiern",
+            "gender": 0,
+            "peran": "Voiceprint identification girl",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 93948,
+            "nama_aktor": "Alan Gifford",
+            "gender": 0,
+            "peran": "Poole's Father",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 107445,
+            "nama_aktor": "Ann Gillis",
+            "gender": 1,
+            "peran": "Poole's Mother",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 8645,
+            "nama_aktor": "Vivian Kubrick",
+            "gender": 1,
+            "peran": "Squirt - Floyd's Daughter (uncredited)",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330813,
+            "nama_aktor": "Kenneth Kendall",
+            "gender": 0,
+            "peran": "BBC-12 Announcer (uncredited)",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 24278,
+            "nama_aktor": "Bill Weston",
+            "gender": 2,
+            "peran": "Astronaut",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 948173,
+            "nama_aktor": "Glenn Beck",
+            "gender": 2,
+            "peran": "Astronaut",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330785,
+            "nama_aktor": "Mike Lovell",
+            "gender": 0,
+            "peran": "Astronaut",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330786,
+            "nama_aktor": "John Ashley",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330787,
+            "nama_aktor": "Jimmy Bell",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330788,
+            "nama_aktor": "David Charkham",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330789,
+            "nama_aktor": "Simon Davis",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330790,
+            "nama_aktor": "Jonathan Daw",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330791,
+            "nama_aktor": "Péter Delmár",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330792,
+            "nama_aktor": "Terry Duggan",
+            "gender": 0,
+            "peran": "Ape Attacked by Leopard",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330793,
+            "nama_aktor": "David Fleetwood",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330794,
+            "nama_aktor": "Danny Grover",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330795,
+            "nama_aktor": "Brian Hawley",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330796,
+            "nama_aktor": "David Hines",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330797,
+            "nama_aktor": "Tony Jackson",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330798,
+            "nama_aktor": "John Jordan",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330799,
+            "nama_aktor": "Scott MacKee",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330800,
+            "nama_aktor": "Laurence Marchant",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330801,
+            "nama_aktor": "Darryl Paes",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 39,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330802,
+            "nama_aktor": "Joe Refalo",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330803,
+            "nama_aktor": "Andy Wallace",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330804,
+            "nama_aktor": "Bob Wilyman",
+            "gender": 0,
+            "peran": "Ape",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330805,
+            "nama_aktor": "Richard Woods",
+            "gender": 0,
+            "peran": "Ape Killed by Moon-Watcher",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330806,
+            "nama_aktor": "Martin Amor",
+            "gender": 0,
+            "peran": "Interviewer (uncredited)",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330807,
+            "nama_aktor": "S. Newton Anderson",
+            "gender": 0,
+            "peran": "Young Man (uncredited)",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330808,
+            "nama_aktor": "Sheraton Blount",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330809,
+            "nama_aktor": "Ann Bormann",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330811,
+            "nama_aktor": "Julie Croft",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330812,
+            "nama_aktor": "Penny Francis",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330814,
+            "nama_aktor": "Marcella Markham",
+            "gender": 1,
+            "peran": "(uncredited)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330815,
+            "nama_aktor": "Irena Marr",
+            "gender": 0,
+            "peran": "Russian Scientist (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330816,
+            "nama_aktor": "Krystyna Marr",
+            "gender": 0,
+            "peran": "Russian Scientist (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330817,
+            "nama_aktor": "Kim Neil",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330818,
+            "nama_aktor": "Jane Pearl",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 54,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330819,
+            "nama_aktor": "Penny Pearl",
+            "gender": 0,
+            "peran": "(uncredited)",
+            "urutan": 55,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330820,
+            "nama_aktor": "Kevin Scott",
+            "gender": 0,
+            "peran": "Miller (uncredited)",
+            "urutan": 56,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1330821,
+            "nama_aktor": "John Swindells",
+            "gender": 2,
+            "peran": "TMA-1 Site Technician #1 (uncredited)",
+            "urutan": 57,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 184980,
+            "nama_aktor": "Burnell Tucker",
+            "gender": 0,
+            "peran": "TMA-1 Site Photographer (uncredited)",
+            "urutan": 58,
+            "foto_url": null
+        },
+        {
+            "id_film": 62,
+            "id_tmdb": 1208787,
+            "nama_aktor": "John Clifford",
+            "gender": 2,
+            "peran": "TMA-1 Site Technician #2 (uncredited)",
+            "urutan": 59,
+            "foto_url": null
+        }
+    ]
+}

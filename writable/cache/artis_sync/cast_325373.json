@@ -1,0 +1,178 @@
+{
+    "updated_at": "2026-12-17T18:03:02+00:00",
+    "id_film": 325373,
+    "total_cast": 19,
+    "cast": [
+        {
+            "id_film": 325373,
+            "id_tmdb": 122889,
+            "nama_aktor": "Dane DeHaan",
+            "gender": 2,
+            "peran": "Roman",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 61134,
+            "nama_aktor": "Tatiana Maslany",
+            "gender": 1,
+            "peran": "Lucy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 13950,
+            "nama_aktor": "Gordon Pinsent",
+            "gender": 2,
+            "peran": "Bear (voice)",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 33343,
+            "nama_aktor": "John Ralston",
+            "gender": 2,
+            "peran": "Lucy's Father",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879881,
+            "nama_aktor": "Joel Gagne",
+            "gender": 0,
+            "peran": "American Hunter",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 190941,
+            "nama_aktor": "Jeffrey R. Smith",
+            "gender": 2,
+            "peran": "Taxi Client",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879912,
+            "nama_aktor": "Johnny Issaluk",
+            "gender": 0,
+            "peran": "Charlie",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879914,
+            "nama_aktor": "Phoenix Wilson",
+            "gender": 0,
+            "peran": "Six year old kid",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879924,
+            "nama_aktor": "Joseph Nakogee",
+            "gender": 0,
+            "peran": "Peter (store cashier)",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1562524,
+            "nama_aktor": "Yvonne E. Davidson",
+            "gender": 0,
+            "peran": "Emma",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879943,
+            "nama_aktor": "Jennifer Soucie",
+            "gender": 0,
+            "peran": "Johanna",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1879949,
+            "nama_aktor": "Vinnie Karetak",
+            "gender": 0,
+            "peran": "Twin Otter Pilot",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1109252,
+            "nama_aktor": "Ash Catherwood",
+            "gender": 0,
+            "peran": "Mouthwash buyer",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880007,
+            "nama_aktor": "Janet Hilliard",
+            "gender": 0,
+            "peran": "Coroner",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880011,
+            "nama_aktor": "Marie Belleau",
+            "gender": 0,
+            "peran": "Johanna's Girlfriend",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880015,
+            "nama_aktor": "Kakki Peter",
+            "gender": 0,
+            "peran": "Sheriff John Tovok",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880017,
+            "nama_aktor": "Anubha Momin",
+            "gender": 0,
+            "peran": "Muslim Airline Agent",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880018,
+            "nama_aktor": "Justin Edward Seale",
+            "gender": 0,
+            "peran": "Airport worker",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 325373,
+            "id_tmdb": 1880021,
+            "nama_aktor": "Donno Mitoma",
+            "gender": 0,
+            "peran": "Lucy's taxi client",
+            "urutan": 19,
+            "foto_url": null
+        }
+    ]
+}

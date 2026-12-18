@@ -1,0 +1,97 @@
+{
+    "updated_at": "2026-12-18T04:58:34+00:00",
+    "id_film": 80,
+    "total_cast": 10,
+    "cast": [
+        {
+            "id_film": 80,
+            "id_tmdb": 569,
+            "nama_aktor": "Ethan Hawke",
+            "gender": 2,
+            "peran": "Jesse",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 1146,
+            "nama_aktor": "Julie Delpy",
+            "gender": 1,
+            "peran": "Céline",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 649,
+            "nama_aktor": "Vernon Dobtcheff",
+            "gender": 2,
+            "peran": "Bookstore Manager",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 651,
+            "nama_aktor": "Louise Lemoine Torrès",
+            "gender": 1,
+            "peran": "Journalist #1",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 657,
+            "nama_aktor": "Mariane Plasteig",
+            "gender": 1,
+            "peran": "Waitress",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 3728,
+            "nama_aktor": "Diabolo",
+            "gender": 0,
+            "peran": "Philippe",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 3729,
+            "nama_aktor": "Denis Evrard",
+            "gender": 0,
+            "peran": "Boat Attendant",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 3730,
+            "nama_aktor": "Albert Delpy",
+            "gender": 2,
+            "peran": "Man at Grill",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 3731,
+            "nama_aktor": "Marie Pillet",
+            "gender": 1,
+            "peran": "Woman in Courtyard",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 80,
+            "id_tmdb": 654,
+            "nama_aktor": "Rodolphe Pauly",
+            "gender": 2,
+            "peran": "Journalist #2",
+            "urutan": 10,
+            "foto_url": null
+        }
+    ]
+}

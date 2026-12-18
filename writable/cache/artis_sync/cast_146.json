@@ -1,0 +1,115 @@
+{
+    "updated_at": "2026-12-18T04:58:43+00:00",
+    "id_film": 146,
+    "total_cast": 12,
+    "cast": [
+        {
+            "id_film": 146,
+            "id_tmdb": 1619,
+            "nama_aktor": "Chow Yun-fat",
+            "gender": 2,
+            "peran": "Master Li Mu Bai",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1620,
+            "nama_aktor": "Michelle Yeoh",
+            "gender": 1,
+            "peran": "Yu Shu Lien",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1339,
+            "nama_aktor": "Zhang Ziyi",
+            "gender": 1,
+            "peran": "Jen Yu (Mandarin) \/ Jiao Long (English)",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1622,
+            "nama_aktor": "Chang Chen",
+            "gender": 2,
+            "peran": "Lo 'Dark Cloud' \/ Luo Xiao Hu",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1624,
+            "nama_aktor": "Cheng Pei-Pei",
+            "gender": 1,
+            "peran": "Jade Fox",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1623,
+            "nama_aktor": "Sihung Lung",
+            "gender": 0,
+            "peran": "Sir Te",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1625,
+            "nama_aktor": "Fa Zeng Li",
+            "gender": 0,
+            "peran": "Governor Yu",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1268919,
+            "nama_aktor": "Su Ying Huang",
+            "gender": 0,
+            "peran": "Auntie Wu",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1626,
+            "nama_aktor": "Xian Gao",
+            "gender": 0,
+            "peran": "Bo",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1627,
+            "nama_aktor": "Yan Hai",
+            "gender": 0,
+            "peran": "Madame Yu",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1628,
+            "nama_aktor": "De Ming Wang",
+            "gender": 0,
+            "peran": "Police Inspector Tsai",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 146,
+            "id_tmdb": 1629,
+            "nama_aktor": "Li Li",
+            "gender": 0,
+            "peran": "May",
+            "urutan": 11,
+            "foto_url": null
+        }
+    ]
+}

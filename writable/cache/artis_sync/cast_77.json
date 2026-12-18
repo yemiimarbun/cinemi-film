@@ -1,0 +1,124 @@
+{
+    "updated_at": "2026-12-18T04:58:33+00:00",
+    "id_film": 77,
+    "total_cast": 13,
+    "cast": [
+        {
+            "id_film": 77,
+            "id_tmdb": 529,
+            "nama_aktor": "Guy Pearce",
+            "gender": 2,
+            "peran": "Leonard",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 530,
+            "nama_aktor": "Carrie-Anne Moss",
+            "gender": 1,
+            "peran": "Natalie",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 532,
+            "nama_aktor": "Joe Pantoliano",
+            "gender": 2,
+            "peran": "Teddy Gammell",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 534,
+            "nama_aktor": "Mark Boone Junior",
+            "gender": 2,
+            "peran": "Burt",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 537,
+            "nama_aktor": "Stephen Tobolowsky",
+            "gender": 2,
+            "peran": "Sammy",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 538,
+            "nama_aktor": "Harriet Sansom Harris",
+            "gender": 1,
+            "peran": "Mrs. Jankis",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 540,
+            "nama_aktor": "Callum Keith Rennie",
+            "gender": 2,
+            "peran": "Dodd",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 544,
+            "nama_aktor": "Larry Holden",
+            "gender": 2,
+            "peran": "Jimmy",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 536,
+            "nama_aktor": "Jorja Fox",
+            "gender": 1,
+            "peran": "Leonard's Wife",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 535,
+            "nama_aktor": "Russ Fega",
+            "gender": 2,
+            "peran": "Waiter",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 539,
+            "nama_aktor": "Thomas Lennon",
+            "gender": 2,
+            "peran": "Doctor",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 542,
+            "nama_aktor": "Kimberly Campbell",
+            "gender": 1,
+            "peran": "Blonde",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 77,
+            "id_tmdb": 543,
+            "nama_aktor": "Marianne Muellerleile",
+            "gender": 1,
+            "peran": "Tattooist",
+            "urutan": 12,
+            "foto_url": null
+        }
+    ]
+}

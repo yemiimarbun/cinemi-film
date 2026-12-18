@@ -1,0 +1,484 @@
+{
+    "updated_at": "2026-12-18T04:58:51+00:00",
+    "id_film": 196,
+    "total_cast": 53,
+    "cast": [
+        {
+            "id_film": 196,
+            "id_tmdb": 521,
+            "nama_aktor": "Michael J. Fox",
+            "gender": 2,
+            "peran": "Marty McFly \/ Seamus McFly",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1062,
+            "nama_aktor": "Christopher Lloyd",
+            "gender": 2,
+            "peran": "Dr. Emmett Brown",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2453,
+            "nama_aktor": "Mary Steenburgen",
+            "gender": 1,
+            "peran": "Clara Clayton",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1065,
+            "nama_aktor": "Thomas F. Wilson",
+            "gender": 2,
+            "peran": "Buford 'Mad Dog' Tannen\/Biff Tannen",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1063,
+            "nama_aktor": "Lea Thompson",
+            "gender": 1,
+            "peran": "Maggie McFly \/ Lorraine McFly",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1951,
+            "nama_aktor": "Elisabeth Shue",
+            "gender": 1,
+            "peran": "Jennifer Parker",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1072,
+            "nama_aktor": "James Tolkan",
+            "gender": 2,
+            "peran": "Marshal James Strickland",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2454,
+            "nama_aktor": "Matt Clark",
+            "gender": 2,
+            "peran": "Chester the Bartender",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2455,
+            "nama_aktor": "Christopher Wynne",
+            "gender": 2,
+            "peran": "Buford Tannen's Gang \/ Needles' Gang",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2456,
+            "nama_aktor": "Sean Sullivan",
+            "gender": 2,
+            "peran": "Buford Tannen's Gang",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2457,
+            "nama_aktor": "Mike Watson",
+            "gender": 2,
+            "peran": "Buford Tannen's Gang",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2458,
+            "nama_aktor": "Foster",
+            "gender": 0,
+            "peran": "Copernicus",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 2459,
+            "nama_aktor": "Freddie",
+            "gender": 0,
+            "peran": "Einstein",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1067,
+            "nama_aktor": "Marc McClure",
+            "gender": 2,
+            "peran": "Dave McFly",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1068,
+            "nama_aktor": "Wendie Jo Sperber",
+            "gender": 1,
+            "peran": "Linda McFly",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1952,
+            "nama_aktor": "Jeffrey Weissman",
+            "gender": 0,
+            "peran": "George McFly",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1237,
+            "nama_aktor": "Flea",
+            "gender": 2,
+            "peran": "Douglas J. Needles",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 11673,
+            "nama_aktor": "J.J. Cohen",
+            "gender": 2,
+            "peran": "Needles' Gang",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 68851,
+            "nama_aktor": "Ricky Dean Logan",
+            "gender": 2,
+            "peran": "Needles' Gang",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1060,
+            "nama_aktor": "Dean Cundey",
+            "gender": 2,
+            "peran": "Photographer",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 15413,
+            "nama_aktor": "Richard Dysart",
+            "gender": 2,
+            "peran": "Barbwire Salesman",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 21460,
+            "nama_aktor": "Pat Buttram",
+            "gender": 2,
+            "peran": "Saloon Old Timer",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 4316,
+            "nama_aktor": "Harry Carey, Jr.",
+            "gender": 2,
+            "peran": "Saloon Old Timer",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 6463,
+            "nama_aktor": "Dub Taylor",
+            "gender": 0,
+            "peran": "Saloon Old Timer",
+            "urutan": 23,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 73349,
+            "nama_aktor": "Hugh Gillin",
+            "gender": 2,
+            "peran": "Mayor Hubert",
+            "urutan": 24,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 133952,
+            "nama_aktor": "Burton Gilliam",
+            "gender": 2,
+            "peran": "Colt Gun Salesman",
+            "urutan": 25,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 16555,
+            "nama_aktor": "Bill McKinney",
+            "gender": 0,
+            "peran": "Engineer",
+            "urutan": 26,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 57350,
+            "nama_aktor": "Donovan Scott",
+            "gender": 2,
+            "peran": "Deputy",
+            "urutan": 27,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 13003,
+            "nama_aktor": "Marvin J. McIntyre",
+            "gender": 2,
+            "peran": "Mortician",
+            "urutan": 28,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1096552,
+            "nama_aktor": "Kaleb Henley",
+            "gender": 0,
+            "peran": "Strickland's Son",
+            "urutan": 29,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435064,
+            "nama_aktor": "Todd Cameron Brown",
+            "gender": 0,
+            "peran": "Jules Brown",
+            "urutan": 30,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435065,
+            "nama_aktor": "Dannel Evans",
+            "gender": 0,
+            "peran": "Verne Brown",
+            "urutan": 31,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435066,
+            "nama_aktor": "Leslie A. Prickett",
+            "gender": 0,
+            "peran": "Celebration Man",
+            "urutan": 32,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435067,
+            "nama_aktor": "Jo B. Cummings",
+            "gender": 0,
+            "peran": "Pie Lady",
+            "urutan": 33,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435068,
+            "nama_aktor": "Steve McArthur",
+            "gender": 0,
+            "peran": "Festival Man #1",
+            "urutan": 34,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435069,
+            "nama_aktor": "John Ickes",
+            "gender": 0,
+            "peran": "Festival Man #2",
+            "urutan": 35,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435070,
+            "nama_aktor": "James A. Rammel",
+            "gender": 0,
+            "peran": "Festival Dance Caller",
+            "urutan": 36,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 14336,
+            "nama_aktor": "Michael Klastorin",
+            "gender": 0,
+            "peran": "Townsman #1",
+            "urutan": 37,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435071,
+            "nama_aktor": "Michael Mills",
+            "gender": 0,
+            "peran": "Townsman #2",
+            "urutan": 38,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 579077,
+            "nama_aktor": "Kenny Myers",
+            "gender": 2,
+            "peran": "Townsman #3",
+            "urutan": 40,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435072,
+            "nama_aktor": "Brad McPeters",
+            "gender": 0,
+            "peran": "Eyepatch",
+            "urutan": 41,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435073,
+            "nama_aktor": "Phinnaes D.",
+            "gender": 0,
+            "peran": "Toothless",
+            "urutan": 42,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435074,
+            "nama_aktor": "Rod Kuehne",
+            "gender": 0,
+            "peran": "Ticket Agent",
+            "urutan": 43,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435075,
+            "nama_aktor": "Leno Fletcher",
+            "gender": 0,
+            "peran": "Conductor",
+            "urutan": 44,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435076,
+            "nama_aktor": "Joey Newington",
+            "gender": 0,
+            "peran": "Joey",
+            "urutan": 45,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435077,
+            "nama_aktor": "Larry Ingold",
+            "gender": 0,
+            "peran": "Train Fireman",
+            "urutan": 46,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435078,
+            "nama_aktor": "Tim Konrad",
+            "gender": 0,
+            "peran": "Barbwire Salesman's Companion",
+            "urutan": 47,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435079,
+            "nama_aktor": "Glenn Fox",
+            "gender": 0,
+            "peran": "Boy with Gun",
+            "urutan": 48,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 105629,
+            "nama_aktor": "Frank Beard",
+            "gender": 0,
+            "peran": "Party Band Member #1 (uncredited)",
+            "urutan": 49,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 105630,
+            "nama_aktor": "Billy Gibbons",
+            "gender": 0,
+            "peran": "Party Band Member #2 (uncredited)",
+            "urutan": 50,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1435080,
+            "nama_aktor": "Dorothy Hack",
+            "gender": 0,
+            "peran": "Townswoman (uncredited)",
+            "urutan": 51,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 105628,
+            "nama_aktor": "Dusty Hill",
+            "gender": 0,
+            "peran": "Party Band Member #3 (uncredited)",
+            "urutan": 52,
+            "foto_url": null
+        },
+        {
+            "id_film": 196,
+            "id_tmdb": 1338840,
+            "nama_aktor": "Marion Tumen",
+            "gender": 0,
+            "peran": "Prostitute at Palace Saloon (uncredited)",
+            "urutan": 53,
+            "foto_url": null
+        }
+    ]
+}

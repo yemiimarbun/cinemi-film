@@ -1,0 +1,142 @@
+{
+    "updated_at": "2026-12-18T04:58:30+00:00",
+    "id_film": 59,
+    "total_cast": 15,
+    "cast": [
+        {
+            "id_film": 59,
+            "id_tmdb": 110,
+            "nama_aktor": "Viggo Mortensen",
+            "gender": 2,
+            "peran": "Tom Stall",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 49,
+            "nama_aktor": "Maria Bello",
+            "gender": 1,
+            "peran": "Edie Stall",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 226,
+            "nama_aktor": "Heidi Hayes",
+            "gender": 0,
+            "peran": "Sarah Stall",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 225,
+            "nama_aktor": "Ashton Holmes",
+            "gender": 2,
+            "peran": "Jack Stall",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 227,
+            "nama_aktor": "William Hurt",
+            "gender": 2,
+            "peran": "Richie Cusack",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 228,
+            "nama_aktor": "Ed Harris",
+            "gender": 2,
+            "peran": "Carl Fogerty",
+            "urutan": 5,
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/59\/EdHarris-byPhilipRomano.jpg\/500px-EdHarris-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 229,
+            "nama_aktor": "Peter MacNeill",
+            "gender": 2,
+            "peran": "Sheriff Sam Carney",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 230,
+            "nama_aktor": "Stephen McHattie",
+            "gender": 2,
+            "peran": "Leland",
+            "urutan": 7,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 231,
+            "nama_aktor": "Greg Bryk",
+            "gender": 2,
+            "peran": "Billy",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 232,
+            "nama_aktor": "Kyle Schmid",
+            "gender": 2,
+            "peran": "Bobby",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 233,
+            "nama_aktor": "Sumela Kay",
+            "gender": 1,
+            "peran": "Judy Danvers",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 234,
+            "nama_aktor": "Gerry Quigley",
+            "gender": 2,
+            "peran": "Mick",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 235,
+            "nama_aktor": "Deborah Drakeford",
+            "gender": 0,
+            "peran": "Charlotte",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 236,
+            "nama_aktor": "Bill MacDonald",
+            "gender": 2,
+            "peran": "Frank Mulligan",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 59,
+            "id_tmdb": 237,
+            "nama_aktor": "Aidan Devine",
+            "gender": 2,
+            "peran": "Charlie Roarke",
+            "urutan": 14,
+            "foto_url": null
+        }
+    ]
+}

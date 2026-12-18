@@ -1,0 +1,223 @@
+{
+    "updated_at": "2026-12-18T04:58:48+00:00",
+    "id_film": 174,
+    "total_cast": 24,
+    "cast": [
+        {
+            "id_film": 174,
+            "id_tmdb": 1748,
+            "nama_aktor": "William Shatner",
+            "gender": 2,
+            "peran": "James Tiberius Kirk",
+            "urutan": 0,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1749,
+            "nama_aktor": "Leonard Nimoy",
+            "gender": 2,
+            "peran": "Spock",
+            "urutan": 1,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1750,
+            "nama_aktor": "DeForest Kelley",
+            "gender": 0,
+            "peran": "Dr. Leonard McCoy",
+            "urutan": 2,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1751,
+            "nama_aktor": "James Doohan",
+            "gender": 2,
+            "peran": "Montgomery Scott",
+            "urutan": 3,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1752,
+            "nama_aktor": "George Takei",
+            "gender": 0,
+            "peran": "Hikaru Sulu",
+            "urutan": 4,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1754,
+            "nama_aktor": "Walter Koenig",
+            "gender": 2,
+            "peran": "Pavel Chekov",
+            "urutan": 5,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1753,
+            "nama_aktor": "Nichelle Nichols",
+            "gender": 1,
+            "peran": "Uhura",
+            "urutan": 6,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 290,
+            "nama_aktor": "Christopher Plummer",
+            "gender": 2,
+            "peran": "General Chang",
+            "urutan": 7,
+            "foto_url": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/3\/39\/Christopher_Plummer_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2109,
+            "nama_aktor": "Kim Cattrall",
+            "gender": 1,
+            "peran": "Lieutenant Valeris",
+            "urutan": 8,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2076,
+            "nama_aktor": "David Warner",
+            "gender": 2,
+            "peran": "Chancellor Gorkon",
+            "urutan": 9,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2111,
+            "nama_aktor": "Rosanna DeSoto",
+            "gender": 1,
+            "peran": "Azetbur",
+            "urutan": 10,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2112,
+            "nama_aktor": "Brock Peters",
+            "gender": 2,
+            "peran": "Admiral Cartwright",
+            "urutan": 11,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2115,
+            "nama_aktor": "Kurtwood Smith",
+            "gender": 2,
+            "peran": "Federation President",
+            "urutan": 12,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2124,
+            "nama_aktor": "Iman",
+            "gender": 1,
+            "peran": "Martia",
+            "urutan": 13,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1820,
+            "nama_aktor": "Mark Lenard",
+            "gender": 2,
+            "peran": "Sarek",
+            "urutan": 14,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1759,
+            "nama_aktor": "Grace Lee Whitney",
+            "gender": 1,
+            "peran": "Excelsior Communications Officer",
+            "urutan": 15,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 169920,
+            "nama_aktor": "Leon Russom",
+            "gender": 2,
+            "peran": "Chief in Command",
+            "urutan": 16,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 24046,
+            "nama_aktor": "John Schuck",
+            "gender": 2,
+            "peran": "Klingon Ambassador",
+            "urutan": 17,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 160414,
+            "nama_aktor": "Paul Rossilli",
+            "gender": 2,
+            "peran": "Kerla",
+            "urutan": 18,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 32494,
+            "nama_aktor": "Robert Easton",
+            "gender": 2,
+            "peran": "Klingon Judge",
+            "urutan": 19,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2391,
+            "nama_aktor": "Michael Dorn",
+            "gender": 2,
+            "peran": "Klingon Defense Attorney",
+            "urutan": 20,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 2224,
+            "nama_aktor": "Christian Slater",
+            "gender": 2,
+            "peran": "Excelsior Communications Officer",
+            "urutan": 21,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 15372,
+            "nama_aktor": "Jeremy Roberts",
+            "gender": 2,
+            "peran": "Excelsior Officer",
+            "urutan": 22,
+            "foto_url": null
+        },
+        {
+            "id_film": 174,
+            "id_tmdb": 1379424,
+            "nama_aktor": "Darryl Henriques",
+            "gender": 2,
+            "peran": "Nanclus",
+            "urutan": 23,
+            "foto_url": null
+        }
+    ]
+}
