@@ -10,6 +10,7 @@ use Config\Services;
  */
 class ArtisSyncService
 {
+    private const DEFAULT_BASE_URL      = 'https://playbill-api-production.up.railway.app';
     private const TOP_ARTISTS_CACHE_KEY = 'portal_top_artists_v1';
     private const HOT_CACHE_TTL         = 300;
     private const ARTISTS_LIMIT         = 36;
@@ -30,7 +31,12 @@ class ArtisSyncService
 
     public function getBaseUrl(): string
     {
-        return rtrim((string) env('ARTIS_API_URL', ''), '/');
+        $configured = trim((string) env('ARTIS_API_URL', ''));
+        if ($configured !== '') {
+            return rtrim($configured, '/');
+        }
+
+        return self::DEFAULT_BASE_URL;
     }
 
     public function getPermanentCacheDir(): string
@@ -45,11 +51,10 @@ class ArtisSyncService
         return Services::curlrequest([
             'timeout'     => $timeout,
             'http_errors' => false,
-            'verify'      => false,
+            'verify'      => true,
             'headers'     => [
-                'ngrok-skip-browser-warning' => 'true',
-                'User-Agent'                 => 'CineMiApp/1.0',
-                'Accept'                     => 'application/json',
+                'User-Agent' => 'CineMiApp/1.0',
+                'Accept'     => 'application/json',
             ],
         ]);
     }

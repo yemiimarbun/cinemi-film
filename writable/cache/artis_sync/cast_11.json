@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-18T04:58:26+00:00",
+    "updated_at": "2026-12-18T07:41:58+00:00",
     "id_film": 11,
     "total_cast": 106,
     "cast": [
@@ -10,7 +10,7 @@
             "gender": 2,
             "peran": "Luke Skywalker",
             "urutan": 0,
-            "foto_url": null
+            "foto_url": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/ce\/Mark_Hamill_at_Fan_Expo_Anaheim_2026-1_%283x4_cropped%29.jpg\/500px-Mark_Hamill_at_Fan_Expo_Anaheim_2026-1_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         },
         {
             "id_film": 11,

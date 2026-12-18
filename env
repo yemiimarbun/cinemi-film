@@ -21,6 +21,8 @@
 #--------------------------------------------------------------------
 
 # app.baseURL = ''
+# External Artis API (Playbill Railway)
+# ARTIS_API_URL=https://playbill-api-production.up.railway.app
 # If you have trouble with `.`, you could also use `_`.
 # app_baseURL = ''
 # app.forceGlobalSecureRequests = false
